@@ -2,26 +2,27 @@
 
 > **讲者**：王年飞 · 医生  
 > **在线互动演示（GitHub Pages）**：https://wangnianfei.github.io/ai-medical-dataviz-keynote/  
-> **技术形态**：零外部依赖离线 HTML5 / CSS3 / Vanilla JS 互动幻灯片（38 页 · `1440×810` 统一居中 16:9 画布 · 全场字号 `≥ 16pt`）  
+> **技术形态**：零外部依赖离线 HTML5 / CSS3 / Vanilla JS 互动幻灯片（42 页 · `1440×810` 统一居中 16:9 画布 · 暖白编辑部美学）  
 > **附赠开源方法学 Skill**：[`skills/ai-html-keynote/`](./skills/ai-html-keynote/SKILL.md) —— 教你用 AI 工程化打造交互式 HTML 幻灯片，逐步告别 PowerPoint。
 
 ---
 
 ## 一、核心亮点
 
-- **在线即看 / 断网可演 / 打包即播**：克隆仓库或下载 ZIP **完整解压**后，双击打开 [`index.html`](./index.html) 或 [`slides/index.html`](./slides/index.html) 即可在**完全不联网**的环境下流畅演示全部 38 页、全部高清图片与 8 大交互动画（零 CDN、零外部字体、零本地服务器依赖）。
-- **附带约 30 分钟逐页故事化口播旁白与自动播放预备包**：详见 [`docs/05_narration_script_30min.md`](./docs/05_narration_script_30min.md) 与 [`narration/`](./narration/README.md)（含男声 TTS 批量合成脚本与声音克隆工作流）。
-- **暖白编辑部美学体系**：摒弃模板化“企业蓝”，采用暖白纸底（`#F7F4EE`）、暖黑曜石（`#1B1815`）、森林松绿（`#1B5E55`）、陶土红（`#C2412D`）与琥珀金（`#B07219`）；全套视觉字号严格 `≥ 22px`（`≥ 16pt`）。
-- **8 大现场可交互演示与微动画**：
-  1. **P06**：自回归“文字接龙”与上下文分化互动动画
-  2. **P10**：`/compact` 一键压缩上下文模拟器
-  3. **P11**：多智能体子代理上下文隔离 vs 云端显存 **KV Cache** 撑爆演示器
+- **在线即看 / 断网可演 / 打包即播**：克隆仓库或下载 ZIP **完整解压**后，双击打开 [`index.html`](./index.html) 或 [`slides/index.html`](./slides/index.html) 即可在**完全不联网**的环境下流畅演示全部 42 页、全部高清图片与 10 大现场互动演示（零 CDN、零外部字体、零本地服务器依赖）。
+- **附带约 30 分钟逐页故事化口播旁白与自动播放预备包（v7 38 页版归档）**：详见 [`docs/05_narration_script_30min.md`](./docs/05_narration_script_30min.md) 与 [`narration/`](./narration/README.md)（含男声 TTS 批量合成脚本与声音克隆工作流）。
+- **暖白编辑部美学体系**：摒弃模板化“企业蓝”，采用暖白纸底（`#F7F4EE`）、暖黑曜石（`#1B1815`）、森林松绿（`#1B5E55`）、陶土红（`#C2412D`）与琥珀金（`#B07219`）。
+- **核心现场可交互演示与微动画**：
+  1. **P05**：自回归“文字接龙”与上下文分化互动动画
+  2. **P09 & P10**：`/compact` 一键压缩上下文模拟器 + **本套课件 812 步 / 8 次 `/compact` 真实遥测锯齿波解剖**
+  3. **P11 & P12**：子代理（Subagent）上下文隔离架构 + 外部知识按需加载中枢
   4. **P13**：本地肿瘤专病 RAG（NSCLC / 乳腺癌 / 肝癌）滚动检索与零幻觉条款溯源
-  5. **P16**：CSS/SVG 连续循环“复制粘贴搬运工”动画（网页 Chatbot ⇄ 本地报错软件）
-  6. **P24 & P26**：黑客帝国式 **R 源码实跑出图**（Matrix Code-to-Figure Runner）+ 本地 MCP 图库演播厅
-  7. **P27**：CNS / `MetBrewer` 世界名画配色实验室 + **红绿色盲实时 SVG 模拟**
-  8. **P34**：`AI 写论文 → AI 审论文 → AI 读论文` 动态闭环图 + 202 对盲评实证
-- **数据、代码、素材、幻灯片与 Skill 全开源可复现**：包含全部教学 CSV 数据、可移植 R 绘图脚本、28 张精选高清素材、自动化 QA 审计脚本，以及可复用的 `ai-html-keynote` Skill。
+  5. **P15–P19**：五大工作习惯转变（含 CSS/SVG “复制粘贴搬运工”循环动画、纯文本革命、智能体原生软件、语音优先、UNIX 底座）
+  6. **P26 & P28**：黑客帝国式 **R 源码实跑出图**（Matrix Code-to-Figure Runner）+ 本地 MCP 图库演播厅
+  7. **P29**：CNS / `MetBrewer` 世界名画配色实验室 + **红绿色盲实时 SVG 模拟**
+  8. **P36**：`AI 写论文 → AI 审论文 → AI 读论文` 动态闭环图 + 202 对盲评实证
+  9. **P39 & P40**：三层 AI 掌握进阶塔（点击聚光切换）+ **动手拆解大模型互动实验室**（Token / Word2Vec / GPT-2 切换连播）
+- **数据、代码、素材、幻灯片与 Skill 全开源可复现**：包含全部教学与真实遥测 CSV 数据、可移植 R 绘图脚本、36 张高清素材、自动化 QA 审计脚本，以及可复用的 `ai-html-keynote` Skill。
 
 ---
 
@@ -29,8 +30,8 @@
 
 | 快捷键 / 操作 | 功能说明 |
 | :--- | :--- |
-| `→` / `↓` / `Space` / `←` / `↑` | 下一页 / 上一页（自动同步地址栏 `#1..#38`） |
-| `G` | 打开 **38 页全景网格总览**，点击任意卡片瞬时跳转 |
+| `→` / `↓` / `Space` / `←` / `↑` | 下一页 / 上一页（自动同步地址栏 `#1..#42`） |
+| `G` | 打开 **42 页全景网格总览**，点击任意卡片瞬时跳转 |
 | `N` | 打开 / 关闭 **演讲者口播台词抽屉与计时器** |
 | `F` | 进入 / 退出 **全屏演示** |
 | **点击任意图片** | 触发全屏高清灯箱放大（`Esc` 退出） |
@@ -46,11 +47,11 @@ ai-medical-dataviz-keynote/
 ├── index.html                           # GitHub Pages 根入口（自动跳转至 slides/index.html）
 ├── README.md                            # 项目说明与使用指南
 ├── LICENSE                              # MIT（代码与 Skill）+ CC BY 4.0（教学内容）
-├── slides/                              # 零依赖 38 页 HTML5 互动幻灯片源码
+├── slides/                              # 零依赖 42 页 HTML5 互动幻灯片源码
 │   ├── index.html
 │   ├── styles.css
 │   └── deck.js
-├── data/                                # 6 份可复现 CSV 教学/实证数据集及数据字典
+├── data/                                # 7 份可复现 CSV 教学/实证/遥测数据集及数据字典
 ├── code/
 │   └── r/                               # 100% 可复现 R 绘图脚本（生成 300 DPI PNG + 矢量 PDF）
 │       ├── 00_theme_pub.R               # 统一 CNS ggplot2 主题与导出工具
@@ -60,25 +61,26 @@ ai-medical-dataviz-keynote/
 │       ├── 06_context_scaling_and_rot.R
 │       ├── 07_font_arial_vs_times.R
 │       ├── 08_three_tier_viz_evolution.R
-│       ├── 09_riemann_zeta_and_primes.R # 黎曼猜想：质数分布 + ζ(s) 临界线实绘
-│       ├── export_datasets.R            # 一键导出 data/ 全部 CSV
+│       ├── 09_riemann_zeta_and_primes.R # 黎曼猜想：质数分布 + ζ(s) 临界线实绘（v7 归档）
+│       ├── 19_real_compact_anatomy.R    # 本套课件 812 步 / 8 次 /compact 真实 Token 锯齿波
+│       ├── export_datasets.R            # 一键导出 data/ 教学 CSV
 │       └── run_all.R                    # 一键复现全部数据与 R 教学图
-├── assets/                              # 30 张精选高清图像（零冗余、零隐私数据）
-│   ├── generated/                       # 7 组 R 实绘图 + 6 张定制概念/警示插画
+├── assets/                              # 36 张精选高清图像（零冗余、零隐私数据）
+│   ├── generated/                       # 9 组 R 实绘图 + 11 张定制概念/警示插画
 │   ├── top_journal_clean/               # 7 张原版高清英文顶刊科研图
 │   ├── mcp_covers/                      # 3 张 PlotCase 精选多维图
 │   ├── extracted/                       # 2 张 Society of AI Scientists (2026) 实证图 + 1 张实战组图
 │   └── media/                           # 3 张公开人物与课堂素材
-├── narration/                           # 38 页自动播放预备包（JSON 清单 + 男声 TTS 批量合成脚本）
+├── narration/                           # 38 页自动播放预备包（v7 归档：JSON 清单 + 男声 TTS 脚本）
 │   ├── README.md                        # 神经男声 & 个人声音克隆配音指南
-│   ├── slides_narration.json            # 机器可读 38 页分段台词、停顿秒数与动画触发点
+│   ├── slides_narration.json            # 机器可读分段台词、停顿秒数与动画触发点
 │   └── tts_batch_generate.py            # edge-tts + ffmpeg 试听/批量合成脚本
 ├── docs/
-│   ├── 01_slide_map_38slides.md         # 六幕 38 页结构与互动总览
+│   ├── 01_slide_map_42slides.md         # 六幕 42 页结构与互动总览
 │   ├── 02_resources_and_links.md        # 精选科研绘图、配色美学与 AI 学习资源
-│   ├── 03_asset_manifest.md             # 30 张素材溯源与复现清单
+│   ├── 03_asset_manifest.md             # 36 张素材溯源与复现清单
 │   ├── 04_ai_html_keynote_methodology.md# 《告别 PowerPoint：用 AI 工程化打造 HTML 幻灯片的方法学》
-│   └── 05_narration_script_30min.md     # 38 页逐张口播旁白与自动播放脚本（约 30 分钟版）
+│   └── 05_narration_script_30min.md     # 逐张口播旁白与自动播放脚本（v7 38 页归档版）
 └── skills/
     └── ai-html-keynote/                 # 开源可复用 Agent Skill（兼容 Antigravity / Claude Code 等）
         ├── SKILL.md                     # 主流程指令（6 阶段 Slides-as-Code 工程闭环）

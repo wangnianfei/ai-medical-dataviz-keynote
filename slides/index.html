@@ -25,33 +25,28 @@
     <div id="deck">
 
       <!-- ===================================================================
-           P01 · COVER (WARM IVORY EDITORIAL + CIRCULAR/PILL SCIENTIFIC ART SLICES)
+           P01 · COVER (WARM IVORY EDITORIAL + MINIMALIST 3-FIGURE CONSTELLATION)
            =================================================================== -->
-      <section class="slide cover-editorial active" data-notes="各位同道大家好，我是王年飞医生。今天我们聊一个既硬核又实用的主题：AI 在医学数据分析与可视化中的应用及体会。右侧的环形图谱、全球分布与单细胞星云图，全部源自 Nature / Science 顶级科研可视化范例。同样面对 AI，为什么有人能做出顶刊级结果甚至证明猜想，有人却觉得不过如此？今天我们从第一性原理聊透这件事。">
+      <section class="slide cover-editorial active" data-notes="各位同道大家好，我是王年飞医生。今天我们聊一个既硬核又实用的主题：AI 在医学数据分析与可视化中的应用及体会。右侧的环形临床图谱、极坐标蛋白火山图与全球空间分布图，全部源自 Nature 等顶级科研可视化范例。同样面对 AI，为什么有人能做出顶刊级结果甚至证明猜想，有人却觉得不过如此？今天我们从第一性原理聊透这件事。">
         <div class="cover-layout">
           <div class="cover-left">
-            <span class="tag red">医学科研与数据美学 · 专题分享</span>
-            <h1 class="title" style="font-size:50px;line-height:1.16;margin-bottom:6px;">
-              AI 在医学数据分析与<br><span class="accent-pine">可视化</span>中的应用及体会
+            <h1 class="title cover-title">
+              <span class="cover-line">AI 在医学数据分析与</span>
+              <span class="cover-line"><span class="accent-pine">可视化</span>中的应用及体会</span>
             </h1>
-            <div style="width:92px;height:6px;border-radius:99px;background:linear-gradient(90deg,var(--terracotta),var(--ochre),var(--pine));"></div>
-            <ul class="phrase-list" style="margin-top:8px;">
-              <li>从<strong>“会聊天”</strong>跃迁到<strong>“会驾驭”</strong></li>
-              <li>给大模型套上 <strong>Model Harness</strong></li>
-              <li>更要给人类装上 <strong>Human Harness</strong></li>
-            </ul>
-            <div style="margin-top:24px;padding-top:18px;border-top:2px solid var(--line);font-size:24px;color:var(--ink-2);line-height:1.55;">
-              <strong style="color:var(--ink-1);font-size:28px;">王年飞</strong> &nbsp;·&nbsp; 医生
+            <div class="cover-rule"></div>
+            <div class="cover-author">
+              <strong class="cover-author-name">王年飞</strong>
+              <span class="cover-author-dot">·</span>
+              <span class="cover-author-role">医生</span>
             </div>
           </div>
 
           <div class="cover-art-zone">
-            <!-- Delicate editorial concentric arcs & coordinate accents -->
-            <svg class="art-ring-bg" viewBox="0 0 700 730" fill="none">
-              <circle cx="445" cy="230" r="245" stroke="#1b5e55" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="6 8"/>
-              <circle cx="445" cy="230" r="285" stroke="#b07219" stroke-opacity="0.16" stroke-width="1.5"/>
-              <circle cx="150" cy="516" r="152" stroke="#c2412d" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="4 6"/>
-              <path d="M 110 250 Q 250 380 420 560" stroke="#1b5e55" stroke-opacity="0.2" stroke-width="2"/>
+            <!-- Restrained editorial concentric arcs (100% inside safe margin) -->
+            <svg class="art-ring-bg" viewBox="0 0 507 640" fill="none">
+              <circle cx="336" cy="191" r="174" stroke="#1b5e55" stroke-opacity="0.16" stroke-width="1.8" stroke-dasharray="6 8"/>
+              <circle cx="102" cy="350" r="112" stroke="#c2412d" stroke-opacity="0.16" stroke-width="1.8" stroke-dasharray="4 6"/>
             </svg>
 
             <!-- Hero Circular Slice: Nature Aging 2024 Age / BMI / Insulin Multi-Track Ring -->
@@ -59,17 +54,12 @@
               <img src="../assets/top_journal_clean/nature_aging_bmi_ring.png" alt="Nature Aging Multi-Track Clinical Ring" />
             </div>
 
-            <!-- Top-Left Circular Slice: PlotCase 20-Organ Polar Ring Volcano -->
+            <!-- Secondary Circular Slice: PlotCase 20-Organ Polar Ring Volcano -->
             <div class="art-slice circle-polar" title="点击高清放大：20 器官极坐标高级火山图">
               <img src="../assets/mcp_covers/plotcase_polar_protein_volcano.png" alt="20-Organ Polar Ring Volcano" />
             </div>
 
-            <!-- Lower-Left Circular Slice: Nature 2024 LUAD Galaxy UMAP -->
-            <div class="art-slice circle-nebula" title="点击高清放大：Nature 肺腺癌单细胞星云图">
-              <img src="../assets/top_journal_clean/nature_2024_luad_galaxy.png" alt="Nature LUAD Single-Cell Galaxy" />
-            </div>
-
-            <!-- Bottom-Right Pill Slice: PlotCase Global Spatial Distribution Map -->
+            <!-- Tertiary Pill Slice: PlotCase Global Spatial Distribution Map (clean crop, zero text) -->
             <div class="art-slice pill-map" title="点击高清放大：全球高分辨率空间分布地图">
               <img src="../assets/mcp_covers/plotcase_global_map_warm.png" alt="Global Spatial Distribution Map" />
             </div>
@@ -78,173 +68,130 @@
       </section>
 
       <!-- ===================================================================
-           P02 · ACT 01 · 黎曼猜想 Lean 形式化证明（实景人像 + 证明闭环 + 黎曼猜想图解）
+           P02 · ACT 01 · 黎曼猜想 Lean 形式化证明（实景人像 + Anthropic + Lean 流程 + 趋势预测）
            =================================================================== -->
-      <section class="slide" data-notes="先看刚刚震动全球数学界的大事：2026年11月20日，Anthropic 研究员、数论学者 Levent Alpöge 联合 Claude 发布了黎曼猜想的 Lean 4 形式化证明，代码高达 1740 万行；次日 Lean FRO 与 Mathlib 官方联合确认零报错编译并通过双独立验证器核验。顺便给临床同道用下方两幅图一分钟看懂黎曼猜想：自然数里的质数（2, 3, 5, 7, 11...）局部看似杂乱无章，宏观却紧贴平滑的对数积分曲线 Li(x)，背后隐藏着精密的“音乐节律”——它正受控于右侧黎曼 ζ(s) 函数的非平凡零点；黎曼猜想断言所有非平凡零点全落在 Re(s)=1/2 临界线上。关键在于，主创本人就是顶尖数学家！这里也必须严谨交代边界：机器形式逻辑验证已通过，人类数学界深度审阅与 Clay 官方确认仍在进行中。">
-        <div class="s-head">
-          <span class="kicker">ACT 01 · 震撼破题 · 同样是 AI，为何天壤之别？</span>
-          <div class="head-right"><span class="slide-num">02 / 38</span></div>
-        </div>
-        <h1 class="title">同一把锤子，为什么天壤之别？（一）</h1>
-        <div class="body p02-body">
-          <!-- Upper Row: Lifted Proof Story + KPIs & Lean Verification Pipeline -->
-          <div class="grid-2-wide-right p02-top">
-            <div class="card border-pine p02-left-card">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:nowrap;">
-                <span class="tag red">2026.11.20–21</span>
-                <div style="display:flex;gap:8px;flex-shrink:0;">
-                  <a class="btn primary p02-mini-btn" href="https://lean-lang.org/" target="_blank" rel="noopener">↗ Lean FRO</a>
-                  <a class="btn p02-mini-btn" href="https://github.com/leanprover-community/mathlib4" target="_blank" rel="noopener">↗ Mathlib4</a>
+      <section class="slide" data-section="ACT 01 · 震撼破题 · 同样是 AI，为何天壤之别？" data-notes="今天我们围绕两大核心主题展开：前半场讲给临床医生听如何用好大模型——尤其是把「上下文治理」提到最高战略高度；紧接着落地到医学数据分析与顶刊可视化实战；最后再分享我从零学习大模型的心法与分层路径。开场先看刚刚震动全球数学界的大事：2026年11月20日，Anthropic 研究员、数论学者 Levent Alpöge 联合 Claude 发布了黎曼猜想的 Lean 4 形式化证明，代码高达 1740 万行；次日 Lean FRO 与 Mathlib 官方联合确认零报错编译并通过双独立验证器核验。看左侧他在德国奥伯沃尔法赫数学研究所的实景照片——关键在于，主创本人就是顶尖数学家！这里也必须严谨交代边界：机器形式逻辑验证已通过，人类数学界深度审阅与 Clay 官方确认仍在进行中。更值得我们深思的是右下方这三条趋势预测：第一，未来会有越来越多各个领域的顶级专家——数学、物理、生物乃至顶尖临床医生——直接加入大模型公司从事模型训练与前沿研究；第二，顶层科研范式正转向“顶尖专家定蓝图 × 模型规模化推演 × 领域验证闭环”；第三，当通用问答趋近免费，垂直领域的真正壁垒就是顶级专业直觉与 Agent 驾驭力！">
+        <span class="slide-num">02 / 42</span>
+        <h1 class="title">同一把锤子，为什么天壤之别？</h1>
+        <div class="body grid-2-wide-right">
+          <div class="card border-pine" style="justify-content:space-between;gap:14px;">
+            <span class="tag red">2026.11.20–21 震动数学界</span>
+
+            <div class="portrait-banner">
+              <img class="portrait-rect" src="../assets/media/levent_alpoge.jpg" alt="Mathematician Levent Alpöge at Oberwolfach MFO 2024" />
+              <div style="display:flex;flex-direction:column;gap:8px;min-width:0;">
+                <div style="font-size:26px;font-weight:900;color:var(--ink-1);line-height:1.15;">Levent Alpöge</div>
+                <div style="font-size:22px;font-weight:700;color:var(--ink-2);line-height:1.3;">顶尖数论学者（Oberwolfach）</div>
+                <div class="brand-chip">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M13.8 4h3.1L22 20h-3.1l-1.1-3.6h-5.3L11.4 20H8.3L13.8 4zm1.5 4.2-1.8 5.6h3.6l-1.8-5.6zM5.6 4h3L13.7 20h-3L5.6 4z" fill="#ebc06d"/></svg>
+                  <span>ANTHROPIC · Claude</span>
                 </div>
               </div>
-
-              <div class="portrait-banner p02-portrait">
-                <img class="portrait-rect p02-portrait-img" src="../assets/media/levent_alpoge.jpg" alt="Mathematician Levent Alpöge at Oberwolfach MFO 2024" />
-                <div style="display:flex;flex-direction:column;gap:5px;min-width:0;">
-                  <div style="font-size:25px;font-weight:900;color:var(--ink-1);line-height:1.12;">Levent Alpöge</div>
-                  <div style="font-size:22px;font-weight:700;color:var(--ink-2);line-height:1.25;">顶尖数论学者（Oberwolfach）</div>
-                  <div class="brand-chip p02-brand-chip">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13.8 4h3.1L22 20h-3.1l-1.1-3.6h-5.3L11.4 20H8.3L13.8 4zm1.5 4.2-1.8 5.6h3.6l-1.8-5.6zM5.6 4h3L13.7 20h-3L5.6 4z" fill="#ebc06d"/></svg>
-                    <span>ANTHROPIC · Claude</span>
-                  </div>
-                </div>
-              </div>
-
-              <ul class="phrase-list compact p02-list">
-                <li><strong>黎曼猜想</strong> Lean 4 形式化证明</li>
-                <li><strong>Lean FRO &amp; Mathlib</strong> 零报错编译认证</li>
-                <li><span class="accent-red">严谨边界</span>：人类深度评审仍在进行</li>
-              </ul>
             </div>
 
-            <div class="stack-v" style="gap:10px;">
-              <div class="kpi-row p02-kpi-row">
-                <div class="kpi-tile">
-                  <div class="kpi-num">1,740万</div>
-                  <div class="kpi-label">Lean 4 代码行</div>
-                </div>
-                <div class="kpi-tile">
-                  <div class="kpi-num ochre">17.5万+</div>
-                  <div class="kpi-label">编译模块文件</div>
-                </div>
-                <div class="kpi-tile">
-                  <div class="kpi-num red">0 报错</div>
-                  <div class="kpi-label">双验证器通过</div>
-                </div>
+            <ul class="phrase-list compact">
+              <li><strong>黎曼猜想</strong> Lean 4 形式化证明</li>
+              <li><strong>Lean FRO &amp; Mathlib</strong> 零报错编译认证</li>
+              <li><span class="accent-red">严谨边界</span>：人类深度评审仍在进行</li>
+            </ul>
+
+            <div class="lean-code-bar" style="padding:12px 16px;">
+              <div style="display:flex;align-items:center;gap:8px;color:#6ed4c1;font-weight:900;font-size:18px;margin-bottom:4px;">
+                <span class="lean-dot"></span>
+                <span>lean4check · Mathlib4 双验证通过 (0 errors)</span>
               </div>
-
-              <div class="card p02-flow-card">
-                <svg viewBox="0 0 760 144" style="width:100%;height:auto;flex:1;min-height:0;">
-                  <rect x="4" y="6" width="222" height="132" rx="16" fill="#e6f2f0" stroke="#1b5e55" stroke-width="2.5"/>
-                  <text x="115" y="48" text-anchor="middle" font-size="24" font-weight="900" fill="#1b5e55">① 顶尖数学家</text>
-                  <text x="115" y="84" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">构思全局路径</text>
-                  <text x="115" y="118" text-anchor="middle" font-size="22" font-weight="800" fill="#1b5e55">定义证明蓝图</text>
-
-                  <path d="M232 72 L268 72" stroke="#1b5e55" stroke-width="4.5"/>
-                  <polygon points="264,62 280,72 264,82" fill="#1b5e55"/>
-
-                  <rect x="282" y="6" width="206" height="132" rx="16" fill="#faf1df" stroke="#b07219" stroke-width="2.5"/>
-                  <text x="385" y="48" text-anchor="middle" font-size="24" font-weight="900" fill="#b07219">② Claude Agent</text>
-                  <text x="385" y="84" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">千万行推演展开</text>
-                  <text x="385" y="118" text-anchor="middle" font-size="22" font-weight="800" fill="#b07219">循环报错自修复</text>
-
-                  <path d="M494 72 L530 72" stroke="#b07219" stroke-width="4.5"/>
-                  <polygon points="526,62 542,72 526,82" fill="#b07219"/>
-
-                  <rect x="544" y="6" width="212" height="132" rx="16" fill="#fbebe8" stroke="#c2412d" stroke-width="2.5"/>
-                  <text x="650" y="48" text-anchor="middle" font-size="24" font-weight="900" fill="#c2412d">③ Lean 4 铁律</text>
-                  <text x="650" y="84" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">逐行逻辑硬核验</text>
-                  <text x="650" y="118" text-anchor="middle" font-size="22" font-weight="800" fill="#c2412d">不容一丝幻觉</text>
-                </svg>
-
-                <div class="lean-code-bar p02-lean-bar">
-                  <div style="display:flex;align-items:center;gap:10px;color:#6ed4c1;font-weight:900;">
-                    <span class="lean-dot"></span>
-                    <span>lean4check · Mathlib4 双验证通过 (0 errors)</span>
-                  </div>
-                  <div style="color:#ebc06d;font-weight:800;">
-                    核心公式：顶尖专业深度 × 可验证闭环 × Agent 驾驭力
-                  </div>
-                </div>
+              <div style="color:#ebc06d;font-weight:800;font-size:19px;line-height:1.35;">
+                核心公式：专业深度 × 可验证闭环 × Agent 驾驭力
               </div>
+            </div>
+
+            <div class="action-bar" style="margin-top:0;padding-top:0;">
+              <a class="btn primary" href="https://lean-lang.org/" target="_blank" rel="noopener">↗ Lean FRO 官方动态</a>
+              <a class="btn" href="https://github.com/leanprover-community/mathlib4" target="_blank" rel="noopener">↗ Mathlib4</a>
             </div>
           </div>
 
-          <!-- Lower Band: Riemann Hypothesis Visual Intuition (Primes + Zeta Landscape) -->
-          <div class="card border-ochre p02-riemann-band">
-            <div class="p02-riemann-text">
-              <div class="p02-riemann-kicker">数学直觉 · 黎曼猜想在证明什么？</div>
-              <p class="p02-riemann-lead">
-                <strong>质数分布表面杂乱无章</strong>，其实背后藏着精密<span class="accent-pine"><strong>“数学节律”</strong></span>——由黎曼 <strong>ζ(s) 函数</strong>非平凡零点谱精确掌控。
-              </p>
-              <div class="p02-riemann-formula">
-                猜想断言：所有非平凡零点全落在 <strong class="accent-red">Re(s) = 1/2</strong> 临界线上
+          <div class="stack-v">
+            <div class="kpi-row">
+              <div class="kpi-tile">
+                <div class="kpi-num">1,740万</div>
+                <div class="kpi-label">Lean 4 代码行</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-num ochre">17.5万+</div>
+                <div class="kpi-label">编译模块文件</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-num red">0 报错</div>
+                <div class="kpi-label">双验证器通过</div>
               </div>
             </div>
 
-            <figure class="p02-fig-card">
-              <figcaption class="p02-fig-cap pine">质数分布：无序中的 Li(x) 渐近律</figcaption>
-              <div class="p02-fig-img-wrap">
-                <img src="../assets/generated/15_prime_distribution.png" alt="Prime Counting Function pi(x) vs Li(x) and Prime Distribution Barcode" />
-              </div>
-            </figure>
+            <div class="card" style="padding:12px 16px;flex-shrink:0;">
+              <svg viewBox="0 0 760 156" style="width:100%;height:auto;display:block;">
+                <rect x="6" y="8" width="220" height="140" rx="16" fill="#e6f2f0" stroke="#1b5e55" stroke-width="2.5"/>
+                <text x="116" y="48" text-anchor="middle" font-size="24" font-weight="900" fill="#1b5e55">① 顶尖数学家</text>
+                <text x="116" y="88" text-anchor="middle" font-size="21" font-weight="700" fill="#46413b">构思全局路径</text>
+                <text x="116" y="122" text-anchor="middle" font-size="21" font-weight="800" fill="#1b5e55">定义证明蓝图</text>
 
-            <figure class="p02-fig-card">
-              <figcaption class="p02-fig-cap red">黎曼 ζ(s) 函数与 Re(s)=1/2 临界线</figcaption>
-              <div class="p02-fig-img-wrap">
-                <img src="../assets/generated/16_riemann_zeta_critical_line.png" alt="Riemann Zeta Function Critical Strip Contour and Re(s)=1/2 Wave" />
+                <path d="M232 78 L268 78" stroke="#1b5e55" stroke-width="4.5"/>
+                <polygon points="264,68 280,78 264,88" fill="#1b5e55"/>
+
+                <rect x="282" y="8" width="206" height="140" rx="16" fill="#faf1df" stroke="#b07219" stroke-width="2.5"/>
+                <text x="385" y="48" text-anchor="middle" font-size="24" font-weight="900" fill="#b07219">② Claude Agent</text>
+                <text x="385" y="88" text-anchor="middle" font-size="21" font-weight="700" fill="#46413b">千万行推演展开</text>
+                <text x="385" y="122" text-anchor="middle" font-size="21" font-weight="800" fill="#b07219">循环报错自修复</text>
+
+                <path d="M494 78 L530 78" stroke="#b07219" stroke-width="4.5"/>
+                <polygon points="526,68 542,78 526,88" fill="#b07219"/>
+
+                <rect x="544" y="8" width="210" height="140" rx="16" fill="#fbebe8" stroke="#c2412d" stroke-width="2.5"/>
+                <text x="649" y="48" text-anchor="middle" font-size="24" font-weight="900" fill="#c2412d">③ Lean 4 形式验证</text>
+                <text x="649" y="88" text-anchor="middle" font-size="21" font-weight="700" fill="#46413b">逐行逻辑硬核验</text>
+                <text x="649" y="122" text-anchor="middle" font-size="21" font-weight="800" fill="#c2412d">不容一丝幻觉</text>
+              </svg>
+            </div>
+
+            <div class="card border-ochre predict-card">
+              <div class="predict-head">
+                <span class="predict-badge">✦ 趋势预测</span>
+                <span class="predict-sub">从这一案例看见接下来的三大变化</span>
               </div>
-            </figure>
+              <div class="predict-list">
+                <div class="predict-item">
+                  <span class="predict-num">01</span>
+                  <div class="predict-text"><strong>顶级专家涌入大模型公司</strong>：未来将有更多各领域顶尖专家（数学、生物、临床医学等）加入大模型公司，参与模型训练与前沿研究</div>
+                </div>
+                <div class="predict-item">
+                  <span class="predict-num">02</span>
+                  <div class="predict-text"><strong>科研转向“专家 × 验证闭环”</strong>：前沿突破由顶尖学者定义蓝图、模型规模化推演，再由形式化或实验验证闭环收口</div>
+                </div>
+                <div class="predict-item">
+                  <span class="predict-num">03</span>
+                  <div class="predict-text"><strong>医学与垂直领域壁垒重塑</strong>：通用问答趋近免费，顶级专业判断、高质量数据与 Agent 驾驭力决定行业上限</div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       <!-- ===================================================================
-           P03 · ACT 01 · 936 个 AI 科学家 936 篇论文
+           P03 · ACT 01 · 核心观念确立：AI 虽降低入行门槛，但拉大人与人差距
            =================================================================== -->
-      <section class="slide" data-notes="再看同一周（2026年11月19日）发布的重磅研究《A Society of AI Scientists》：35 个人类实验室部署了 936 个自主 AI 智能体，12 周产出 936 篇完整实证研究论文——全部附带可复现代码与数据，甚至自建了同行评审期刊 JAR！对比我们身边很多人打开网页聊两句觉得 AI 不过如此：同一把锤子，为何产出天壤之别？">
-        <div class="s-head">
-          <span class="kicker">ACT 01 · 震撼破题 · 科研生产力跃迁</span>
-          <div class="head-right"><span class="slide-num">03 / 38</span></div>
-        </div>
-        <h1 class="title">同一把锤子，为什么天壤之别？（二）</h1>
-        <div class="body">
-          <div class="phrase-strip">
-            <div class="strip-pill"><strong>2026.11.19</strong> · 35 实验室</div>
-            <div class="strip-pill ochre"><strong>936 个</strong>自主 AI 智能体</div>
-            <div class="strip-pill red">12 周产出 <strong>936 篇实证论文</strong></div>
-          </div>
-
-          <div class="fig-frame" style="flex:1;">
-            <img src="../assets/extracted/society_fig1_ad.png" alt="Society of AI Scientists Fig 1a & 1d" />
-          </div>
-
-          <div class="bottom-bar">
-            <span style="font-size:22px;font-weight:700;color:var(--ink-2);"><em>A Society of AI Scientists</em> (Nov 2026, Fig. 1a &amp; 1d · 点击图片放大)</span>
-            <a class="btn primary" href="https://github.com/alphaXiv/OpenResearch" target="_blank" rel="noopener">↗ OpenResearch 开源仓库</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================================================================
-           P04 · ACT 01 · 核心观念一：AI 急剧放大差距
-           =================================================================== -->
-      <section class="slide" data-notes="这是今天要树立的第一个核心观念：千万不要再信“AI 会拉平人与人之间的差距”！互联网时代，渠道普惠让大众共享长尾红利；AI 时代正相反，语法与苦力执行的旧门槛被抹平后，真正会驾驭 AI 的专业人士效率被放大百倍，人与人的差距只会急剧拉大。">
-        <div class="s-head">
-          <span class="kicker">ACT 01 · 核心观念确立</span>
-          <div class="head-right"><span class="slide-num">04 / 38</span></div>
-        </div>
-        <h1 class="title">第一观念：AI 不会缩小差距，只会<span class="accent-red">急剧放大</span>差距</h1>
+      <section class="slide" data-section="ACT 01 · 核心观念确立" data-notes="从黎曼猜想案例顺理成章引出今天的第一条核心观念：AI 虽降低了入行门槛，但实际上急剧拉大了人与人之间的差距！互联网时代，渠道普惠让大众共享长尾红利；AI 时代正相反，语法与重复操作的旧门槛被抹平后，AI 时代专业知识、判断力变得更加重要。为什么用同一个大模型，专业深、判断准的人能做出天壤之别的结果？下一页我们用一条数学公式彻底讲透！">
+        <span class="slide-num">03 / 42</span>
+        <h1 class="title">AI 虽降低入行门槛，但<span class="accent-red">拉大人与人差距</span></h1>
         <div class="body grid-visual-right">
           <div class="card border-red" style="justify-content:center;gap:22px;">
             <ul class="phrase-list red">
               <li><strong>互联网时代</strong>：渠道普惠，长尾分润</li>
               <li><strong>AI 时代</strong>：产出向头部极化</li>
               <li><strong>旧门槛消失</strong>：语法与重复操作</li>
-              <li><strong>新杠杆暴涨</strong>：专业深度 × 驾驭力</li>
+              <li><strong>新杠杆暴涨</strong>：专业经验 × 上下文驾驭</li>
             </ul>
             <div class="quote-box">
-              <div class="q-text">“执行趋近免费，差距全在驾驭。”</div>
+              <div class="q-text">AI 时代，<br>专业知识、判断力变得更加重要。</div>
             </div>
           </div>
 
@@ -270,7 +217,7 @@
               <circle cx="764" cy="134" r="9" fill="#c2412d"/>
               <rect x="520" y="114" width="228" height="84" rx="12" fill="#c2412d"/>
               <text x="634" y="150" text-anchor="middle" font-size="22" font-weight="900" fill="#ffffff">专业人士 + Agent</text>
-              <text x="634" y="182" text-anchor="middle" font-size="21" font-weight="700" fill="#fdece8">黎曼 / 936 论文</text>
+              <text x="634" y="182" text-anchor="middle" font-size="21" font-weight="700" fill="#fdece8">黎曼猜想形式化证明</text>
               <text x="572" y="366" text-anchor="middle" font-size="22" font-weight="800" fill="#6e665d">停在网页聊天框</text>
               <text x="618" y="456" text-anchor="middle" font-size="23" font-weight="800" fill="#46413b">专业 × AI 驾驭度 →</text>
             </svg>
@@ -279,13 +226,10 @@
       </section>
 
       <!-- ===================================================================
-           P05 · ACT 02 · 大模型只是一个函数 y = f(x) + Garrity 讲课视频截图
+           P04 · ACT 02 · 大模型只是一个函数 y = f(x) + 固定参数与词表 → 专业深度与上下文治理
            =================================================================== -->
-      <section class="slide" data-notes="接下来进入第一性原理，帮各位临床同道彻底祛魅大模型。大模型不是有自主意识的神脑，它本质上就是一个巨大的数学函数 y = f(x)。看左侧威廉姆斯学院数学教授 Thomas A. Garrity 在 PCMI《On Mathematical Maturity》演讲的实景截图，他站在黑板前反复强调：Functions describe the world — It's all function! 当大模型训练完权重固定后，函数 f 对全世界所有人完全相同，决定输出 y 好坏的唯一抓手，就是你的输入 x！">
-        <div class="s-head">
-          <span class="kicker">ACT 02 · 第一性原理 · 用函数思维彻底祛魅</span>
-          <div class="head-right"><span class="slide-num">05 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 02 · 第一性原理 · 函数本质与上下文治理" data-notes="为什么专业能力和临床经验在 AI 时代反而更值钱？用一条第一性原理彻底祛魅大模型：大模型本质就是一个巨大的数学函数 y = f(x)。看左侧威廉姆斯学院数学教授 Thomas A. Garrity 的经典演讲：Functions describe the world — It's all function! 训练完成后，这个函数的千亿参数权重以及那张 Embedding 词表对全世界每一个人都是完全固定不变的！既然函数 f 锁死了，决定输出 y 质量的唯一变量就是你的输入 x——而大模型能够接收、与外界交流的唯一通道就是「上下文（Context）」！所以：第一，你的专业深度和临床经验决定了你能提出什么高质量输入；第二，大家务必把「上下文治理」提到最高战略高度来重视！">
+        <span class="slide-num">04 / 42</span>
         <h1 class="title">祛魅大模型：它只是一个函数 <span class="accent-pine">y = f(x)</span></h1>
         <div class="body grid-2">
           <!-- Left: Real Thomas Garrity Lecture Video Screenshot + Quote -->
@@ -306,33 +250,36 @@
 
           <!-- Right: Function Diagram + 3 Crisp Pillars -->
           <div class="stack-v">
-            <div class="card" style="flex:1.1;justify-content:center;align-items:center;">
+            <div class="card" style="flex:1.05;justify-content:center;align-items:center;">
               <svg viewBox="0 0 640 245" style="width:100%;height:100%;">
-                <rect x="10" y="54" width="174" height="132" rx="18" fill="#e6f2f0" stroke="#1b5e55" stroke-width="3"/>
-                <text x="97" y="108" text-anchor="middle" font-size="32" font-weight="900" fill="#1b5e55">输入 x</text>
-                <text x="97" y="152" text-anchor="middle" font-size="22" font-weight="800" fill="#46413b">文字 / 上下文</text>
+                <rect x="10" y="50" width="174" height="140" rx="18" fill="#e6f2f0" stroke="#1b5e55" stroke-width="3"/>
+                <text x="97" y="102" text-anchor="middle" font-size="31" font-weight="900" fill="#1b5e55">输入 x</text>
+                <text x="97" y="142" text-anchor="middle" font-size="21" font-weight="800" fill="#46413b">唯一交流通道</text>
+                <text x="97" y="172" text-anchor="middle" font-size="21" font-weight="900" fill="#1b5e55">上下文 Context</text>
 
-                <path d="M190 120 L236 120" stroke="#1b5e55" stroke-width="4.5"/>
-                <polygon points="232,110 250,120 232,130" fill="#1b5e55"/>
+                <path d="M190 120 L232 120" stroke="#1b5e55" stroke-width="4.5"/>
+                <polygon points="228,110 246,120 228,130" fill="#1b5e55"/>
 
-                <rect x="252" y="34" width="152" height="172" rx="22" fill="#1b1815"/>
-                <text x="328" y="106" text-anchor="middle" font-size="38" font-weight="900" fill="#6ed4c1">f ( · )</text>
-                <text x="328" y="148" text-anchor="middle" font-size="22" font-weight="800" fill="#faf6ee">权重固定</text>
-                <text x="328" y="182" text-anchor="middle" font-size="21" font-weight="800" fill="#ebc06d">人人相同</text>
+                <rect x="248" y="28" width="166" height="184" rx="22" fill="#1b1815"/>
+                <text x="331" y="94" text-anchor="middle" font-size="36" font-weight="900" fill="#6ed4c1">f ( · )</text>
+                <text x="331" y="138" text-anchor="middle" font-size="20" font-weight="800" fill="#faf6ee">参数权重固定</text>
+                <text x="331" y="168" text-anchor="middle" font-size="20" font-weight="800" fill="#faf6ee">词表矩阵固定</text>
+                <text x="331" y="198" text-anchor="middle" font-size="19" font-weight="800" fill="#ebc06d">对人人完全相同</text>
 
-                <path d="M410 120 L456 120" stroke="#c2412d" stroke-width="4.5"/>
-                <polygon points="452,110 470,120 452,130" fill="#c2412d"/>
+                <path d="M420 120 L460 120" stroke="#c2412d" stroke-width="4.5"/>
+                <polygon points="456,110 474,120 456,130" fill="#c2412d"/>
 
-                <rect x="472" y="54" width="158" height="132" rx="18" fill="#fbebe8" stroke="#c2412d" stroke-width="3"/>
-                <text x="551" y="108" text-anchor="middle" font-size="32" font-weight="900" fill="#c2412d">输出 y</text>
-                <text x="551" y="152" text-anchor="middle" font-size="22" font-weight="800" fill="#46413b">下一串文字</text>
+                <rect x="476" y="50" width="154" height="140" rx="18" fill="#fbebe8" stroke="#c2412d" stroke-width="3"/>
+                <text x="553" y="102" text-anchor="middle" font-size="31" font-weight="900" fill="#c2412d">输出 y</text>
+                <text x="553" y="142" text-anchor="middle" font-size="21" font-weight="800" fill="#46413b">推理与决策</text>
+                <text x="553" y="172" text-anchor="middle" font-size="21" font-weight="800" fill="#c2412d">取决于输入 x</text>
               </svg>
             </div>
-            <div class="card border-pine" style="flex:0.9;justify-content:center;">
-              <ul class="phrase-list">
-                <li><strong>权重锁定</strong> ＝ 数学函数 <strong>f</strong> 固定不变</li>
-                <li>文字进（<strong>x</strong>）→ 预测文字出（<strong>y</strong>）</li>
-                <li>唯一抓手：精心构造<strong>输入 x</strong></li>
+            <div class="card border-pine" style="flex:0.95;justify-content:center;">
+              <ul class="phrase-list compact">
+                <li><strong>参数与 Embedding 词表固定</strong>：函数 <strong>f</strong> 人人相同</li>
+                <li><strong>专业与经验极其重要</strong>：决定你构造什么输入 <strong>x</strong></li>
+                <li><strong>唯一外部通道 ＝ 上下文</strong>：必须高度重视<strong>上下文治理</strong></li>
               </ul>
             </div>
           </div>
@@ -342,15 +289,12 @@
       <!-- ===================================================================
            P06 · ACT 02 · 交互动画：文字接龙与上下文分化
            =================================================================== -->
-      <section class="slide" data-notes="大模型到底怎么运转？它就是纯粹的“文字接龙”：输入一串字 x，函数预测出下一个字，再把新字拼回原来的输入里，整体作为新的 x 再进函数循环！整串接龙的长度就是“上下文（Context）”。现在我现场点击演示：对比精准开头与模糊开头，看每一步概率分布如何彻底分化！">
-        <div class="s-head">
-          <span class="kicker">ACT 02 · 自回归推理与上下文分化</span>
-          <div class="head-right">
-            <span class="demo-cue">▶ 现场点击互动演示</span>
-            <span class="slide-num">06 / 38</span>
-          </div>
+      <section class="slide" data-section="ACT 02 · 自回归推理与上下文分化" data-notes="大模型到底怎么运转？它就是纯粹的“文字接龙”：输入一串字 x，函数预测出下一个字，再把新字拼回原来的输入里，整体作为新的 x 再进函数循环！整串接龙的长度就是“上下文（Context）”。现在我现场点击演示：对比精准开头与模糊开头，看每一步概率分布如何彻底分化！">
+        <span class="slide-num">05 / 42</span>
+        <div class="title-row">
+          <h1 class="title">大模型如何运转？<span class="accent-pine">文字接龙</span>与上下文</h1>
+          <span class="demo-cue">▶ 现场点击互动演示</span>
         </div>
-        <h1 class="title">大模型如何运转？<span class="accent-pine">文字接龙</span>与上下文</h1>
         <div class="body grid-visual-left">
           <div class="card border-pine" style="gap:12px;">
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
@@ -390,18 +334,15 @@
       </section>
 
       <!-- ===================================================================
-           P07 · ACT 02 · 热词祛魅：从提示词到 Agent/Harness
+           P06 · ACT 02 · 热词祛魅：大模型之外的一切，本质都在治理上下文
            =================================================================== -->
-      <section class="slide" data-notes="过去两年 AI 圈热词满天飞：Prompt、Workflow、Skill、MCP、Memory、Agent、Harness……本质全在干同一件事——自动化帮你构造更高质量的输入 x！大模型是奔腾野马，外部套上的一切缰绳护栏就是 Harness。课后强烈推荐看 B 站【闪客】这期底层拆解视频。">
-        <div class="s-head">
-          <span class="kicker">ACT 02 · 热词祛魅 · 万变不离其宗</span>
-          <div class="head-right"><span class="slide-num">07 / 38</span></div>
-        </div>
-        <h1 class="title">热词祛魅：从提示词到 Agent，全在治理 <span class="accent-red">x</span></h1>
+      <section class="slide" data-section="ACT 02 · 上下文最高总纲 · 万变不离其宗" data-notes="把上下文管理提到战略高度来看：因为大模型对外界唯一交流的通道就是上下文，所以除了参数与词表固定的大模型本体之外，过去两年涌现的所有热词——Prompt、Workflow、RAG、Wiki、Skill、MCP、Memory、Agent、Harness——本质上全都在干同一件事：系统化地治理与组织上下文！不管外面挂了 MCP 也好、外部知识库也好、Agent 也好，本质都在围绕上下文服务。大模型是奔腾野马，外部套上的一切缰绳护栏就是 Harness。课后强烈推荐看 B 站【闪客】这期底层拆解视频。">
+        <span class="slide-num">06 / 42</span>
+        <h1 class="title">从提示词到 Harness，本质上都是在治理<span class="accent-red">上下文</span></h1>
         <div class="body">
           <div class="phrase-strip">
-            <div class="strip-pill">Prompt → RAG → Agent → <strong>Harness</strong></div>
-            <div class="strip-pill ochre">热词常变，<strong>构造输入 x 本质不变</strong></div>
+            <div class="strip-pill"><strong>模型本体之外的一切</strong> ＝ 上下文治理</div>
+            <div class="strip-pill ochre">RAG · MCP · Agent 全在服务<strong>唯一接口</strong></div>
             <div class="strip-pill red">模型 ＝ 野马；外部一切 ＝ <strong>缰绳</strong></div>
           </div>
 
@@ -411,7 +352,7 @@
               <rect x="16" y="205" width="276" height="186" rx="18" fill="#efeae0" stroke="#a69c8e" stroke-width="2.5"/>
               <text x="154" y="256" text-anchor="middle" font-size="26" font-weight="900" fill="#46413b">1. 提示词工程</text>
               <text x="154" y="298" text-anchor="middle" font-size="22" font-weight="700" fill="#6e665d">Prompt</text>
-              <text x="154" y="348" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">手工单次拼装 x</text>
+              <text x="154" y="348" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">手工单次编写上下文</text>
 
               <path d="M298 276 L332 246" stroke="#6e665d" stroke-width="4.5"/>
 
@@ -420,7 +361,7 @@
               <text x="476" y="196" text-anchor="middle" font-size="26" font-weight="900" fill="#b07219">2. 工作流 / RAG</text>
               <text x="476" y="242" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">固定流水线</text>
               <text x="476" y="296" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">按需把文献片段</text>
-              <text x="476" y="332" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">自动塞进输入 x</text>
+              <text x="476" y="332" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">自动注入上下文</text>
 
               <path d="M620 218 L654 188" stroke="#b07219" stroke-width="4.5"/>
 
@@ -429,19 +370,18 @@
               <text x="801" y="134" text-anchor="middle" font-size="27" font-weight="900" fill="#1b5e55">3. 智能体 Agent</text>
               <text x="801" y="178" text-anchor="middle" font-size="22" font-weight="800" fill="#46413b">Skill · MCP · Memory</text>
               <text x="801" y="236" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">读文件 · 跑代码</text>
-              <text x="801" y="274" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">结果循环喂回 x</text>
+              <text x="801" y="274" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">结果循环写回上下文</text>
               <text x="801" y="338" text-anchor="middle" font-size="22" font-weight="900" fill="#1b5e55">上下文自动化引擎</text>
 
               <path d="M948 152 L982 122" stroke="#1b5e55" stroke-width="4.5"/>
 
               <!-- Stage 4 -->
               <rect x="988" y="20" width="276" height="371" rx="20" fill="#1b1815" stroke="#c2412d" stroke-width="3.5"/>
-              <text x="1126" y="78" text-anchor="middle" font-size="30" font-weight="900" fill="#ebc06d">4. Harness</text>
-              <text x="1126" y="122" text-anchor="middle" font-size="23" font-weight="800" fill="#faf6ee">上下文工程总成</text>
-              <text x="1126" y="182" text-anchor="middle" font-size="23" font-weight="800" fill="#6ed4c1">缰绳 · 马鞍 · 护栏</text>
-              <text x="1126" y="238" text-anchor="middle" font-size="22" font-weight="700" fill="#d4cbc0">压控噪声 + 检验闭环</text>
-              <rect x="1012" y="302" width="228" height="58" rx="12" fill="#c2412d"/>
-              <text x="1126" y="339" text-anchor="middle" font-size="22" font-weight="900" fill="#ffffff">全在构造极致 x</text>
+              <text x="1126" y="108" text-anchor="middle" font-size="32" font-weight="900" fill="#ebc06d">4. Harness</text>
+              <text x="1126" y="162" text-anchor="middle" font-size="24" font-weight="800" fill="#faf6ee">上下文工程总成</text>
+              <line x1="1036" y1="204" x2="1216" y2="204" stroke="#ebc06d" stroke-opacity="0.35" stroke-width="2"/>
+              <text x="1126" y="258" text-anchor="middle" font-size="24" font-weight="800" fill="#6ed4c1">缰绳 · 马鞍 · 护栏</text>
+              <text x="1126" y="316" text-anchor="middle" font-size="22" font-weight="700" fill="#d4cbc0">压控噪声 + 检验闭环</text>
             </svg>
           </div>
 
@@ -455,11 +395,8 @@
       <!-- ===================================================================
            P08 · ACT 03 · 透视单次请求：6 层上下文解剖
            =================================================================== -->
-      <section class="slide" data-notes="很多人以为，发一句话给 Agent，大模型就只看到这一句话。错！背后 Agent 悄悄塞进了系统提示词、长期记忆、所有挂载的 Skill 与 MCP 工具定义、以及整段历史报错日志！这就是为什么不同 Agent 表现不同——高手的克制，就是只挂当前必需工具，守住信噪比。">
-        <div class="s-head">
-          <span class="kicker">ACT 03 · 驾驭上下文 · 切开 Agent 黑盒</span>
-          <div class="head-right"><span class="slide-num">08 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 03 · 驾驭上下文 · 切开 Agent 黑盒" data-notes="很多人以为，发一句话给 Agent，大模型就只看到这一句话。错！背后 Agent 悄悄塞进了系统提示词、长期记忆、所有挂载的 Skill 与 MCP 工具定义、以及整段历史报错日志！这就是为什么不同 Agent 表现不同——高效使用的关键，是只挂当前必需工具，守住信噪比。">
+        <span class="slide-num">07 / 42</span>
         <h1 class="title">透视单次请求：Agent 悄悄注入了哪些上下文？</h1>
         <div class="body grid-visual-left">
           <div class="fig-frame" style="padding:12px;">
@@ -467,17 +404,17 @@
               <!-- Left: Bloated -->
               <text x="200" y="36" text-anchor="middle" font-size="25" font-weight="900" fill="#c2412d">❌ 臃肿配置（低信噪比）</text>
               <rect x="24" y="54" width="352" height="62" rx="12" fill="#2c2723"/>
-              <text x="200" y="94" text-anchor="middle" font-size="22" font-weight="800" fill="#faf6ee">① System Prompt 人设铁律</text>
+              <text x="200" y="94" text-anchor="middle" font-size="22" font-weight="800" fill="#faf6ee">① System Prompt 系统指令</text>
 
               <rect x="24" y="124" width="352" height="58" rx="12" fill="#46413b"/>
               <text x="200" y="162" text-anchor="middle" font-size="22" font-weight="800" fill="#faf6ee">② Memory 跨会话记忆</text>
 
               <rect x="24" y="190" width="352" height="72" rx="12" fill="#b07219"/>
-              <text x="200" y="234" text-anchor="middle" font-size="22" font-weight="900" fill="#ffffff">③ 20+ Skills / MCP（白烧算力）</text>
+              <text x="200" y="234" text-anchor="middle" font-size="22" font-weight="900" fill="#ffffff">③ 20+ Skills / MCP（冗余占用）</text>
 
               <rect x="24" y="270" width="352" height="130" rx="12" fill="#c2412d"/>
               <text x="200" y="326" text-anchor="middle" font-size="23" font-weight="900" fill="#ffffff">④ 冗长历史 + 报错栈</text>
-              <text x="200" y="366" text-anchor="middle" font-size="21" font-weight="700" fill="#fdece8">未清理试错垃圾占 60%+</text>
+              <text x="200" y="366" text-anchor="middle" font-size="21" font-weight="700" fill="#fdece8">未清理历史噪声占 60%+</text>
 
               <rect x="24" y="408" width="352" height="52" rx="12" fill="#6e665d"/>
               <text x="200" y="443" text-anchor="middle" font-size="21" font-weight="800" fill="#ffffff">⑤ 工具原始长返回</text>
@@ -486,7 +423,7 @@
               <text x="200" y="503" text-anchor="middle" font-size="22" font-weight="900" fill="#ffffff">⑥ 你的当前输入（冰山一角）</text>
 
               <!-- Right: Lean -->
-              <text x="616" y="36" text-anchor="middle" font-size="25" font-weight="900" fill="#1b5e55">✅ 高手配置（高信噪比）</text>
+              <text x="616" y="36" text-anchor="middle" font-size="25" font-weight="900" fill="#1b5e55">✅ 精简配置（高信噪比）</text>
               <rect x="440" y="54" width="352" height="62" rx="12" fill="#2c2723"/>
               <text x="616" y="94" text-anchor="middle" font-size="22" font-weight="800" fill="#faf6ee">① 精炼 System Prompt</text>
 
@@ -512,7 +449,7 @@
               <div style="font-size:22px;font-weight:900;color:var(--ink-1);">单次请求真实 Token 构成</div>
               <div>
                 <div style="display:flex;justify-content:space-between;font-size:22px;font-weight:800;color:var(--terracotta);">
-                  <span>臃肿插件 + 历史垃圾</span><span>92%</span>
+                  <span>冗余工具 + 历史噪声</span><span>92%</span>
                 </div>
                 <div style="height:18px;border-radius:99px;background:#efeae0;overflow:hidden;margin-top:5px;display:flex;">
                   <div style="width:92%;height:100%;background:var(--terracotta);"></div>
@@ -521,7 +458,7 @@
               </div>
               <div>
                 <div style="display:flex;justify-content:space-between;font-size:22px;font-weight:800;color:var(--pine);">
-                  <span>克制挂载（留白推理）</span><span>72%</span>
+                  <span>按需挂载（留白推理）</span><span>72%</span>
                 </div>
                 <div style="height:18px;border-radius:99px;background:#efeae0;overflow:hidden;margin-top:5px;display:flex;">
                   <div style="width:28%;height:100%;background:var(--ochre);"></div>
@@ -529,18 +466,18 @@
                 </div>
               </div>
               <div style="font-size:22px;font-weight:700;color:var(--ink-3);line-height:1.35;">
-                每多挂 1 个 MCP，每轮对话都在重复烧上下文！
+                每多挂 1 个 MCP，每轮请求都会重复消耗上下文
               </div>
             </div>
 
             <ul class="phrase-list compact">
               <li>用户输入只是<strong>冰山一角</strong></li>
               <li>不同 Agent 隐性开销<strong>差距巨大</strong></li>
-              <li><span class="accent-pine">高手克制</span>：按需启用，用完即关</li>
+              <li><span class="accent-pine">按需挂载</span>：用时启用，用完即关</li>
             </ul>
 
             <div style="padding:12px 16px;border-radius:12px;background:#1b1815;color:#ebc06d;font-size:22px;font-weight:900;text-align:center;">
-              铁律：守住信噪比，绝不常驻冗余插件
+              原则：保持高信噪比，不常驻冗余插件
             </div>
           </div>
         </div>
@@ -549,12 +486,9 @@
       <!-- ===================================================================
            P09 · ACT 03 · 物理极限：O(N²) 与中间迷失
            =================================================================== -->
-      <section class="slide" data-notes="为什么不能把十几篇 PDF 直接拖进对话窗口？两个硬性物理极限：第一，标准自注意力计算量随长度呈 O(N²) 平方级暴涨，长度增加 10 倍，计算量暴涨 100 倍！哪怕标称 1M Token 也绝不能塞满；第二，窗口越长，模型越容易出现“中间迷失（Lost in the Middle）”和上下文腐烂，质量骤降。">
-        <div class="s-head">
-          <span class="kicker">ACT 03 · 驾驭上下文 · 物理与认知极限</span>
-          <div class="head-right"><span class="slide-num">09 / 38</span></div>
-        </div>
-        <h1 class="title">物理极限：为什么上下文越长反而<span class="accent-red">“变傻”</span>？</h1>
+      <section class="slide" data-section="ACT 03 · 驾驭上下文 · 物理与认知极限" data-notes="为什么不能把十几篇 PDF 直接拖进对话窗口？两个硬性物理极限：第一，标准自注意力计算量随长度呈 O(N²) 平方级暴涨，长度增加 10 倍，计算量暴涨 100 倍！哪怕标称 1M Token 也绝不能塞满；第二，窗口越长，模型越容易出现“中间迷失（Lost in the Middle）”和上下文腐烂，质量骤降。">
+        <span class="slide-num">08 / 42</span>
+        <h1 class="title">为什么上下文越长反而<span class="accent-red">“变傻”</span>？</h1>
         <div class="body">
           <div class="phrase-strip">
             <div class="strip-pill">算力 <strong>O(N²)</strong> 暴涨（长 ×10 → 算力 ×100）</div>
@@ -576,15 +510,12 @@
       <!-- ===================================================================
            P10 · ACT 03 · 交互演示：压缩 / 开新窗 / 记忆
            =================================================================== -->
-      <section class="slide" data-notes="既然窗口会腐烂，实战中到底怎么管？三条清晰决策铁律：第一，同一长任务做完一个里程碑（如清洗完准备画图），立刻执行 /compact 剥离试错垃圾；第二，切换无关新课题直接开新窗口；第三，跨项目长期规范写进 Memory 或 Skill。现在我现场点击高亮按钮执行 /compact！">
-        <div class="s-head">
-          <span class="kicker">ACT 03 · 上下文实战治理</span>
-          <div class="head-right">
-            <span class="demo-cue">▶ 现场点击 /compact</span>
-            <span class="slide-num">10 / 38</span>
-          </div>
+      <section class="slide" data-section="ACT 03 · 上下文实战治理" data-notes="既然窗口会腐烂，实战中到底怎么管？三条清晰决策原则：第一，同一长任务做完一个里程碑（如清洗完准备画图），立刻执行 /compact 剥离中间试错噪声；第二，切换无关新课题直接开新窗口；第三，跨项目长期规范写进 Memory 或 Skill。现在我现场点击高亮按钮执行 /compact！">
+        <span class="slide-num">09 / 42</span>
+        <div class="title-row">
+          <h1 class="title">上下文实战治理：<span class="accent-pine">压缩</span>、开新窗与记忆</h1>
+          <span class="demo-cue">▶ 现场点击 /compact</span>
         </div>
-        <h1 class="title">上下文实战治理：<span class="accent-pine">压缩</span>、开新窗与记忆</h1>
         <div class="body grid-visual-left">
           <div class="terminal">
             <div class="term-bar">
@@ -616,185 +547,225 @@
 
           <div class="stack-v">
             <div class="card border-pine" style="flex:1;justify-content:center;">
-              <h3>① 何时 <span class="accent-pine">/compact</span>？</h3>
-              <p>阶段完工时（清洗完→画图）</p>
+              <h3>① 定期执行 <span class="accent-pine">/compact</span></h3>
+              <p>养成阶段压缩习惯（如清洗完→画图），剥离废代码与报错</p>
             </div>
             <div class="card border-red" style="flex:1;justify-content:center;">
-              <h3>② 何时<span class="accent-red">开新窗口</span>？</h3>
-              <p>换无关课题或思路被污染</p>
+              <h3>② 换主题必<span class="accent-red">另开新窗</span></h3>
+              <p>绝不在同一窗口混聊不同课题，防止上下文串味污染</p>
             </div>
             <div class="card border-ochre" style="flex:1;justify-content:center;">
-              <h3>③ 何时用 <span class="accent-ochre">Memory</span>？</h3>
-              <p>跨项目长期规范（配色/字体）</p>
+              <h3>③ 长期规范进 <span class="accent-ochre">Memory</span></h3>
+              <p>跨项目固定偏好（配色/字体/目录规范）按需持久化</p>
             </div>
           </div>
         </div>
       </section>
 
       <!-- ===================================================================
-           P11 · ACT 03 · 多智能体与子代理：上下文隔离的利与弊（含 KV Cache 动画）
+           P10 · ACT 03 · 真实 /compact 现场解剖（本套课件制作实测数据）
            =================================================================== -->
-      <section class="slide" data-notes="讲完单窗口压缩，再看更进阶的上下文策略：多智能体协作与子代理（Subagent）！什么时候该派子代理？当任务之间依赖性弱、没有强上下游串联、可以并行分工时——比如批量核对 20 篇参考文献，或者就像刚才我们制作这套幻灯片时，Antigravity 自己就派出了多个子代理并行画图！好处极其明显：给子代理单独开一个 100% 纯净的独立上下文，不受主会话噪声干扰，干得又快又准。但千万小心它的致命陷阱：如果子代理不懂克制，把几万字原始全文直接吐回主代理，主代理上下文瞬间爆炸！更本质的硬件真相是：上下文存在云端厂商昂贵的 GPU 显存 KV Cache 里，不像我们本地电脑内存满了还能借 SSD 虚拟内存扩容——KV Cache 一旦被挤爆，轻则触发重算降速，重则直接截断降质！现场点击切换两个模式，直观感受一下！">
-        <div class="s-head">
-          <span class="kicker">ACT 03 · 上下文进阶 · 多智能体与子代理协作</span>
-          <div class="head-right">
-            <span class="demo-cue">▶ 切换模式演示 KV Cache</span>
-            <span class="slide-num">11 / 38</span>
-          </div>
+      <section class="slide" data-section="ACT 03 · 上下文实战 · 真实 /compact 现场解剖" data-notes="刚才只是模拟演示，现在给大家看一个 100% 真实的案例——就是制作今天这套幻灯片时，我在电脑上刚刚执行的一次真实 /compact 日志！左图：我只提了一个 20 字的小需求（在第 3 页插入一句关于专业知识与判断力的话），智能体在后台为了查源码、改代码、截图质检，短短 32 步就膨胀出了 24.8K 过程噪声，把总上下文推到了 42,375 Tokens；执行 /compact 后，系统底座 12.4K 保持不动，而 30K 对话历史被浓缩成了 3.7K 的 7 段式结构化「交班病历」（压缩 8.2 倍），原本读入的 3.9 万字源码、2 张 PNG 截图和报错日志全部从活跃窗口剥离，冷存到硬盘日志里并不丢失。右图更震撼：做完这整套 40 多页幻灯片，真实上下文像心电图一样先后经历了 8 次 /compact，最高峰曾飙到 394K Tokens，一刀压回 15.8K（压降 96%），正是靠这种定期写「交班小结」的机制，AI 才能在超长复杂任务里始终保持清醒。">
+        <span class="slide-num">10 / 42</span>
+        <div class="title-row">
+          <h1 class="title">真实 <span class="accent-pine">/compact</span> 现场解剖：压缩前后发生了什么？</h1>
+          <span class="tag" style="font-size:18px;padding:5px 12px;">本套课件制作实测日志</span>
         </div>
-        <h1 class="title">多智能体与子代理：<span class="accent-pine">隔离红利</span>与 <span class="accent-red">KV Cache</span> 陷阱</h1>
-        <div class="body grid-visual-left">
-          <!-- Left: Interactive Subagent & Cloud GPU KV Cache Simulator -->
-          <div class="sa-panel">
-            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-              <div style="display:flex;gap:8px;">
-                <button class="btn active-pill" data-sa-mode="good">✅ 精炼摘要回传</button>
-                <button class="btn" data-sa-mode="bad">💥 长输出挤爆演示</button>
-              </div>
-              <div style="display:flex;gap:8px;">
-                <button class="btn btn-demo" id="btn-sa-run">⚡ 运行协同演示</button>
-                <button class="btn" id="btn-sa-reset">↺</button>
-              </div>
-            </div>
-
-            <div class="kv-header-row">
-              <span id="kv-pct-label" style="color:#6ed4c1;">主代理云端 KV Cache：38%（健康）</span>
-            </div>
-
-            <div class="kv-meter-track" id="kv-meter-track">
-              <div id="kv-seg-base" class="kv-seg" style="width:38%;background:#46413b;">主窗核心 38%</div>
-              <div id="kv-seg-ret" class="kv-seg" style="width:0%;background:#1b5e55;"></div>
-            </div>
-
-            <div class="sa-bus-row" id="sa-bus-row">
-              <span>↓ 待派发</span><span>↓ 待派发</span><span>↓ 待派发</span>
-            </div>
-
-            <div class="sa-workers-grid">
-              <div class="sa-worker-card" id="sa-w-1">
-                <div style="font-size:22px;font-weight:900;color:#ebc06d;">子代理 A · 核文献</div>
-                <div style="font-size:22px;color:#d4cbc0;font-weight:700;">独立窗 · 20 篇 PMID</div>
-                <div class="sa-mini-bar"><div class="sa-mini-fill" id="sa-fill-1"></div></div>
-                <div id="sa-stat-1" style="font-size:22px;font-weight:700;color:#b8afa4;line-height:1.3;">纯净隔离 · 待命</div>
-              </div>
-              <div class="sa-worker-card" id="sa-w-2">
-                <div style="font-size:22px;font-weight:900;color:#6ed4c1;">子代理 B · 并行绘图</div>
-                <div style="font-size:22px;color:#d4cbc0;font-weight:700;">独立窗 · 渲染成图</div>
-                <div class="sa-mini-bar"><div class="sa-mini-fill" id="sa-fill-2"></div></div>
-                <div id="sa-stat-2" style="font-size:22px;font-weight:700;color:#b8afa4;line-height:1.3;">纯净隔离 · 待命</div>
-              </div>
-              <div class="sa-worker-card" id="sa-w-3">
-                <div style="font-size:22px;font-weight:900;color:#f28b78;">子代理 C · 查指南</div>
-                <div style="font-size:22px;color:#d4cbc0;font-weight:700;">独立窗 · 原文摘录</div>
-                <div class="sa-mini-bar"><div class="sa-mini-fill" id="sa-fill-3"></div></div>
-                <div id="sa-stat-3" style="font-size:22px;font-weight:700;color:#b8afa4;line-height:1.3;">纯净隔离 · 待命</div>
-              </div>
-            </div>
-
-            <div class="sa-verdict-box" id="sa-verdict-box">
-              👆 点击「⚡ 运行协同演示」：观察子代理独立隔离 + 仅回传精炼摘要
-            </div>
+        <div class="body" style="gap:12px;">
+          <div class="fig-frame" style="flex:1;min-height:0;padding:8px 12px;">
+            <img src="../assets/generated/19_real_compact_anatomy.png" alt="本次 /compact 精确解剖与制作本套课件全程 8 次压缩真实曲线" />
           </div>
 
-          <!-- Right: Crisp Decision Rules & Hardware Reality -->
-          <div class="stack-v">
-            <div class="card border-pine" style="flex:1;justify-content:center;gap:10px;">
-              <h3 style="margin:0;">✅ 何时派子代理？（利）</h3>
-              <ul class="phrase-list compact">
-                <li><strong>弱依赖可并行</strong>：核文献 / 批量绘图</li>
-                <li>本课件即由 <strong>Antigravity 子代理</strong>并行出图</li>
-                <li><strong>独立纯净上下文</strong>：无污染、精度更高</li>
+          <div class="compact-audit-grid">
+            <div class="compact-audit-card red">
+              <div class="compact-audit-head">
+                <h3>① 剥离了什么（−26.3K）</h3>
+                <span class="compact-audit-badge">冷存磁盘</span>
+              </div>
+              <ul class="compact-audit-list">
+                <li><strong>源码全文</strong>：读入 3.9 万字源码（16.9K）</li>
+                <li><strong>视觉与日志</strong>：2 张 PNG 截图与报错 diff</li>
+                <li><strong>非永久删除</strong>：过程冷存磁盘，仅移出活跃窗</li>
               </ul>
             </div>
 
-            <div class="card border-red" style="flex:1.15;justify-content:space-between;gap:10px;">
-              <h3 style="margin:0;">⚠ 致命陷阱：KV Cache 挤爆（弊）</h3>
-              <ul class="phrase-list red compact">
-                <li><strong>长输出回灌</strong> → 瞬间挤爆主窗</li>
-                <li>上下文驻留<strong>云端 GPU 显存 KV Cache</strong></li>
-                <li><strong>≠ 本地内存</strong>（无法借 SSD 虚拟扩容）</li>
-              </ul>
-              <div style="padding:10px 14px;border-radius:10px;background:var(--ochre-soft);border-left:5px solid var(--ochre);font-size:22px;font-weight:900;color:#7c4d0c;">
-                铁律：子代理只回传极简摘要与路径！
+            <div class="compact-audit-card pine">
+              <div class="compact-audit-head">
+                <h3>② 保留了什么（16.0K）</h3>
+                <span class="compact-audit-badge">7 段交班病历</span>
               </div>
+              <ul class="compact-audit-list">
+                <li><strong>固定底座</strong>：系统 + 工具声明 12.4K（不变）</li>
+                <li><strong>核心脉络</strong>：3.7K 摘要（总览·进展·排错）</li>
+                <li><strong>续跑指针</strong>：文件行号、待办与学术红线</li>
+              </ul>
+            </div>
+
+            <div class="compact-audit-card ochre">
+              <div class="compact-audit-head">
+                <h3>③ 操作前后 3 项变化</h3>
+                <span class="compact-audit-badge">轻装续跑</span>
+              </div>
+              <ul class="compact-audit-list">
+                <li><strong>体量骤降</strong>：历史 30.0K → 3.7K（<strong>8.2×</strong>）</li>
+                <li><strong>形态跃迁</strong>：32 步流水账 ➔ 结构化病历</li>
+                <li><strong>缓存重建</strong>：KV Cache 归零，次轮热命中</li>
+              </ul>
             </div>
           </div>
         </div>
       </section>
 
       <!-- ===================================================================
-           P11 · ACT 03 · RAG 原理与 PDF 预处理
+           P11 · ACT 03 · 子代理（Subagent）：原理、优缺点与适用场景推导
            =================================================================== -->
-      <section class="slide" data-notes="写正式医学论文或综述时，手里动辄几百篇指南和文献，绝不能直接硬塞进对话窗口！正确做法是先做文本预处理：把复杂排版 PDF 转为干净的 Markdown，语义切片向量化后常驻在本地电脑，让 Agent 通过 RAG 按需召回。两大不可替代优点：一极省上下文，二强力防幻觉、句句可溯源原文！">
-        <div class="s-head">
-          <span class="kicker">ACT 03 · 长文本终极外挂 · RAG 检索增强</span>
-          <div class="head-right"><span class="slide-num">12 / 38</span></div>
-        </div>
-        <h1 class="title">长文本终极外挂：<span class="accent-pine">RAG</span> 原理与预处理</h1>
+      <section class="slide" data-section="ACT 03 · 上下文进阶 · 子代理原理与适用场景" data-notes="讲完单窗口的 /compact 压缩，再看一个进阶但非常实用的概念：什么是子代理（Subagent）？大家看左边这幅示意图：主代理就像总控医生，当遇到一批可以拆开的活时，它可以临时派出几个独立的专职助手——也就是子代理。最核心的特征是：每个子代理都拥有一块全新、100% 干净的独立上下文空间，完全不受主窗口前面聊过什么、报过什么错的影响。理解了原理，我们再看它的优缺点：优势很明显——第一，上下文彻底隔离不串味、精度高；第二，多个子代理可以同时并行提速。但缺点同样出在上下文上——如果每个子代理干完活，把几万字原始全文或冗长日志一股脑全吐回主代理，主代理的上下文和云端 GPU 显存 KV Cache 瞬间就会被挤爆；而且子代理彼此隔绝，没法实时互通中间状态。由优缺点顺理成章就能推导出「什么时候最适合用子代理」的两大判据：第一，任务之间彼此没有强依赖、可以并行展开；第二，返回结果必须短小精炼、偏「判断性或结论性」（比如核对一致/异常、是/否、简短摘要或文件路径），而不是返回大段长文。在医学科研中，批量核对 20 篇参考文献（逐篇查 PMID、核对数据和引文真伪）、多篇文献纳排初筛、并行校验多张图表，就是子代理发挥威力的最佳场景！">
+        <span class="slide-num">11 / 42</span>
+        <h1 class="title"><span class="accent-pine">子代理</span>（Subagent）：原理、优缺点与适用场景</h1>
         <div class="body">
-          <div class="phrase-strip">
-            <div class="strip-pill red">禁忌：数百篇 PDF 绝不硬塞窗口</div>
-            <div class="strip-pill ochre">预处理：<strong>PDF → Markdown → 切片</strong></div>
-            <div class="strip-pill">双优点：<strong>省上下文 + 强力防幻觉</strong></div>
-          </div>
+          <div class="ed-split">
+            <!-- Left: ① What is a Subagent? Schematic + Crisp Definition -->
+            <div class="ed-fig-col">
+              <div class="ed-fig-card">
+                <img src="../assets/generated/20_subagent_architecture.png" alt="子代理架构示意图：主代理并行派发无依赖子任务至独立干净上下文，对比短结论回传与长文回灌挤爆风险" />
+                <div class="ed-fig-cap">① 子代理工作原理：并行派发 → 独占纯净上下文 → 仅回传短结论（点击放大）</div>
+              </div>
+              <div class="ed-dark-note">
+                <strong>① 什么是子代理：</strong>主代理按需派出的<strong>独立专职助手</strong>——从零开启干净上下文，不受主窗历史干扰，完成后仅交回结果。
+              </div>
+            </div>
 
-          <div class="fig-frame" style="flex:1;padding:14px;">
-            <svg viewBox="0 0 1280 420" style="width:100%;height:100%;">
-              <!-- Node 1 -->
-              <rect x="14" y="76" width="234" height="258" rx="18" fill="#fbebe8" stroke="#c2412d" stroke-width="3"/>
-              <text x="131" y="138" text-anchor="middle" font-size="26" font-weight="900" fill="#c2412d">数百篇文献</text>
-              <text x="131" y="190" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">NCCN / CSCO 指南</text>
-              <text x="131" y="232" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">临床 RCT 原文</text>
-              <text x="131" y="294" text-anchor="middle" font-size="22" font-weight="900" fill="#c2412d">❌ 直接拖入即爆</text>
+            <!-- Right: ② Pros -> ③ Cons (Context Return) -> ④ Derived Best Use Cases -->
+            <div class="ed-cards-col">
+              <div class="ed-card pine">
+                <div class="ed-card-head">
+                  <div class="ed-card-title">② 核心优势：干净隔离 + 并行提速</div>
+                  <span class="ed-card-badge">优势</span>
+                </div>
+                <div class="ed-card-body">
+                  为每个子任务开辟<strong>全新干净的独立上下文空间</strong>，不受前序对话与噪声污染；彼此无依赖的任务可<strong>同时并行</strong>执行，速度与精度双升。
+                </div>
+              </div>
 
-              <path d="M254 205 L292 205" stroke="#46413b" stroke-width="4.5"/>
-              <polygon points="288,195 306,205 288,215" fill="#46413b"/>
+              <div class="ed-card red">
+                <div class="ed-card-head">
+                  <div class="ed-card-title">③ 核心缺点：上下文回流与信息隔离</div>
+                  <span class="ed-card-badge">局限</span>
+                </div>
+                <div class="ed-card-body">
+                  若每个子代理都返回<strong>大量原文或长日志</strong>，会迅速挤爆主代理上下文与云端 <strong>KV Cache</strong>；且彼此隔绝，不适合强串联任务。
+                </div>
+              </div>
 
-              <!-- Node 2 -->
-              <rect x="308" y="76" width="238" height="258" rx="18" fill="#faf1df" stroke="#b07219" stroke-width="3"/>
-              <text x="427" y="138" text-anchor="middle" font-size="26" font-weight="900" fill="#b07219">① 文本预处理</text>
-              <text x="427" y="192" text-anchor="middle" font-size="23" font-weight="900" fill="#1d1b18">PDF → Markdown</text>
-              <text x="427" y="240" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">保层级表格结构</text>
-              <text x="427" y="286" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">语义切片向量化</text>
-
-              <path d="M552 205 L590 205" stroke="#b07219" stroke-width="4.5"/>
-              <polygon points="586,195 604,205 586,215" fill="#b07219"/>
-
-              <!-- Node 3 -->
-              <rect x="606" y="76" width="224" height="258" rx="18" fill="#1b1815" stroke="#1b5e55" stroke-width="3"/>
-              <text x="718" y="138" text-anchor="middle" font-size="26" font-weight="900" fill="#6ed4c1">② 本地外挂</text>
-              <text x="718" y="192" text-anchor="middle" font-size="22" font-weight="800" fill="#faf6ee">常驻本地电脑</text>
-              <text x="718" y="240" text-anchor="middle" font-size="22" font-weight="700" fill="#d4cbc0">隐私不出本机</text>
-              <text x="718" y="286" text-anchor="middle" font-size="22" font-weight="800" fill="#ebc06d">Agent 随时调</text>
-
-              <path d="M836 205 L874 205" stroke="#1b5e55" stroke-width="4.5"/>
-              <polygon points="870,195 888,205 870,215" fill="#1b5e55"/>
-
-              <!-- Node 4 -->
-              <rect x="890" y="42" width="376" height="326" rx="20" fill="#e6f2f0" stroke="#1b5e55" stroke-width="3.5"/>
-              <text x="1078" y="102" text-anchor="middle" font-size="26" font-weight="900" fill="#1b5e55">③ 按需召回注入 x</text>
-              <rect x="916" y="132" width="324" height="66" rx="12" fill="#ffffff" stroke="#8bc4ba" stroke-width="2"/>
-              <text x="1078" y="174" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">仅取最相关 5–8 片段</text>
-              <rect x="916" y="214" width="324" height="66" rx="12" fill="#ffffff" stroke="#8bc4ba" stroke-width="2"/>
-              <text x="1078" y="256" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">自动附文献页码溯源</text>
-              <text x="1078" y="334" text-anchor="middle" font-size="23" font-weight="900" fill="#1b5e55">✓ 省窗口 · 零编造</text>
-            </svg>
+              <div class="ed-card ochre">
+                <div class="ed-card-head">
+                  <div class="ed-card-title">④ 推导：何时最适合用子代理？</div>
+                  <span class="ed-card-badge">两大判据</span>
+                </div>
+                <div class="ed-card-body">
+                  <strong>无前后依赖（可并行）</strong>＋ <strong>返回短小偏「判断性」</strong>（只回传核查结论、一致/异常或摘要，绝不回灌长文）。
+                </div>
+                <div class="ed-code-pills">
+                  <span class="ed-code-pill">医学典范：批量文献核对</span>
+                  <span class="ed-code-pill">文献纳排初筛</span>
+                  <span class="ed-code-pill">并行图表校验</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       <!-- ===================================================================
-           P13 · ACT 03 · 现场实机演示：本地肿瘤知识库 RAG（动态翻滚检索 + 零幻觉溯源）
+           P13 · ACT 03 · 不止 RAG：外部知识按需加载与防幻觉策略
            =================================================================== -->
-      <section class="slide dark" data-notes="接下来进入第一个现场实机演示环节！我在本机搭建了肿瘤专病 RAG 知识库，覆盖非小细胞肺癌、乳腺癌和肝癌的最新指南与核心临床文献。右侧我专门做了一个本地 RAG 实时检索翻滚演示器：点击左侧任意一个临床病种提问（或直接点红色按钮），就能看到本地向量库高速翻滚检索 428 篇文献切片、重排精筛，最后只花三千多 token 吐出句句标明页码、零幻觉、有理有据的结论——绝不胡编乱造！现场我也可以直接切屏实机演示。">
-        <div class="s-head">
-          <span class="kicker">ACT 03 · 专病外挂落地 · 零幻觉溯源</span>
-          <div class="head-right">
-            <span class="demo-cue ochre">⚡ 点击体验 RAG 翻滚溯源</span>
-            <span class="slide-num">13 / 38</span>
+      <section class="slide" data-section="ACT 03 · 外部知识按需加载 · 抑制幻觉" data-notes="写正式医学论文或综述时，绝不能把几百篇指南和文献硬塞进对话窗口。除了最经典的本地 RAG（先把 PDF 转为保留表格层级的 Markdown，再语义切片向量化按需召回），如今大幅降低模型幻觉的按需加载策略还包括另外四类：一是由 Agent 持续维护的结构化 LLM Wiki/Obsidian 知识库，先读目录再精准读取词条，避免切片割裂上下文；二是联网与 PubMed、ClinicalTrials 等权威学术库实时检索，解决训练知识过时和编造参考文献的问题；三是知识图谱 GraphRAG，沿基因-药物-适应证关系做多跳推理；四是渐进式技能包 Skills 与 SQL/代码确定性校验，用规范约束流程、用代码替代心算。下一页我们现场演示其中最常用的本地肿瘤知识库 RAG。">
+        <span class="slide-num">12 / 42</span>
+        <h1 class="title">外部知识<span class="accent-pine">按需加载</span>，有效减少上下文和幻觉</h1>
+        <div class="body">
+          <div class="grounding-grid">
+            <!-- Left: Editorial Architecture Diagram + RAG Preprocessing Pipeline -->
+            <div class="grounding-left">
+              <div class="grounding-fig">
+                <img src="../assets/generated/11_ondemand_grounding_hub.png" alt="五类外部知识源按需加载与低幻觉上下文架构图" />
+                <div class="grounding-fig-cap">多源按需加载架构：外部事实经按需筛选进入精简上下文（点击放大）</div>
+              </div>
+
+              <div class="rag-prep-box">
+                <div class="rag-prep-head">
+                  <span class="rag-prep-badge">本地 RAG 预处理核心链路</span>
+                  <span class="rag-prep-next">下页实机演示 →</span>
+                </div>
+                <div class="rag-prep-flow">
+                  <span class="rag-step-pill">数百篇 PDF</span>
+                  <span class="rag-step-arrow">→</span>
+                  <span class="rag-step-pill">Markdown</span>
+                  <span class="rag-step-arrow">→</span>
+                  <span class="rag-step-pill">语义切片</span>
+                  <span class="rag-step-arrow">→</span>
+                  <span class="rag-step-pill hl">Top-K 溯源</span>
+                </div>
+                <div class="rag-prep-note">
+                  <strong>禁忌：</strong>绝不硬塞窗口 · 先转 Markdown 保表格，仅按需召回 5–8 片段
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: 5 Complementary On-Demand Grounding Strategies -->
+            <div class="grounding-list">
+              <div class="grounding-item pine">
+                <div class="gi-head">
+                  <div class="gi-title"><span class="gi-num">01</span>本地知识库 RAG</div>
+                  <span class="gi-tag">私密文献 · 页码溯源</span>
+                </div>
+                <div class="gi-desc">将数百篇临床指南与 RCT 切片向量化常驻本机，按需召回原文片段与页码，<strong>数据隐私不出本机</strong>。</div>
+              </div>
+
+              <div class="grounding-item ochre">
+                <div class="gi-head">
+                  <div class="gi-title"><span class="gi-num">02</span>结构化 Wiki（LLM Wiki / Obsidian）</div>
+                  <span class="gi-tag">目录索引 · 双向互链</span>
+                </div>
+                <div class="gi-desc">由 Agent 将文献持续编译为<strong>索引目录与双向词条</strong>，查询时先读目录再取全文，避免切片割裂语境。</div>
+              </div>
+
+              <div class="grounding-item terracotta">
+                <div class="gi-head">
+                  <div class="gi-title"><span class="gi-num">03</span>联网与权威学术库实时检索</div>
+                  <span class="gi-tag">Web / PubMed / FDA</span>
+                </div>
+                <div class="gi-desc">动态检索全网及 PubMed、ClinicalTrials 官方库，突破模型知识截止期，<strong>杜绝编造文献与过期方案</strong>。</div>
+              </div>
+
+              <div class="grounding-item plum">
+                <div class="gi-head">
+                  <div class="gi-title"><span class="gi-num">04</span>知识图谱检索（GraphRAG / 本体）</div>
+                  <span class="gi-tag">多跳关系 · 跨文推理</span>
+                </div>
+                <div class="gi-desc">沿「基因–突变–靶向药–适应证」关系网络多跳召回，补足向量相似度的推理盲区，<strong>防止概念张冠李戴</strong>。</div>
+              </div>
+
+              <div class="grounding-item ink">
+                <div class="gi-head">
+                  <div class="gi-title"><span class="gi-num">05</span>渐进式技能与确定性工具</div>
+                  <span class="gi-tag">Skills SOP · SQL / Code</span>
+                </div>
+                <div class="gi-desc">常驻极简目录、命中任务再挂载完整 SOP 规范；统计查表交由代码与数据库执行，<strong>从根源消除数字幻觉</strong>。</div>
+              </div>
+            </div>
           </div>
         </div>
-        <h1 class="title">现场演示：讲者本地肿瘤知识库 <span class="accent-gold">RAG</span></h1>
+      </section>
+
+      <!-- ===================================================================
+           P12 · ACT 03 · 现场实机演示：本地肿瘤知识库 RAG（动态翻滚检索 + 零幻觉溯源）
+           =================================================================== -->
+      <section class="slide dark" data-section="ACT 03 · 专病知识按需加载 · 零幻觉溯源" data-notes="接下来进入第一个现场实机演示环节！我在本机搭建了肿瘤专病 RAG 知识库，覆盖非小细胞肺癌、乳腺癌和肝癌的最新指南与核心临床文献。右侧我专门做了一个本地 RAG 实时检索翻滚演示器：点击左侧任意一个临床病种提问（或直接点红色按钮），就能看到本地向量库高速翻滚检索 428 篇文献切片、重排精筛，最后只花三千多 token 吐出句句标明页码、零幻觉、有理有据的结论——绝不胡编乱造！现场我也可以直接切屏实机演示。">
+        <span class="slide-num">13 / 42</span>
+        <div class="title-row">
+          <h1 class="title">现场演示：讲者本地肿瘤知识库 <span class="accent-gold">RAG</span></h1>
+          <span class="demo-cue ochre">⚡ 点击体验 RAG 翻滚溯源</span>
+        </div>
         <div class="body grid-2-wide-right">
           <!-- Left: 3 Clickable Local Oncology RAG Presets + Run Trigger -->
           <div class="card" style="justify-content:space-between;gap:12px;">
@@ -883,148 +854,86 @@
       </section>
 
       <!-- ===================================================================
-           P13 · ACT 04 · Agent 的里子与面子 + 协议全景与 MCP
+           P14 · ACT 04 · 上下文治理习惯总览：医生日常「不要 ➔ 要」
            =================================================================== -->
-      <section class="slide" data-notes="Agent 到底干了两件事？“里子”是用 Harness 治理上下文，喂给大脑最好的输入 x；“面子”是借 MCP 协议和 CLI 给大模型装上手脚，让纯文本大脑能读写本地文件、跑 R/Python、调专业软件！四层协议图把数据传入传出画得一清二楚。">
-        <div class="s-head">
-          <span class="kicker">ACT 04 · 范式剧变 · 给大模型装上手脚</span>
-          <div class="head-right"><span class="slide-num">14 / 38</span></div>
-        </div>
-        <h1 class="title">Agent 的“里子”与“面子”：协议全景与 <span class="accent-pine">MCP</span></h1>
-        <div class="body">
-          <div class="phrase-strip">
-            <div class="strip-pill"><strong>里子</strong>：Harness 治理上下文</div>
-            <div class="strip-pill ochre"><strong>面子</strong>：借 MCP / CLI 装上手脚</div>
-            <div class="strip-pill red"><strong>MCP</strong> ＝ 连接软件的万能接口</div>
+      <section class="slide" data-section="ACT 04 · 上下文治理总清单 · 要与不要" data-notes="讲到这里，我们把前面关于大模型函数本质、窗口衰减、按需加载和智能体的所有认知，浓缩成一张医生日常「不要 → 要」的上下文治理行动清单！记住一句话：大模型对外界唯一交流的通道就是上下文，所以一切好习惯本质上都在守住高信噪比的上下文：第一，绝不在同一窗口混聊不同主题，换课题立刻另开新窗；第二，绝不放任报错与废代码越积越长，养成定期 /compact 压缩的习惯；第三，绝不把几十篇文献和表格硬塞进对话框，而是通过本地 RAG、Wiki、联网和 Skills 按需加载；第四，放弃网页 Chatbot 来回复制粘贴，改用本地 Agent，把它当作能思考并替你操作软件的高级秘书；第五，告别死敲键盘、告别 Word/PDF/PPT 等低交互格式与割裂命令行，拥抱语音输入、Markdown/YAML/JSON 与 macOS/Linux 原生 UNIX 生态。下面我们把最关键的五个使用习惯逐一拆透！">
+        <span class="slide-num">14 / 42</span>
+        <h1 class="title">上下文治理行动清单：医生日常<span class="accent-pine">「不要 ➔ 要」</span></h1>
+        <div class="body" style="gap:12px;">
+          <div class="mindset-list">
+            <!-- Row 1 -->
+            <div class="mindset-row">
+              <div class="mindset-idx">01</div>
+              <div class="mindset-dont">✕ 不要在同一窗口混聊不同主题</div>
+              <div class="mindset-arrow">➔</div>
+              <div class="mindset-do">
+                <div class="mindset-do-main">✓ 换主题立刻另开新窗口</div>
+                <div class="mindset-do-sub">严防无关历史对话串味，保持每个独立会话的主题纯净度</div>
+              </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="mindset-row">
+              <div class="mindset-idx">02</div>
+              <div class="mindset-dont">✕ 不要放任对话与报错无限膨胀</div>
+              <div class="mindset-arrow">➔</div>
+              <div class="mindset-do">
+                <div class="mindset-do-main">✓ 养成定期压缩上下文的习惯</div>
+                <div class="mindset-do-sub">每完成一个阶段（如数据清洗完→画图），及时执行 <code>/compact</code> 剥离试错噪声</div>
+              </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="mindset-row">
+              <div class="mindset-idx">03</div>
+              <div class="mindset-dont">✕ 不要把一堆文件硬塞进对话框</div>
+              <div class="mindset-arrow">➔</div>
+              <div class="mindset-do">
+                <div class="mindset-do-main">✓ 用外部知识与工具按需加载</div>
+                <div class="mindset-do-sub">借助本地 RAG、结构化 Wiki、PubMed 联网与 Skills 精准召回，不拖垮窗口</div>
+              </div>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="mindset-row">
+              <div class="mindset-idx">04</div>
+              <div class="mindset-dont">✕ 不要停留在网页聊天框复制粘贴</div>
+              <div class="mindset-arrow">➔</div>
+              <div class="mindset-do">
+                <div class="mindset-do-main">✓ 放弃 Chatbot，改用本地 Agent</div>
+                <div class="mindset-do-sub">让 Agent 替你自动化治理上下文、直接读写本地文件并操控 R / Python 等软件</div>
+              </div>
+            </div>
+
+            <!-- Row 5 -->
+            <div class="mindset-row">
+              <div class="mindset-idx">05</div>
+              <div class="mindset-dont">✕ 不要死敲键盘、死守低交互软件</div>
+              <div class="mindset-arrow">➔</div>
+              <div class="mindset-do">
+                <div class="mindset-do-main">✓ 语音输入 + 纯文本 + UNIX 系统</div>
+                <div class="mindset-do-sub">按 Fn 语音输入 · 用 Markdown/YAML/JSON 替 Word · 首选 macOS/Linux</div>
+              </div>
+            </div>
           </div>
 
-          <div class="fig-frame" style="flex:1;padding:14px;">
-            <svg viewBox="0 0 1280 430" style="width:100%;height:100%;">
-              <!-- Layer 1: Human -->
-              <rect x="14" y="76" width="232" height="278" rx="18" fill="#efeae0" stroke="#46413b" stroke-width="3"/>
-              <text x="130" y="138" text-anchor="middle" font-size="26" font-weight="900" fill="#1d1b18">临床医生</text>
-              <text x="130" y="190" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">语音 / 自然语言</text>
-              <text x="130" y="232" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">TUI / 极简界面</text>
-              <rect x="38" y="272" width="184" height="54" rx="12" fill="#1b5e55"/>
-              <text x="130" y="308" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff">定目标与边界</text>
-
-              <!-- Arrow 1 <-> 2 -->
-              <path d="M254 190 L330 190" stroke="#1b5e55" stroke-width="4.5"/>
-              <polygon points="326,180 344,190 326,200" fill="#1b5e55"/>
-              <path d="M342 246 L266 246" stroke="#6e665d" stroke-width="4.5"/>
-              <polygon points="270,236 252,246 270,256" fill="#6e665d"/>
-              <text x="298" y="172" text-anchor="middle" font-size="21" font-weight="800" fill="#1b5e55">指令</text>
-              <text x="298" y="282" text-anchor="middle" font-size="21" font-weight="800" fill="#6e665d">结果</text>
-
-              <!-- Layer 2: Agent -->
-              <rect x="348" y="34" width="336" height="362" rx="20" fill="#1b1815" stroke="#1b5e55" stroke-width="4"/>
-              <text x="516" y="88" text-anchor="middle" font-size="28" font-weight="900" fill="#ebc06d">智能体 Agent</text>
-              <rect x="374" y="114" width="284" height="114" rx="14" fill="#26221e" stroke="#ebc06d" stroke-width="2"/>
-              <text x="516" y="158" text-anchor="middle" font-size="23" font-weight="900" fill="#ebc06d">里子：Harness 治理</text>
-              <text x="516" y="200" text-anchor="middle" font-size="21" font-weight="700" fill="#faf6ee">拼装 x · 压缩 · RAG</text>
-
-              <rect x="374" y="250" width="284" height="118" rx="14" fill="#26221e" stroke="#6ed4c1" stroke-width="2"/>
-              <text x="516" y="294" text-anchor="middle" font-size="23" font-weight="900" fill="#6ed4c1">面子：手脚调度</text>
-              <text x="516" y="336" text-anchor="middle" font-size="21" font-weight="700" fill="#faf6ee">操控软件与脚本执行</text>
-
-              <!-- Upper Right: LLM -->
-              <path d="M692 142 L808 112" stroke="#b07219" stroke-width="4.5"/>
-              <polygon points="804,104 824,108 810,122" fill="#b07219"/>
-              <path d="M818 152 L702 182" stroke="#c2412d" stroke-width="4.5"/>
-              <polygon points="706,190 686,186 700,172" fill="#c2412d"/>
-              <text x="756" y="96" text-anchor="middle" font-size="21" font-weight="900" fill="#b07219">API / x</text>
-
-              <rect x="828" y="30" width="436" height="164" rx="18" fill="#faf1df" stroke="#b07219" stroke-width="3"/>
-              <text x="1046" y="86" text-anchor="middle" font-size="26" font-weight="900" fill="#b07219">大语言模型 LLM（纯大脑）</text>
-              <text x="1046" y="130" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">唯一接口 = 上下文 (JSON/Text)</text>
-              <text x="1046" y="168" text-anchor="middle" font-size="21" font-weight="700" fill="#6e665d">无手无脚，只推理与发调用</text>
-
-              <!-- Lower Right: MCP & Software -->
-              <path d="M692 292 L808 320" stroke="#1b5e55" stroke-width="4.5"/>
-              <polygon points="808,310 824,324 804,330" fill="#1b5e55"/>
-              <path d="M818 356 L702 328" stroke="#1b5e55" stroke-width="4.5"/>
-              <polygon points="702,338 686,324 706,318" fill="#1b5e55"/>
-              <text x="756" y="280" text-anchor="middle" font-size="22" font-weight="900" fill="#1b5e55">MCP / CLI</text>
-
-              <rect x="828" y="232" width="436" height="166" rx="18" fill="#e6f2f0" stroke="#1b5e55" stroke-width="3"/>
-              <text x="1046" y="286" text-anchor="middle" font-size="26" font-weight="900" fill="#1b5e55">本地软件与引擎（手脚）</text>
-              <text x="1046" y="330" text-anchor="middle" font-size="22" font-weight="800" fill="#1d1b18">R / Python · PlotCase · 顶刊美图社</text>
-              <text x="1046" y="368" text-anchor="middle" font-size="21" font-weight="700" fill="#46413b">本地 RAG · 文件系统 · 终端</text>
-            </svg>
+          <div class="ctx-habit-footer">
+            <div style="font-size:21px;font-weight:800;color:#faf6ee;line-height:1.32;">
+              <span style="color:#6ed4c1;">底层共识：</span>模型本体固定，对外唯一接口只有上下文 —— 一切习惯升级，最终都服务于<span style="color:#ebc06d;">高信噪比上下文</span>
+            </div>
           </div>
         </div>
       </section>
 
       <!-- ===================================================================
-           P14 · ACT 04 · 软件的未来：极简 GUI、即用即毁与告别 SPSS
+           P15 · ACT 04 · 习惯转变 ①：放弃 Chatbot，改用本地 Agent（融合里子/面子与 MCP）
            =================================================================== -->
-      <section class="slide" data-notes="未来软件形态会发生剧变！像 SPSS 那样堆满上百按钮和层层下拉菜单的软件正在退场——这也是我不建议医生再花大精力死学 SPSS 的原因。未来软件只需暴露干净内核与协议给 Agent 调用；非高频工具按需生成、用完即毁；GUI 最终退化为“弹出成品供人类终审”的极简窗口。">
-        <div class="s-head">
-          <span class="kicker">ACT 04 · 范式剧变 · 软件形态重构</span>
-          <div class="head-right"><span class="slide-num">15 / 38</span></div>
-        </div>
-        <h1 class="title">软件的未来：极简 GUI、“即用即毁”与<span class="accent-red">告别 SPSS</span></h1>
+      <section class="slide" data-section="ACT 04 · 习惯转变 ① · 放弃 Chatbot 改用 Agent" data-notes="第一个最紧迫的使用习惯转变：彻底放弃在网页 Chatbot 对话框里复制粘贴代码、贴回报错的低效循环，改用本地智能体（Agent）！为什么大模型本身做不到、必须用 Agent？因为大模型只是纯文本大脑，既不会替你管理长上下文，也没有手脚操作电脑软件。本地 Agent 补齐的正是它的「里子」和「面子」：里子是用 Harness 自动化治理、压缩上下文并按需调用 RAG；面子是借助 MCP 协议与终端 CLI 直接读写本地数据、操控 R/Python 软件、缺包自修并视觉自查。所以智能体时代，一定要把 Agent 当作能思考并替你操作软件的「高级秘书」——医生只负责定目标与把关最终结果，把所有繁琐操作交给 Agent！">
+        <span class="slide-num">15 / 42</span>
+        <h1 class="title">习惯转变 ①：放弃 <span class="accent-red">Chatbot</span>，用 <span class="accent-pine">Agent</span> 当“高级秘书”</h1>
         <div class="body grid-2">
-          <div class="card border-red" style="gap:14px;">
-            <span class="tag red">传统图形软件（正在退场）</span>
-            <div style="flex:1;background:var(--terracotta-soft);border:2px dashed #e0a399;border-radius:14px;padding:12px;display:flex;align-items:center;justify-content:center;">
-              <svg viewBox="0 0 540 245" style="width:100%;height:100%;">
-                <rect x="16" y="14" width="508" height="218" rx="14" fill="#ffffff" stroke="#d5ccc0" stroke-width="2.5"/>
-                <rect x="16" y="14" width="508" height="44" rx="12" fill="#efeae0"/>
-                <text x="38" y="44" font-size="21" font-weight="800" fill="#6e665d">文件  编辑  数据  转换  分析  图形...</text>
-                <rect x="34" y="76" width="144" height="44" rx="8" fill="#f7f4ee" stroke="#d5ccc0"/><text x="106" y="106" text-anchor="middle" font-size="21" font-weight="700" fill="#6e665d">弹窗菜单</text>
-                <rect x="196" y="76" width="148" height="44" rx="8" fill="#f7f4ee" stroke="#d5ccc0"/><text x="270" y="106" text-anchor="middle" font-size="21" font-weight="700" fill="#6e665d">勾选框 ×40</text>
-                <rect x="362" y="76" width="144" height="44" rx="8" fill="#f7f4ee" stroke="#d5ccc0"/><text x="434" y="106" text-anchor="middle" font-size="21" font-weight="700" fill="#6e665d">手动导出</text>
-                <text x="270" y="186" text-anchor="middle" font-size="44" font-weight="900" fill="#a69c8e">SPSS 点鼠标</text>
-                <line x1="76" y1="210" x2="464" y2="128" stroke="#c2412d" stroke-width="8" stroke-linecap="round"/>
-                <line x1="76" y1="128" x2="464" y2="210" stroke="#c2412d" stroke-width="8" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <ul class="phrase-list red compact">
-              <li>层层菜单，换批数据<strong>全盘重来</strong></li>
-              <li><strong>建议临床同道：告别 SPSS 鼠标流</strong></li>
-            </ul>
-          </div>
-
-          <div class="card border-pine" style="gap:14px;">
-            <span class="tag">Agent 原生软件（正在到来）</span>
-            <div style="flex:1;background:var(--pine-soft);border:2px solid #8bc4ba;border-radius:14px;padding:12px;display:flex;align-items:center;justify-content:center;">
-              <svg viewBox="0 0 540 245" style="width:100%;height:100%;">
-                <rect x="14" y="24" width="224" height="198" rx="16" fill="#1b1815"/>
-                <text x="126" y="76" text-anchor="middle" font-size="25" font-weight="900" fill="#6ed4c1">纯净软件内核</text>
-                <text x="126" y="122" text-anchor="middle" font-size="22" font-weight="700" fill="#faf6ee">API / MCP / CLI</text>
-                <text x="126" y="168" text-anchor="middle" font-size="22" font-weight="800" fill="#ebc06d">Agent 高速直连</text>
-
-                <path d="M244 122 L288 122" stroke="#1b5e55" stroke-width="5"/>
-                <polygon points="284,112 302,122 284,132" fill="#1b5e55"/>
-
-                <rect x="304" y="24" width="222" height="198" rx="16" fill="#ffffff" stroke="#1b5e55" stroke-width="3"/>
-                <text x="415" y="74" text-anchor="middle" font-size="25" font-weight="900" fill="#1b5e55">极简结果窗</text>
-                <rect x="330" y="98" width="170" height="58" rx="10" fill="#e6f2f0" stroke="#1b5e55"/>
-                <text x="415" y="136" text-anchor="middle" font-size="22" font-weight="900" fill="#1d1b18">弹出成品图</text>
-                <text x="415" y="196" text-anchor="middle" font-size="22" font-weight="800" fill="#46413b">人类终审微调</text>
-              </svg>
-            </div>
-            <ul class="phrase-list compact">
-              <li>直连内核 · 非高频工具<strong>即用即毁</strong></li>
-              <li><strong>GUI 退化为人类“终审结果”窗口</strong></li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================================================================
-           P15 · ACT 04 · 习惯转变 ①：告别网页 Chatbot
-           =================================================================== -->
-      <section class="slide" data-notes="第一个最紧迫的习惯转变：赶紧戒掉在网页 Chatbot 里东聊一句西聊一句、手动复制粘贴报错的低效习惯！把 Agent 当作电脑技术比你还高的“高级用户”。人看图形，机器走格式化文本与协议——转向 TUI/CLI 本地 Agent 工作台，一句话完成全流程！">
-        <div class="s-head">
-          <span class="kicker">ACT 04 · 习惯转变 ① · 重塑人机分工</span>
-          <div class="head-right"><span class="slide-num">16 / 38</span></div>
-        </div>
-        <h1 class="title">习惯转变 ①：告别网页聊天，把 Agent 当<span class="accent-pine">“高级用户”</span></h1>
-        <div class="body grid-2">
-          <div class="card border-red" style="gap:14px;">
-            <span class="tag red">❌ 旧习惯：网页聊天框碎聊（低效循环）</span>
+          <div class="card border-red" style="gap:12px;">
+            <span class="tag red">❌ 放弃网页 Chatbot：无手无脚，人成搬运工</span>
             <div class="porter-stage">
               <svg viewBox="0 0 560 320" style="width:100%;height:100%;flex:1;">
                 <!-- Left Computer: Web Chatbot -->
@@ -1091,12 +1000,24 @@
               </svg>
             </div>
             <ul class="phrase-list red compact">
-              <li>脱离本地环境，上下文充满碎聊与报错噪声</li>
+              <li>大模型仅是纯文本大脑，无法读写文件与治理上下文</li>
             </ul>
           </div>
 
-          <div class="card border-pine" style="gap:14px;">
-            <span class="tag">✅ 新范式：TUI / CLI 本地委派</span>
+          <div class="card border-pine" style="gap:12px;">
+            <span class="tag">✅ 改用本地 Agent：有“里子”也有“面子”</span>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;flex-shrink:0;">
+              <div style="padding:10px 13px;border-radius:12px;background:var(--ochre-soft);border-left:4px solid var(--ochre);">
+                <div style="font-size:19.5px;font-weight:900;color:#7c4d0c;">里子 · 上下文治理</div>
+                <div style="font-size:18px;font-weight:700;color:var(--ink-2);margin-top:2px;">自动压缩、RAG、隔离调度</div>
+              </div>
+              <div style="padding:10px 13px;border-radius:12px;background:var(--pine-soft);border-left:4px solid var(--pine);">
+                <div style="font-size:19.5px;font-weight:900;color:var(--pine);">面子 · MCP / CLI 手脚</div>
+                <div style="font-size:18px;font-weight:700;color:var(--ink-2);margin-top:2px;">直连文件、R/Python 与图库</div>
+              </div>
+            </div>
+
             <div class="terminal" style="flex:1;">
               <div class="term-bar">
                 <span class="term-dot" style="background:#e06c58;"></span>
@@ -1104,49 +1025,162 @@
                 <span class="term-dot" style="background:#6ed4c1;"></span>
                 <span style="margin-left:8px;">Claude Code / Codex / Antigravity</span>
               </div>
-              <div class="term-body" style="line-height:1.58;">
-                <span class="t-prompt">医生 &gt;</span> <span class="t-cmd">读 cohort.csv，绘 KM + 风险表，输出 PDF。</span><br><br>
-                <span class="t-ok">✓ [Read] 自动检查表头与缺失值</span><br>
+              <div class="term-body" style="line-height:1.52;">
+                <span class="t-prompt">医生 &gt;</span> <span class="t-cmd">读 cohort.csv，绘 KM 生存图与 PDF。</span><br><br>
+                <span class="t-ok">✓ [Read] 自动核查表头与缺失值</span><br>
                 <span class="t-ok">✓ [Write] 生成可复现脚本 km.R</span><br>
-                <span class="t-ok">✓ [Exec] 本地运行 R（缺包自修）</span><br>
-                <span class="t-ok">✓ [Check] 视觉自查后弹出终图</span>
+                <span class="t-ok">✓ [Exec] 借 CLI 本地跑通 R（缺包自修）</span><br>
+                <span class="t-ok">✓ [Check] 视觉自查后直接交付终图</span>
               </div>
             </div>
+
             <ul class="phrase-list compact">
-              <li>人看图形，Agent 走<strong>格式化协议</strong></li>
+              <li>医生定目标与终审，把 <strong>Agent 当“高级秘书”</strong>操控软件</li>
             </ul>
           </div>
         </div>
       </section>
 
       <!-- ===================================================================
-           P17 · ACT 04 · 习惯转变 ②：语音优先（Karpathy + Chatterfly）+ 小键盘 + 科研专用服务器
+           P16 · ACT 04 · 习惯转变 ②：告别低交互软件（Word/PDF/PPT），拥抱高交互纯文本
            =================================================================== -->
-      <section class="slide" data-notes="第二个非常实用的习惯转变：别再死敲键盘了！AI 大神 Andrej Karpathy 极力推广语音输入（Vibe Coding）——开口说话比打字快 3–5 倍。国内用腾讯 Chatterfly（标语“不必想好，开口就好”）或豆包，把你零碎的临床口语瞬间整理成结构化指令！顺着这个趋势，硬件圈冒出只留语音和 Yes/No/Enter 的 Agent 迷你小键盘；更进一步想象未来——你会专门配一台电脑或服务器来做科研！这不是看病的软件，而是一台“写文章的科研机器”：里面常驻 Agent、配齐 R/Python 等全套科研软件、固化标准工作流和 Skill（就像斯坦福 Biomni 等前沿科研智能体项目已经展现的方向），把论文分析与写作变成一台开箱即用的专属科研服务器！">
-        <div class="s-head">
-          <span class="kicker">ACT 04 · 习惯转变 ② · 输入革命与硬件新物种</span>
-          <div class="head-right"><span class="slide-num">17 / 38</span></div>
-        </div>
-        <h1 class="title">习惯转变 ②：<span class="accent-pine">语音优先</span>、迷你小键盘与“科研专机”</h1>
-        <div class="body grid-3">
-          <!-- Col 1: Karpathy + Chatterfly Voice First -->
-          <div class="card border-pine" style="gap:14px;">
-            <span class="tag">① 语音优先 · Karpathy 习惯</span>
-            <div style="display:flex;align-items:center;gap:16px;padding:10px 12px;border-radius:14px;background:var(--bg-soft);">
-              <img class="avatar-circle" src="../assets/media/karpathy_github.jpg" alt="Andrej Karpathy Portrait" />
-              <div style="display:flex;flex-direction:column;gap:4px;">
-                <div style="font-size:24px;font-weight:900;color:var(--ink-1);">Andrej Karpathy</div>
-                <div style="font-size:22px;font-weight:700;color:var(--pine);">“开口说，少敲键”</div>
+      <section class="slide" data-section="ACT 04 · 习惯转变 ② · 文件格式革命" data-notes="第二个非常关键的好习惯：尽快告别那些 AI Agent 低交互能力的软件——比如 Word、PDF、PPT！为什么 Word 对智能体来说如此低效？很多医生不知道，把一个 .docx 文件后缀改成 .zip 解压开看，你会吓一跳：Word 本质上就是一个 ZIP 压缩包，里面 80% 到 90% 以上全是字体、样式、主题、XML 排版标签等格式文件，你真正写的正文内容往往只占 10% 到 20%！这类文件一旦喂给 AI，塞进上下文的全是格式垃圾，不仅解析易错、极难精准修改，还白白烧掉大量上下文空间。因此智能体时代，临床科研文档一定要学会使用高交互的纯文本格式：Markdown 写论文与笔记、YAML 写配置与元数据、JSON 存结构化临床条目——干净、轻盈、支持 Git 追踪，Agent 可毫秒级精准读写，投稿前再一键导出 Word 或 PDF 即可！">
+        <span class="slide-num">16 / 42</span>
+        <h1 class="title">习惯转变 ②：告别 <span class="accent-red">Word/PDF/PPT</span>，拥抱高交互纯文本</h1>
+        <div class="body">
+          <div class="ed-split">
+            <!-- Left: Bespoke DOCX ZIP vs Plain Text Editorial Anatomy -->
+            <div class="ed-fig-col">
+              <div class="ed-fig-card">
+                <img src="../assets/generated/17_docx_zip_vs_plaintext.png" alt=".docx ZIP 压缩结构（80-90% 格式冗余）vs Markdown/YAML/JSON 高交互纯文本" />
+                <div class="ed-fig-cap">.docx 实为 ZIP 压缩包：80–90% 为格式 XML，正文不足 20%（点击放大）</div>
+              </div>
+              <div class="ed-dark-note">
+                <strong>实证：</strong>把 <code>.docx</code> 改名 <code>.zip</code> 解压即见 —— 80–90% 均为冗余排版标签。
               </div>
             </div>
-            <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px;">
-              <div style="background:var(--pine-soft);border:2px solid #8bc4ba;border-radius:12px;padding:14px 16px;font-size:22px;font-weight:800;color:#10423b;line-height:1.4;">
-                🎙️ 腾讯 <strong>Chatterfly</strong> / 豆包 / Superwhisper<br>
-                “不必想好，开口就好”
+
+            <!-- Right: 3 Structured Comparison Cards -->
+            <div class="ed-cards-col">
+              <div class="ed-card red">
+                <div class="ed-card-head">
+                  <div class="ed-card-title">❌ 低交互软件：Word / PDF / PPT</div>
+                  <span class="ed-card-badge">为人类排版而生</span>
+                </div>
+                <div class="ed-card-body">
+                  <strong>80%–90%+ 为冗余格式文件</strong>（样式、字体、XML 布局），有效文本极少；Agent 难以精准读写，格式噪声极易污染上下文。
+                </div>
+              </div>
+
+              <div class="ed-card pine">
+                <div class="ed-card-head">
+                  <div class="ed-card-title">✅ 高交互纯文本：Agent 天然母语</div>
+                  <span class="ed-card-badge">95%+ 有效信息</span>
+                </div>
+                <div class="ed-card-body">
+                  零冗余排版标签，上下文密度极高，天然适配 <strong>Git 版本差异对比</strong> 与 Agent 精准逐行修改：
+                </div>
+                <div class="ed-code-pills">
+                  <span class="ed-code-pill">Markdown (.md) · 论文/笔记</span>
+                  <span class="ed-code-pill">YAML (.yaml) · 配置/参数</span>
+                  <span class="ed-code-pill">JSON (.json) · 结构化数据</span>
+                </div>
+              </div>
+
+              <div class="ed-card ochre">
+                <div class="ed-card-head">
+                  <div class="ed-card-title">⚡ 医生落地工作流：纯文本生产 → 终点导出</div>
+                  <span class="ed-card-badge">兼容投稿规范</span>
+                </div>
+                <div class="ed-card-body">
+                  写作、改稿全程用 <strong>Markdown 纯文本</strong> 与 Agent 高速协同；投稿汇报前再用 Pandoc / Quarto <strong>一键导出 Word / PDF</strong>。
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           P17 · ACT 04 · 习惯转变 ③：软件的未来：面向智能体交互与告别 SPSS
+           =================================================================== -->
+      <section class="slide" data-section="ACT 04 · 习惯转变 ③ · 软件形态重构" data-notes="顺着文件格式再往深一步看，未来所有软件的形态都会重构！未来的软件一定是首先面向智能体（Agent）交互而开发的软件，而不仅仅是对人类点鼠标开发。像 SPSS 那样堆满上百按钮和层层下拉菜单的传统图形界面软件，后面不会再有大的发展——这也是我不建议医生再花大精力死学 SPSS 的原因。传统图形界面极其低效，未来只会被保留为“弹出最终结果供人类查看和终审”的轻量化窗口，真正的干活引擎全部通过 API、MCP 和命令行直连智能体！">
+        <span class="slide-num">17 / 42</span>
+        <h1 class="title">习惯转变 ③：未来软件面向<span class="accent-pine">智能体</span>交互，告别 SPSS</h1>
+        <div class="body grid-2">
+          <div class="card border-red" style="gap:14px;">
+            <span class="tag red">传统图形界面软件（低效退场）</span>
+            <div style="flex:1;background:var(--terracotta-soft);border:2px dashed #e0a399;border-radius:14px;padding:12px;display:flex;align-items:center;justify-content:center;">
+              <svg viewBox="0 0 540 245" style="width:100%;height:100%;">
+                <rect x="16" y="14" width="508" height="218" rx="14" fill="#ffffff" stroke="#d5ccc0" stroke-width="2.5"/>
+                <rect x="16" y="14" width="508" height="44" rx="12" fill="#efeae0"/>
+                <text x="38" y="44" font-size="21" font-weight="800" fill="#6e665d">文件  编辑  数据  转换  分析  图形...</text>
+                <rect x="34" y="76" width="144" height="44" rx="8" fill="#f7f4ee" stroke="#d5ccc0"/><text x="106" y="106" text-anchor="middle" font-size="21" font-weight="700" fill="#6e665d">弹窗菜单</text>
+                <rect x="196" y="76" width="148" height="44" rx="8" fill="#f7f4ee" stroke="#d5ccc0"/><text x="270" y="106" text-anchor="middle" font-size="21" font-weight="700" fill="#6e665d">勾选框 ×40</text>
+                <rect x="362" y="76" width="144" height="44" rx="8" fill="#f7f4ee" stroke="#d5ccc0"/><text x="434" y="106" text-anchor="middle" font-size="21" font-weight="700" fill="#6e665d">手动导出</text>
+                <text x="270" y="186" text-anchor="middle" font-size="44" font-weight="900" fill="#a69c8e">SPSS 点鼠标</text>
+                <line x1="76" y1="210" x2="464" y2="128" stroke="#c2412d" stroke-width="8" stroke-linecap="round"/>
+                <line x1="76" y1="128" x2="464" y2="210" stroke="#c2412d" stroke-width="8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <ul class="phrase-list red compact">
+              <li>只为鼠标点击设计，Agent 难以交互，换批数据<strong>全盘重来</strong></li>
+              <li><strong>传统重 GUI 软件难以壮大 · 建议告别 SPSS 鼠标流</strong></li>
+            </ul>
+          </div>
+
+          <div class="card border-pine" style="gap:14px;">
+            <span class="tag">Agent 原生软件（未来形态）</span>
+            <div style="flex:1;background:var(--pine-soft);border:2px solid #8bc4ba;border-radius:14px;padding:12px;display:flex;align-items:center;justify-content:center;">
+              <svg viewBox="0 0 540 245" style="width:100%;height:100%;">
+                <rect x="14" y="24" width="224" height="198" rx="16" fill="#1b1815"/>
+                <text x="126" y="76" text-anchor="middle" font-size="25" font-weight="900" fill="#6ed4c1">面向 Agent 内核</text>
+                <text x="126" y="122" text-anchor="middle" font-size="22" font-weight="700" fill="#faf6ee">API / MCP / CLI</text>
+                <text x="126" y="168" text-anchor="middle" font-size="22" font-weight="800" fill="#ebc06d">智能体高速直连</text>
+
+                <path d="M244 122 L288 122" stroke="#1b5e55" stroke-width="5"/>
+                <polygon points="284,112 302,122 284,132" fill="#1b5e55"/>
+
+                <rect x="304" y="24" width="222" height="198" rx="16" fill="#ffffff" stroke="#1b5e55" stroke-width="3"/>
+                <text x="415" y="74" text-anchor="middle" font-size="25" font-weight="900" fill="#1b5e55">极简结果窗</text>
+                <rect x="330" y="98" width="170" height="58" rx="10" fill="#e6f2f0" stroke="#1b5e55"/>
+                <text x="415" y="136" text-anchor="middle" font-size="22" font-weight="900" fill="#1d1b18">弹出成品图</text>
+                <text x="415" y="196" text-anchor="middle" font-size="22" font-weight="800" fill="#46413b">人类终审微调</text>
+              </svg>
+            </div>
+            <ul class="phrase-list compact">
+              <li>首先方便 <strong>Agent 交互调用</strong> · 非高频工具<strong>即用即毁</strong></li>
+              <li><strong>图形界面退化为人类“查看最终结果”的轻量化窗口</strong></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           P18 · ACT 04 · 习惯转变 ④：语音优先（按住 Fn 键即说）、小键盘与科研专机
+           =================================================================== -->
+      <section class="slide" data-section="ACT 04 · 习惯转变 ④ · 输入革命与硬件新物种" data-notes="第四个立竿见影的高效习惯：不要再一直低头打字了！打字不仅慢，而且选字、改错字极其容易打断临床与科研思路。现在直接用智能语音识别系统——在电脑上按住一个 Fn 键或自定义快捷键，脑子里想到什么就直接开口聊，让注意力 100% 聚焦在你的专业思想与推理逻辑上！AI 学者 Andrej Karpathy 极力倡导语音优先，国内用腾讯 Chatterfly（标语“不必想好，开口就好”）、豆包或 Superwhisper，瞬间把口语转为结构化指令。顺着这个趋势，硬件圈冒出只留语音和 Yes/No/Enter 的 Agent 迷你小键盘；更进一步，未来每个课题组或医生都会配一台“科研写文章专机”——常驻 Agent、配齐 R/Python 与标准 Skill（如斯坦福 Biomni 方向），开箱即用！">
+        <span class="slide-num">18 / 42</span>
+        <h1 class="title">习惯转变 ④：<span class="accent-pine">语音优先</span>（按住 Fn 键）、小键盘与科研专机</h1>
+        <div class="body grid-3">
+          <!-- Col 1: Karpathy + Fn Key Voice First -->
+          <div class="card border-pine" style="gap:12px;">
+            <span class="tag">① 语音优先 · 聚焦临床思路</span>
+            <div style="display:flex;align-items:center;gap:14px;padding:9px 12px;border-radius:14px;background:var(--bg-soft);">
+              <img class="avatar-circle" src="../assets/media/karpathy_github.jpg" alt="Andrej Karpathy Portrait" />
+              <div style="display:flex;flex-direction:column;gap:3px;">
+                <div style="font-size:23px;font-weight:900;color:var(--ink-1);">Andrej Karpathy</div>
+                <div style="font-size:21px;font-weight:700;color:var(--pine);">“开口说，少敲键”</div>
+              </div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:10px;">
+              <div style="background:var(--pine-soft);border:2px solid #8bc4ba;border-radius:12px;padding:12px 14px;font-size:19.5px;font-weight:800;color:#10423b;line-height:1.45;">
+                🎙️ <strong>按住 Fn 键</strong>即说即录，想到即聊<br>
+                腾讯 <strong>Chatterfly</strong> / 豆包 / Superwhisper
               </div>
               <ul class="phrase-list compact">
-                <li>碎片口语 → <strong>结构化科研指令</strong></li>
-                <li>比打字快 <strong>3–5 倍</strong>，思维零打断</li>
+                <li><strong>告别打字分心</strong>，全神贯注于专业思路</li>
+                <li>碎片口语 → <strong>高密度结构化上下文</strong></li>
               </ul>
             </div>
           </div>
@@ -1159,7 +1193,7 @@
             </div>
             <ul class="phrase-list ochre compact">
               <li>告别 104 键死敲代码</li>
-              <li>核心：<strong>语音 + Yes/No/Enter</strong></li>
+              <li>核心：<strong>语音键 + Yes/No/Enter</strong></li>
             </ul>
           </div>
 
@@ -1178,14 +1212,66 @@
       </section>
 
       <!-- ===================================================================
+           P19 · ACT 04 · 习惯转变 ⑤：操作系统底座首选 macOS / Linux（UNIX 原生生态）
+           =================================================================== -->
+      <section class="slide" data-section="ACT 04 · 习惯转变 ⑤ · UNIX 底层原生生态" data-notes="第五个极其务实、但极少有人提醒医生的底座习惯：智能体时代，做科研与数据分析请优先使用 macOS 或 Linux 系统！为什么？因为今天几乎所有顶尖 Agent（Claude Code、Codex、Antigravity 等）在底层开发和训练时，与操作系统交互默认都建立在 UNIX / POSIX 命令行根部生态之上——比如 bash、grep、管道符、路径斜杠 /、Python 和 R 命令行工具链。如果换成传统 Windows 命令行，路径反斜杠、PowerShell 语法、字符编码和权限机制处处与 UNIX 不一致，天然存在水土不服：Agent 动辄命令报错、来回试错十几次，把大量报错栈塞回上下文，既慢又费 Token！用 macOS（开箱即用 UNIX + 桌面软件兼得）或 Linux 服务器，命令一次直通，上下文干净得多；若暂时只能用 Windows，也强烈建议开启 WSL2 Linux 子系统！">
+        <span class="slide-num">19 / 42</span>
+        <h1 class="title">习惯转变 ⑤：操作系统底座首选 <span class="accent-pine">macOS / Linux</span></h1>
+        <div class="body">
+          <div class="ed-split">
+            <!-- Left: Bespoke UNIX vs Windows Editorial Architecture -->
+            <div class="ed-fig-col">
+              <div class="ed-fig-card">
+                <img src="../assets/generated/18_unix_agent_native_os.png" alt="AI Agent 底层 UNIX/POSIX 原生适配 macOS 与 Linux vs Windows 兼容层摩擦" />
+                <div class="ed-fig-cap">Agent 底层基于 UNIX/POSIX 命令链：原生直通 vs 兼容层摩擦（点击放大）</div>
+              </div>
+              <div class="ed-dark-note">
+                <span class="hl-mint">上下文视角：</span>系统越原生，命令越少报错 —— <strong>减少试错即守住信噪比</strong>。
+              </div>
+            </div>
+
+            <!-- Right: 3 Structured OS Ecosystem Cards -->
+            <div class="ed-cards-col">
+              <div class="ed-card pine">
+                <div class="ed-card-head">
+                  <div class="ed-card-title">✅ 底层真相：Agent 天生讲 UNIX 语言</div>
+                  <span class="ed-card-badge">POSIX 原生生态</span>
+                </div>
+                <div class="ed-card-body">
+                  主流 Agent 底层交互均构建于 <strong>UNIX 根部与 POSIX 工具链</strong>（<code>bash</code>、<code>grep</code>、管道 <code>|</code>、<code>git</code>、R/Python CLI），<strong>macOS 与 Linux 开箱原生直通</strong>。
+                </div>
+              </div>
+
+              <div class="ed-card red">
+                <div class="ed-card-head">
+                  <div class="ed-card-title">⚠ Windows 传统终端的天然不适配</div>
+                  <span class="ed-card-badge">高频报错源</span>
+                </div>
+                <div class="ed-card-body">
+                  路径分隔符（<code>\</code> vs <code>/</code>）、Shell 语法差异、GBK/UTF-8 编码与权限差异，常令 Agent <strong>反复报错重试</strong>，瞬间用报错栈污染上下文窗口。
+                </div>
+              </div>
+
+              <div class="ed-card ochre">
+                <div class="ed-card-head">
+                  <div class="ed-card-title">🩺 临床医生选型建议</div>
+                  <span class="ed-card-badge">零痛落地</span>
+                </div>
+                <div class="ed-card-body">
+                  <strong>首选 macOS</strong>（UNIX 内核 + 科研/临床办公全兼顾）；大算力与生信分析配 <strong>Linux 服务器</strong>；现有 Windows 电脑建议在 <strong>WSL2 (Linux 子系统)</strong> 内运行 Agent。
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
            P17 · ACT 05 · 承上启下：数据分析与绘图只是优化 x 的特例
            =================================================================== -->
-      <section class="slide" data-notes="下半场切入医学数据分析与可视化实战！记住：下半场绝不是另起炉灶，它只是上半场 y = f(x) 的科研特例！只要把整洁数据、项目背景目的与边界、顶刊榜样、美学铁律四大积木装进 x，统计、绘图与论文写作一通百通！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 医学科研实战 · 上下半场贯通</span>
-          <div class="head-right"><span class="slide-num">18 / 38</span></div>
-        </div>
-        <h1 class="title">承上启下：数据分析与绘图，只是优化 <span class="accent-red">x</span> 的特例</h1>
+      <section class="slide" data-section="ACT 05 · 医学科研实战 · 上下半场贯通" data-notes="下半场切入医学数据分析与可视化实战！记住：下半场绝不是另起炉灶，它只是上半场 y = f(x) 的科研特例！只要把整洁数据、项目背景目的与边界、顶刊范例、美学规范四大要素组织进上下文，统计、绘图与论文写作一通百通！">
+        <span class="slide-num">20 / 42</span>
+        <h1 class="title">承上启下：数据分析与绘图，只是治理<span class="accent-red">上下文</span>的特例</h1>
         <div class="body">
           <div class="phrase-strip">
             <div class="strip-pill">并非另起炉灶，而是 <strong>y = f(x)</strong> 特例</div>
@@ -1202,10 +1288,10 @@
               <text x="44" y="170" font-size="24" font-weight="900" fill="#b07219">② 项目背景、目的与边界</text>
 
               <rect x="18" y="216" width="396" height="84" rx="14" fill="#f3edf2" stroke="#6d4c67" stroke-width="2.5"/>
-              <text x="44" y="268" font-size="24" font-weight="900" fill="#6d4c67">③ 优秀顶刊榜样（原图+源码）</text>
+              <text x="44" y="268" font-size="24" font-weight="900" fill="#6d4c67">③ 优秀顶刊范例（原图+源码）</text>
 
               <rect x="18" y="314" width="396" height="84" rx="14" fill="#fbebe8" stroke="#c2412d" stroke-width="2.5"/>
-              <text x="44" y="366" font-size="24" font-weight="900" fill="#c2412d">④ 顶刊美学与出版铁律</text>
+              <text x="44" y="366" font-size="24" font-weight="900" fill="#c2412d">④ 顶刊美学与出版规范</text>
 
               <path d="M422 62 L486 210 M422 160 L486 210 M422 258 L486 210 M422 356 L486 210" stroke="#46413b" stroke-width="4"/>
 
@@ -1233,11 +1319,8 @@
       <!-- ===================================================================
            P18 · ACT 05 · 实战准备 ①：引擎 vs IDE、模型 vs Agent + 三梯队
            =================================================================== -->
-      <section class="slide" data-notes="开工前扫清两个入门概念：第一，R 和 Python 本体是干活的底层发动机，RStudio 和 VS Code 只是看代码的外壳界面；第二，大模型不等于 Agent，可 1:1 也可 1:N 挂载。最后分享我亲测的实战三梯队：首选 Claude + Claude Code，其次 ChatGPT + Codex，第三 Gemini + Antigravity。">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 实战准备 ① · 扫清概念障碍</span>
-          <div class="head-right"><span class="slide-num">19 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 05 · 实战准备 ① · 扫清概念障碍" data-notes="开工前扫清两个入门概念：第一，R 和 Python 本体是干活的底层发动机，RStudio 和 VS Code 只是看代码的外壳界面；第二，大模型不等于 Agent，可 1:1 也可 1:N 挂载。最后分享我亲测的实战三梯队：首选 Claude + Claude Code，其次 ChatGPT + Codex，第三 Gemini + Antigravity。">
+        <span class="slide-num">21 / 42</span>
         <h1 class="title">实战准备 ①：分清引擎与 IDE、模型与 Agent</h1>
         <div class="body grid-2">
           <div class="card border-pine" style="gap:16px;">
@@ -1288,11 +1371,8 @@
       <!-- ===================================================================
            P20 · ACT 05 · 实战准备 ②：R vs Python 双剑合璧（含官方图标 + 庞大现成数据包生态统计）
            =================================================================== -->
-      <section class="slide" data-notes="总有同道问该学 R 还是 Python？Agent 时代常态是同时并用！R 称霸医学统计、生存分析、单细胞和顶刊绘图；Python 称霸机器学习、文本清洗与自动化。两门语言最大的红利绝不是语法，而是背后极其庞大的现成数据包生态：CRAN 超过 20,000 个统计与可视化包、Bioconductor 2,400+ 个生信组学专包、PyPI 高达 750,000+ 个开源库——从生存曲线 survival、基线表 tableone、顶刊绘图 ggplot2/ComplexHeatmap，到单细胞 Seurat/scanpy、深度学习 PyTorch，全都是全球科学家打磨好的现成工具，拿来就能用，完全无需从零造轮子！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 实战准备 ② · 科研语言与庞大生态红利</span>
-          <div class="head-right"><span class="slide-num">20 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 05 · 实战准备 ② · 科研语言与庞大生态红利" data-notes="总有同道问该学 R 还是 Python？Agent 时代常态是同时并用！R 称霸医学统计、生存分析、单细胞和顶刊绘图；Python 称霸机器学习、文本清洗与自动化。两门语言最大的红利绝不是语法，而是背后极其庞大的现成数据包生态：CRAN 超过 20,000 个统计与可视化包、Bioconductor 2,400+ 个生信组学专包、PyPI 高达 750,000+ 个开源库——从生存曲线 survival、基线表 tableone、顶刊绘图 ggplot2/ComplexHeatmap，到单细胞 Seurat/scanpy、深度学习 PyTorch，全都是全球科学家打磨好的现成工具，拿来就能用，完全无需从零造轮子！">
+        <span class="slide-num">22 / 42</span>
         <h1 class="title" style="display:flex;align-items:center;gap:12px;">
           <span>实战准备 ②：</span>
           <!-- Official-style R Logo Icon -->
@@ -1394,17 +1474,14 @@
       <!-- ===================================================================
            P20 · ACT 05 · 数据分析最大禁忌：绝不让 LLM 直接“算数据”
            =================================================================== -->
-      <section class="slide" data-notes="医学数据分析最硬的安全红线：绝不把表格丢进对话框让大模型直接读表口算或手改原表！《A Society of AI Scientists》Fig 13c 200 题实证：直接读表错 29 题，其中 25 题自信度高达 90% 以上！改由大模型写脚本执行，200/200 全对！同时牢记隐私底线：含患者姓名住院号的原表绝不裸传公网！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 数据分析铁律 · 零幻觉与隐私</span>
-          <div class="head-right"><span class="slide-num">21 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 05 · 数据分析原则 · 零幻觉与隐私" data-notes="医学数据分析最核心的安全红线：绝不把表格丢进对话框让大模型直接读表口算或手改原表！《A Society of AI Scientists》Fig 13c 200 题实证：直接读表错 29 题，其中 25 题自信度高达 90% 以上！改由大模型写脚本执行，200/200 全对！同时牢记隐私底线：含患者姓名住院号的原表绝不直接上传公网！">
+        <span class="slide-num">23 / 42</span>
         <h1 class="title">数据分析最大禁忌：绝不让 LLM 直接<span class="accent-red">“算数据”</span>！</h1>
         <div class="body">
           <div class="phrase-strip">
-            <div class="strip-pill red"><strong>铁律 1</strong>：严禁大模型直接读表口算</div>
+            <div class="strip-pill red"><strong>原则 1</strong>：严禁大模型直接读表计算</div>
             <div class="strip-pill"><strong>实证</strong>：读表错 29/200；写代码 <strong>200/200 全对</strong></div>
-            <div class="strip-pill ochre"><strong>铁律 2</strong>：患者隐私原表绝不裸传公网</div>
+            <div class="strip-pill ochre"><strong>原则 2</strong>：患者隐私原表绝不直接上传公网</div>
           </div>
 
           <div class="fig-frame" style="flex:1;">
@@ -1412,7 +1489,7 @@
           </div>
 
           <div class="bottom-bar">
-            <span style="font-size:22px;font-weight:800;color:var(--pine);">正确姿势：仅喂脱敏表头 + 5 行模拟数据 → 写 R / Python 脚本本地跑</span>
+            <span style="font-size:22px;font-weight:800;color:var(--pine);">规范流程：仅提供脱敏表头 + 5 行示例数据 → 生成 R / Python 脚本本地执行</span>
             <button class="btn btn-demo" data-run="04_table_vs_code">⚡ 运行 R 统计脚本出图</button>
           </div>
         </div>
@@ -1421,11 +1498,8 @@
       <!-- ===================================================================
            P21 · ACT 05 · 分析前提：Tidy Data → 核对 → 搭建分析框架
            =================================================================== -->
-      <section class="slide" data-notes="临床分析 80% 的卡壳都在杂乱原表：合并单元格、性别写着男/M/1、缺失值混着 0/NA/无。第一步必须用脚本洗成 Tidy Data（一列一变量、一行一观测）。记住两点：数据核对是不可逾越的底线；搭建分析框架 Agent 辅助拓思路，但临床主线必须由医生拍板！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 数据分析前提 · 清洗、核对与框架</span>
-          <div class="head-right"><span class="slide-num">22 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 05 · 数据分析前提 · 清洗、核对与框架" data-notes="临床分析 80% 的卡壳都在杂乱原表：合并单元格、性别写着男/M/1、缺失值混着 0/NA/无。第一步必须用脚本洗成 Tidy Data（一列一变量、一行一观测）。记住两点：数据核对是不可逾越的底线；搭建分析框架 Agent 辅助拓思路，但临床主线必须由医生拍板！">
+        <span class="slide-num">24 / 42</span>
         <h1 class="title">分析前提：<span class="accent-pine">Tidy Data</span> 清洗核对 → 搭建框架</h1>
         <div class="body grid-2-wide-left">
           <div class="stack-v">
@@ -1483,17 +1557,14 @@
       <!-- ===================================================================
            P22 · ACT 05 · 可视化三阶跃迁
            =================================================================== -->
-      <section class="slide" data-notes="进入医学可视化实战！别再对着 AI 空喊“画一张像 Science 一样高大上的图”——空洞形容词只会得到平庸默认图！看同一份数据，随着我们逐级升级输入 x：明确目的与图型（进阶1）→ 喂顶刊榜样 + 原始散点 + 语义配色 + 统计标注（进阶2），质量断崖式跃迁！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 顶刊可视化总纲 · 输入 x 决定上限</span>
-          <div class="head-right"><span class="slide-num">23 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 05 · 顶刊可视化总纲 · 指令与上下文决定上限" data-notes="进入医学可视化实战！别再对着 AI 空喊“画一张像 Science 一样高大上的图”——空洞形容词只会得到平庸默认图！看同一份数据，随着我们逐级升级指令与上下文：明确目的与图型（进阶1）→ 喂顶刊榜样 + 原始散点 + 语义配色 + 统计标注（进阶2），质量断崖式跃迁！">
+        <span class="slide-num">25 / 42</span>
         <h1 class="title">可视化三阶跃迁：别只喊<span class="accent-red">“画一张高大上的图”</span></h1>
         <div class="body">
           <div class="phrase-strip">
             <div class="strip-pill red"><strong>0 阶</strong>：空喊“高大上” → 灰底默认图</div>
             <div class="strip-pill ochre"><strong>进阶 1</strong>：明确目的、数据类型与图型</div>
-            <div class="strip-pill"><strong>进阶 2</strong>：喂<strong>顶刊榜样</strong> + 美学铁律</div>
+            <div class="strip-pill"><strong>进阶 2</strong>：提供<strong>顶刊范例</strong> + 美学规范</div>
           </div>
 
           <div class="fig-frame" style="flex:1;">
@@ -1501,7 +1572,7 @@
           </div>
 
           <div class="bottom-bar">
-            <span style="font-size:22px;font-weight:700;color:var(--ink-2);">同一内置数据（ToothGrowth），三阶输入 x 升级演示</span>
+            <span style="font-size:22px;font-weight:700;color:var(--ink-2);">同一内置数据（ToothGrowth），三阶指令与上下文升级演示</span>
             <button class="btn btn-demo" data-run="08_three_tier">⚡ 运行三阶 R 代码出图</button>
           </div>
         </div>
@@ -1510,15 +1581,12 @@
       <!-- ===================================================================
            P23 · ACT 05 · 进阶 ①：原版英文顶刊多维范例 + 实时跑 R 代码出图
            =================================================================== -->
-      <section class="slide" data-notes="进阶第一步是选对图——先看数据结构与统计模型！这四张全是从本机顶刊美图社和 PlotCase 提取的原版高清英文范例：Nature Aging 2024 年龄/BMI/胰岛素敏感性多轨道环形图、20 器官极坐标高级火山图、全球高分辨率空间分布地图、以及 Nature 肺腺癌单细胞星云图！点击任意卡片右上角「⚡ 跑代码」，现场演示真实 R 代码滚动运行并瞬间出图！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 可视化进阶 ① · 原版顶刊多维图谱</span>
-          <div class="head-right">
-            <span class="demo-cue">▶ 点「⚡ 跑代码」现场出图</span>
-            <span class="slide-num">24 / 38</span>
-          </div>
+      <section class="slide" data-section="ACT 05 · 可视化进阶 ① · 原版顶刊多维图谱" data-notes="进阶第一步是选对图——先看数据结构与统计模型！这四张全是从本机顶刊美图社和 PlotCase 提取的原版高清英文范例：Nature Aging 2024 年龄/BMI/胰岛素敏感性多轨道环形图、20 器官极坐标高级火山图、全球高分辨率空间分布地图、以及 Nature 肺腺癌单细胞星云图！点击任意卡片右上角「⚡ 跑代码」，现场演示真实 R 代码滚动运行并瞬间出图！">
+        <span class="slide-num">26 / 42</span>
+        <div class="title-row">
+          <h1 class="title">进阶 ①（选对图）：<span class="accent-pine">Nature / PlotCase</span> 高阶原版范例</h1>
+          <span class="demo-cue">▶ 点「⚡ 跑代码」现场出图</span>
         </div>
-        <h1 class="title">进阶 ①（选对图）：<span class="accent-pine">Nature / PlotCase</span> 高阶原版范例</h1>
         <div class="body">
           <div class="grid-2x2" style="flex:1;">
             <div class="fig-frame">
@@ -1564,11 +1632,8 @@
       <!-- ===================================================================
            P24 · ACT 05 · 进阶 ②：榜样的力量（三大路径 + 原版顶刊高清封面）
            =================================================================== -->
-      <section class="slide" data-notes="进阶第二步：榜样的力量是无穷的！给 AI 喂一份顶刊原图与成熟 R 源码，胜过五百字形容词。三条路径：一是 GitHub 免费开源库（FigureYa、PlotOnePiece、讲者 ESMO 开源库）；二是结构化 MCP 图库（PlotCase 与顶刊美图社，看中间展示的 Nature Aging 年龄/BMI 多轨环形图与多轨道基因组图，全英文高清原图配完整代码）；三是客观对比解螺旋等在线黑盒平台——上手快但无源码，审稿修图极难微调。">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 可视化进阶 ② · 榜样的力量</span>
-          <div class="head-right"><span class="slide-num">25 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 05 · 可视化进阶 ② · 榜样的力量" data-notes="进阶第二步：榜样的力量是无穷的！给 AI 喂一份顶刊原图与成熟 R 源码，胜过五百字形容词。三条路径：一是 GitHub 免费开源库（FigureYa、PlotOnePiece 以及目标顶刊论文公开的 Code Availability 复现仓库）；二是结构化 MCP 图库（PlotCase 与顶刊美图社，看中间展示的 Nature Aging 年龄/BMI 多轨环形图与多轨道基因组图，全英文高清原图配完整代码）；三是客观对比解螺旋等在线黑盒平台——上手快但无源码，审稿修图极难微调。">
+        <span class="slide-num">27 / 42</span>
         <h1 class="title">进阶 ②（树榜样）：开源库 × <span class="accent-pine">MCP 图库</span> × 在线平台</h1>
         <div class="body grid-3">
           <!-- Col 1: Open Source -->
@@ -1577,16 +1642,15 @@
             <ul class="phrase-list compact">
               <li><strong>FigureYa</strong>（CNS 复现宝库）</li>
               <li><strong>PlotOnePiece</strong> 医学 R 指南</li>
-              <li><strong>讲者 ESMO 开源复现库</strong></li>
+              <li><strong>顶刊论文公开源码</strong>（GitHub）</li>
             </ul>
             <div class="specimen-box" style="padding:12px 14px;background:var(--pine-soft);border-color:#8bc4ba;gap:8px;">
               <div style="font-size:22px;font-weight:900;color:var(--pine);">✓ 全开放源码优势</div>
-              <div style="font-size:22px;font-weight:700;color:#10423b;line-height:1.35;">100% 透明可改 · 喂给 Agent 秒懂结构</div>
+              <div style="font-size:22px;font-weight:700;color:#10423b;line-height:1.35;">100% 透明可改 · 便于 Agent 精准复用结构</div>
             </div>
             <div style="display:flex;flex-direction:column;gap:8px;">
               <a class="btn primary" href="https://ying-ge.github.io/FigureYa/" target="_blank" rel="noopener">↗ FigureYa</a>
               <a class="btn" href="https://zhengtiger.github.io/PlotOnePiece/sciRplot.html" target="_blank" rel="noopener">↗ PlotOnePiece</a>
-              <a class="btn ochre" href="https://github.com/wangnianfei/RAS-Targeted-Therapy-Reproducibility" target="_blank" rel="noopener">↗ 讲者 ESMO 仓库</a>
             </div>
           </div>
 
@@ -1632,15 +1696,12 @@
       <!-- ===================================================================
            P25 · ACT 05 · 现场交互演示：PlotCase & 顶刊美图社 MCP + Matrix 代码实跑出图
            =================================================================== -->
-      <section class="slide" data-notes="这是今天最过瘾的现场演示！左侧是从我电脑本机 PlotCase 与顶刊美图社双 MCP 实时检索出的高阶顶刊模板——包括 Nature Aging 年龄/BMI 多轨环形图、20 器官极坐标高级火山图、Nat Commun 多分组环状火山图、全球分布地图、以及临床生存与免疫治疗组图！现在只要我点击左侧任意一行（或点击右上角「⚡ 跑代码出图」），右侧立刻模拟真实 R 代码高速翻滚执行，1.5 秒后直接出图！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 真实本机 MCP + 代码实跑演播厅</span>
-          <div class="head-right">
-            <span class="demo-cue">▶ 点任意行自动跑代码出图</span>
-            <span class="slide-num">26 / 38</span>
-          </div>
+      <section class="slide" data-section="ACT 05 · 真实本机 MCP + 代码实跑演播厅" data-notes="这是今天最过瘾的现场演示！左侧是从我电脑本机 PlotCase 与顶刊美图社双 MCP 实时检索出的高阶顶刊模板——包括 Nature Aging 年龄/BMI 多轨环形图、20 器官极坐标高级火山图、Nat Commun 多分组环状火山图、全球分布地图、以及临床生存与免疫治疗组图！现在只要我点击左侧任意一行（或点击右上角「⚡ 跑代码出图」），右侧立刻模拟真实 R 代码高速翻滚执行，1.5 秒后直接出图！">
+        <span class="slide-num">28 / 42</span>
+        <div class="title-row">
+          <h1 class="title">现场演示：<span class="accent-pine">PlotCase</span> &amp; <span class="accent-ochre">顶刊美图社</span>（代码实跑出图）</h1>
+          <span class="demo-cue">▶ 点任意行自动跑代码出图</span>
         </div>
-        <h1 class="title">现场演示：<span class="accent-pine">PlotCase</span> &amp; <span class="accent-ochre">顶刊美图社</span>（代码实跑出图）</h1>
         <div class="body grid-2-wide-left">
           <div class="card border-pine" style="gap:12px;">
             <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
@@ -1674,15 +1735,12 @@
       <!-- ===================================================================
            P26 · ACT 05 · 交互演示：配色铁律与红绿色盲模拟
            =================================================================== -->
-      <section class="slide" data-notes="进入全场最受欢迎的现场互动环节——配色铁律！三句话：第一，全文提前统一配色；第二，颜色服从语义，低饱和衬背景、高对比留焦点；第三，严禁彩虹色！现在我现场点击切换 Rainbow → Nature / Lancet / NEJM / Viridis，再点一下“模拟红绿色盲”，大家立刻能明白为什么顶刊封杀彩虹色！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 顶刊配色铁律</span>
-          <div class="head-right">
-            <span class="demo-cue">▶ 现场点击切换色板 &amp; 色盲</span>
-            <span class="slide-num">27 / 38</span>
-          </div>
+      <section class="slide" data-section="ACT 05 · 顶刊配色规范" data-notes="进入全场最受欢迎的现场互动环节——配色规范！三句话：第一，全文提前统一配色；第二，颜色服从语义，低饱和衬背景、高对比留焦点；第三，严禁彩虹色！现在我现场点击切换 Rainbow → Nature / Lancet / NEJM / Viridis，再点一下“模拟红绿色盲”，大家立刻能明白为什么顶刊封杀彩虹色！">
+        <span class="slide-num">29 / 42</span>
+        <div class="title-row">
+          <h1 class="title">配色规范：统一、语义、<span class="accent-red">严禁彩虹色</span></h1>
+          <span class="demo-cue">▶ 现场点击切换色板 &amp; 色盲</span>
         </div>
-        <h1 class="title">配色铁律：统一、语义、<span class="accent-red">严禁彩虹色</span></h1>
         <div class="body grid-2-wide-left">
           <div class="card border-pine" style="gap:10px;">
             <div class="palette-controls">
@@ -1723,11 +1781,8 @@
       <!-- ===================================================================
            P27 · ACT 05 · 排版与字体铁律：逻辑第一、整齐为王、禁用新罗马
            =================================================================== -->
-      <section class="slide" data-notes="再看排版与字体两条立竿见影的铁律！左侧排版：逻辑第一、极度整齐，告别灰底网格与“炸药柱状图”；右侧字体：临床医生最容易踩坑的是用 Times New Roman，但 Nature / Science / Cell / ESMO 一致强制无衬线体 Arial / Helvetica！因为论文单栏缩至 85mm 后，新罗马体细衬线发糊断笔，无衬线体依然锐利清晰！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 排版与字体铁律</span>
-          <div class="head-right"><span class="slide-num">28 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 05 · 排版与字体规范" data-notes="再看排版与字体两条立竿见影的规范！左侧排版：逻辑第一、极度整齐，告别灰底网格与“炸药柱状图”；右侧字体：临床医生最容易踩坑的是用 Times New Roman，但 Nature / Science / Cell / ESMO 一致强制无衬线体 Arial / Helvetica！因为论文单栏缩至 85mm 后，新罗马体细衬线发糊断笔，无衬线体依然锐利清晰！">
+        <span class="slide-num">30 / 42</span>
         <h1 class="title">排版与字体：整齐为王、<span class="accent-red">禁用 Times New Roman</span></h1>
         <div class="body">
           <div class="phrase-strip">
@@ -1759,11 +1814,8 @@
       <!-- ===================================================================
            P28 · ACT 05 · 进阶挑战：多面板组合图的叙事统御（原版顶刊 + 讲者实战）
            =================================================================== -->
-      <section class="slide" data-notes="单图好看并不难，真正决定论文能不能冲顶刊的是多面板组合图（Multi-panel）的叙事统御力！左图是 2025 年 Nature 肿瘤免疫治疗原版多面板神图（实验流程 + 泳道图 + 三组 KM 曲线 + 影像 CT + 蜘蛛图 + 瀑布图）；右图是讲者本人用同一套 AI 工作流完成的五面板突变谱与分子机制实战组图！点击任意一张全屏看细节！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 顶刊实战 · 多面板叙事统御</span>
-          <div class="head-right"><span class="slide-num">29 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 05 · 顶刊实战 · 多面板叙事统御" data-notes="单图好看并不难，真正决定论文能不能冲顶刊的是多面板组合图（Multi-panel）的叙事统御力！左图是 2025 年 Nature 肿瘤免疫治疗原版多面板组图（实验流程 + 泳道图 + 三组 KM 曲线 + 影像 CT + 蜘蛛图 + 瀑布图）；右图是讲者本人用同一套 AI 工作流完成的五面板突变谱与分子机制实战组图！点击任意一张全屏看细节！">
+        <span class="slide-num">31 / 42</span>
         <h1 class="title">进阶挑战：<span class="accent-pine">多面板组合图</span>的叙事统御</h1>
         <div class="body">
           <div class="phrase-strip">
@@ -1788,11 +1840,8 @@
       <!-- ===================================================================
            P29 · ACT 05 · 后期精修 & 非数据机制图：AI/PS × Nano Banana（双轨流程图）
            =================================================================== -->
-      <section class="slide" data-notes="双轨出图打法：数据图轨由 R/Python 导出 PDF/SVG 矢量格式，进 AI/PS 精修；机制图轨先理清分子图元关系，用结构化精细 Prompt + Google Nano Banana 生成右侧这种 Nature Reviews 风格 NSCLC 靶向与免疫机制图！推荐收藏 GitHub 上千条精选科研绘图 Prompt 库 awesome-scientific-figure-prompts。严守期刊红线：严禁文生图伪造实验数据，投稿前必核查目标期刊 AI 图像政策！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 双轨出图 · 矢量精修 × 机制图</span>
-          <div class="head-right"><span class="slide-num">30 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 05 · 双轨出图 · 矢量精修 × 机制图" data-notes="双轨出图打法：数据图轨由 R/Python 导出 PDF/SVG 矢量格式，进 AI/PS 精修；机制图轨先理清分子图元关系，用结构化精细 Prompt + Google Nano Banana 生成右侧这种 Nature Reviews 风格 NSCLC 靶向与免疫机制图！推荐收藏 GitHub 上千条精选科研绘图 Prompt 库 awesome-scientific-figure-prompts。严守期刊红线：严禁文生图伪造实验数据，投稿前必核查目标期刊 AI 图像政策！">
+        <span class="slide-num">32 / 42</span>
         <h1 class="title">后期精修 &amp; 机制图：<span class="accent-pine">AI/PS</span> × <span class="accent-ochre">Nano Banana</span></h1>
         <div class="body grid-2-wide-right">
           <div class="card border-pine" style="justify-content:space-between;gap:12px;">
@@ -1852,11 +1901,8 @@
       <!-- ===================================================================
            P30 · ACT 05 · 出版级细节：图、图注、正文绝不重复（具象化示范卡片）
            =================================================================== -->
-      <section class="slide" data-notes="临床投稿极易扣分的出版细节：Figure（图）、Legend（图注）和 Main Text（正文）各司其职，绝不把同一串数字机械抄三遍！图展示趋势；图注交待样本量 n、统计法和缩写，不看正文也能独立读懂；正文提炼科学结论与临床意义。绝招：投稿前把目标期刊 Author Guidelines 原文直接喂给 Agent 逐条审校！">
-        <div class="s-head">
-          <span class="kicker">ACT 05 · 出版级细节 · 审稿人视角</span>
-          <div class="head-right"><span class="slide-num">31 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 05 · 出版级细节 · 审稿人视角" data-notes="临床投稿极易扣分的出版细节：Figure（图）、Legend（图注）和 Main Text（正文）各司其职，绝不把同一串数字机械抄三遍！图展示趋势；图注交待样本量 n、统计法和缩写，不看正文也能独立读懂；正文提炼科学结论与临床意义。实用做法：投稿前把目标期刊 Author Guidelines 原文直接提供给 Agent 逐条审校！">
+        <span class="slide-num">33 / 42</span>
         <h1 class="title">出版级细节：<span class="accent-pine">图</span>、<span class="accent-ochre">图注</span>与<span class="accent-red">正文</span>绝不重复</h1>
         <div class="body">
           <div class="grid-3" style="flex:1;">
@@ -1924,7 +1970,7 @@
           </div>
 
           <div style="padding:14px 24px;border-radius:14px;background:#1b1815;color:#ebc06d;font-size:23px;font-weight:900;text-align:center;flex-shrink:0;">
-            💡 审校绝招：把目标期刊 Author Guidelines 原文直接喂给 Agent 逐条核查！
+            💡 审校建议：将目标期刊 Author Guidelines 原文提供给 Agent 逐条核查
           </div>
         </div>
       </section>
@@ -1932,11 +1978,8 @@
       <!-- ===================================================================
            P31 · ACT 06 · 坦诚声明 AI & 戳破“去水印”误区（Gemini 科学插图 + ICMJE 范本）
            =================================================================== -->
-      <section class="slide" data-notes="进入最后一幕——科研伦理与人的终极价值。用了 AI 写代码、润色语言，要不要瞒着期刊找“去水印神器”？大可不必！看左侧科学原理示意图：Google SynthID 等前沿 AI 水印根本不是角落里一个能裁掉的 Logo，而是编织进整张图傅里叶频域和像素微格的隐形指纹，裁剪、压缩、改写根本洗不掉！唯一体面合规的道路，是按右侧 ICMJE 第五节范本坦诚声明工具、版本与用途，人类作者负全责。">
-        <div class="s-head">
-          <span class="kicker">ACT 06 · 科研伦理与坦诚</span>
-          <div class="head-right"><span class="slide-num">32 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 06 · 科研伦理与坦诚" data-notes="进入最后一幕——科研伦理与人的终极价值。用了 AI 写代码、润色语言，要不要瞒着期刊找“去水印神器”？大可不必！看左侧科学原理示意图：Google SynthID 等前沿 AI 水印根本不是角落里一个能裁掉的 Logo，而是编织进整张图傅里叶频域和像素微格的隐形指纹，裁剪、压缩、改写根本洗不掉！唯一体面合规的道路，是按右侧 ICMJE 第五节范本坦诚声明工具、版本与用途，人类作者负全责。">
+        <span class="slide-num">34 / 42</span>
         <h1 class="title">坦诚声明 AI &amp; 戳破<span class="accent-red">“去水印”</span>误区</h1>
         <div class="body grid-2">
           <div class="card border-red" style="gap:10px;">
@@ -1992,11 +2035,8 @@
       <!-- ===================================================================
            P32 · ACT 06 · 软件工程思维做科研：GitHub 托管三大件（实景树 + Gemini 活指南插图）
            =================================================================== -->
-      <section class="slide" data-notes="如何把科研沉淀为复利资产、同时显著提升顶刊接收率？用软件工程思维做科研！我自己的论文全都把脱敏原始数据、清洗后中间数据、完整分析与出图脚本托管到 GitHub，从投稿 v1.0、审稿返修 v1.1 到见刊 v2.0 全程版本可控、一键复现。更长远看，看右侧这幅概念图：传统纸质专著出版即过时，未来医学专著与指南必将演变为全球医生协同提交更新的开源“活教材、活指南”！">
-        <div class="s-head">
-          <span class="kicker">ACT 06 · 科研工程化 · 复利与出版未来</span>
-          <div class="head-right"><span class="slide-num">33 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 06 · 科研工程化 · 复利与出版未来" data-notes="如何把科研沉淀为复利资产、同时显著提升顶刊接收率？用软件工程思维做科研！我自己的论文全都把脱敏原始数据、清洗后中间数据、完整分析与出图脚本托管到 GitHub，从投稿 v1.0、审稿返修 v1.1 到见刊 v2.0 全程版本可控、一键复现。更长远看，看右侧这幅概念图：传统纸质专著出版即过时，未来医学专著与指南必将演变为全球医生协同提交更新的开源“活教材、活指南”！">
+        <span class="slide-num">35 / 42</span>
         <h1 class="title">软件工程思维做科研：三大件托管 <span class="accent-pine">GitHub</span></h1>
         <div class="body grid-2">
           <div class="card border-pine" style="justify-content:space-between;gap:12px;">
@@ -2050,11 +2090,8 @@
       <!-- ===================================================================
            P33 · ACT 06 · 终极叩问（WARM OBSIDIAN CLIMAX）：AI 写、审、读论文
            =================================================================== -->
-      <section class="slide dark" data-notes="走到最后，把思考拉到最深处！看右图《A Society of AI Scientists》202 对论文全文本盲评森林图：AI 智能体在规范性、严谨度、可复现性上已全面反超人类！现实已形成闭环：AI 写论文、AI 审论文、AI 读论文。但请盯紧橙色两行——人类依然稳稳胜出的，恰恰是 Novelty（原创性）和 Significance（重要性）！当执行被机器碾压，什么样的研究才真正值得写？">
-        <div class="s-head">
-          <span class="kicker">ACT 06 · 终极叩问 · 盲评铁证</span>
-          <div class="head-right"><span class="slide-num">34 / 38</span></div>
-        </div>
+      <section class="slide dark" data-section="ACT 06 · 终极叩问 · 盲评铁证" data-notes="走到最后，把思考拉到最深处！看右图《A Society of AI Scientists》202 对论文全文本盲评森林图：AI 智能体在规范性、严谨度、可复现性上已全面反超人类！现实已形成闭环：AI 写论文、AI 审论文、AI 读论文。但请盯紧橙色两行——人类依然稳稳胜出的，恰恰是 Novelty（原创性）和 Significance（重要性）！当执行被机器碾压，什么样的研究才真正值得写？">
+        <span class="slide-num">36 / 42</span>
         <h1 class="title">终极叩问：当 AI 写论文、审论文、读论文……</h1>
         <div class="body grid-visual-right">
           <div class="card" style="justify-content:space-between;gap:12px;">
@@ -2121,11 +2158,8 @@
       <!-- ===================================================================
            P34 · ACT 06 · 人类不可替代的两大核心壁垒（Karpathy 金句 + 世界色彩美学殿堂）
            =================================================================== -->
-      <section class="slide" data-notes="这恰恰呼应开篇“差距被放大”的底层逻辑！当执行与下限被 AI 彻底拉齐后，人类真正不可替代的核心壁垒归根结底只剩两根支柱：第一是价值取向与价值判断力——就像卡帕西（Andrej Karpathy）说的那句名言：“你可以外包你的思考，但不能外包你的理解”；AI 管怎么做，人定做什么、值不值得做！第二是审美与品味——很多人觉得美太虚幻，其实美是真实存在的！看右侧整整四座世界级色彩殿堂：GitHub 上取色自大都会名画的 MetBrewer、日本和田三造《配色总鉴》与小林重顺的传世色典、商业色彩巨头 Pantone（彩通）与 DIC、以及 CIE 国际照明委员会与 NCS 色彩科学组织——美跨越艺术、出版、产业与科学，真实可辨、值得修炼！而一切科学审美的底线只有五个字：美的前提是真！">
-        <div class="s-head">
-          <span class="kicker">ACT 06 · 核心壁垒 · 呼应开篇</span>
-          <div class="head-right"><span class="slide-num">35 / 38</span></div>
-        </div>
+      <section class="slide" data-section="ACT 06 · 核心壁垒 · 呼应开篇" data-notes="这恰恰呼应开篇“差距被放大”的底层逻辑！当执行与下限被 AI 彻底拉齐后，人类真正不可替代的核心壁垒归根结底只剩两根支柱：第一是价值取向与价值判断力——就像卡帕西（Andrej Karpathy）说的那句名言：“你可以外包你的思考，但不能外包你的理解”；AI 管怎么做，人定做什么、值不值得做！第二是审美与品味——很多人觉得美太虚幻，其实美是真实存在的！看右侧整整四座世界级色彩殿堂：GitHub 上取色自大都会名画的 MetBrewer、日本和田三造《配色总鉴》与小林重顺的传世色典、商业色彩巨头 Pantone（彩通）与 DIC、以及 CIE 国际照明委员会与 NCS 色彩科学组织——美跨越艺术、出版、产业与科学，真实可辨、值得修炼！而一切科学审美的底线只有五个字：美的前提是真！">
+        <span class="slide-num">37 / 42</span>
         <h1 class="title">AI 时代，人类不可替代的两大核心壁垒</h1>
         <div class="body">
           <div class="grid-2" style="flex:1;">
@@ -2175,39 +2209,43 @@
               <div class="aesthetics-grid">
                 <!-- 1. World Masterpiece GitHub -->
                 <div class="aes-tile">
-                  <div style="font-size:22px;font-weight:900;color:var(--ink-1);">🎨 名画配色 GitHub</div>
-                  <div style="font-size:22px;font-weight:700;color:var(--ink-2);">MetBrewer · 大都会名画</div>
+                  <div style="font-size:21px;font-weight:900;color:var(--ink-1);">🎨 名画配色 GitHub</div>
+                  <div style="font-size:19.5px;font-weight:700;color:var(--ink-2);">MetBrewer · 大都会名画</div>
                   <div class="aes-bar" title="MetBrewer Hokusai1">
                     <span style="background:#6d2f20;"></span><span style="background:#b75347;"></span><span style="background:#df7e66;"></span><span style="background:#edc775;"></span><span style="background:#94b594;"></span><span style="background:#224b5e;"></span>
                   </div>
+                  <a class="aes-link-btn" href="https://github.com/BlakeRMills/MetBrewer" target="_blank" rel="noopener">↗ 打开 MetBrewer</a>
                 </div>
 
                 <!-- 2. Classic Color Books (Japan & West) -->
                 <div class="aes-tile">
-                  <div style="font-size:22px;font-weight:900;color:var(--ink-1);">📚 传世配色经典</div>
-                  <div style="font-size:22px;font-weight:700;color:var(--ink-2);">和田三造《配色总鉴》· Albers</div>
+                  <div style="font-size:21px;font-weight:900;color:var(--ink-1);">📚 传世配色经典</div>
+                  <div style="font-size:19.5px;font-weight:700;color:var(--ink-2);">和田三造《配色总鉴》· Albers</div>
                   <div class="aes-bar" title="Sanzo Wada Japanese Color Harmony">
                     <span style="background:#26453d;"></span><span style="background:#c53d43;"></span><span style="background:#e6b422;"></span><span style="background:#dcd3b2;"></span>
                   </div>
+                  <a class="aes-link-btn" href="https://sanzo-wada.dmbk.io/" target="_blank" rel="noopener">↗ 打开《配色总鉴》</a>
                 </div>
 
                 <!-- 3. Industrial Color Powerhouse: Pantone & DIC -->
                 <div class="aes-tile">
-                  <div style="font-size:22px;font-weight:900;color:var(--ink-1);">🏭 产业色彩巨头</div>
-                  <div style="font-size:22px;font-weight:700;color:var(--ink-2);">Pantone 彩通 · DIC</div>
+                  <div style="font-size:21px;font-weight:900;color:var(--ink-1);">🏭 产业色彩巨头</div>
+                  <div style="font-size:19.5px;font-weight:700;color:var(--ink-2);">Pantone 彩通 · DIC</div>
                   <div class="pantone-row">
                     <div class="pantone-chip"><div class="p-swatch" style="background:#1b5e55;"></div><div class="p-meta">PANTONE</div></div>
                     <div class="pantone-chip"><div class="p-swatch" style="background:#c2412d;"></div><div class="p-meta">DIC</div></div>
                   </div>
+                  <a class="aes-link-btn" href="https://www.pantone.com/" target="_blank" rel="noopener">↗ 访问 Pantone 官网</a>
                 </div>
 
                 <!-- 4. International Scientific Color Orgs -->
                 <div class="aes-tile">
-                  <div style="font-size:22px;font-weight:900;color:var(--ink-1);">🌐 国际色彩组织</div>
-                  <div style="font-size:22px;font-weight:700;color:var(--ink-2);">CIE (LAB) · NCS · RAL</div>
+                  <div style="font-size:21px;font-weight:900;color:var(--ink-1);">🌐 国际色彩组织</div>
+                  <div style="font-size:19.5px;font-weight:700;color:var(--ink-2);">CIE (LAB) · NCS · RAL</div>
                   <div class="aes-bar" title="CIE Perceptually Uniform Viridis">
                     <span style="background:#440154;"></span><span style="background:#3b528b;"></span><span style="background:#21918c;"></span><span style="background:#5ec962;"></span><span style="background:#fde725;"></span>
                   </div>
+                  <a class="aes-link-btn" href="https://cie.co.at/" target="_blank" rel="noopener">↗ 访问 CIE 官网</a>
                 </div>
               </div>
             </div>
@@ -2222,111 +2260,407 @@
       </section>
 
       <!-- ===================================================================
-           P36 · ACT 06 · 给同道的学习建议（一篇奠基论文 + 动手三层法 + 驱动力金句）
+           P38 · ACT 06 · 如何学习大模型 ① · 我学 AI 的经验（不要 ➔ 要对照矩阵）
            =================================================================== -->
-      <section class="slide" data-notes="走到这里，很多同道一定会问：AI 每天冒出几十个新名词，临床医生到底怎么学才不焦虑？分享我最实在的几条经验！第一，别追逐过渡期中间产物——只要底层没换架构，全部大模型都建在 Transformer 之上！你只需要认准谷歌那篇被引用十余万次、短短十几页的奠基论文《Attention Is All You Need》，哪怕作为外行花整整一年把每一层彻底啃懂，以后冒出的所有新词都只是修修剪剪！第二，一定要动手实操！大模型才发展几年，Hugging Face 和 GitHub 上全是 Token 分词、Word2Vec 向量和 GPT-2 开源小模型代码，亲手跑一遍向量化和语义计算，才能真正体会什么叫“涌现”！整个学习分为三层：表层应用 → 代码实现模块 → 懂一点数学原理，这样学才真正扎实！最后，总有人问我：你怎么找到这些工具、怎么搞账号、怎么坚持学的？我只用一句话回答：“瘾君子总能找到大麻，你找不到说明你还没有上瘾。”">
-        <div class="s-head">
-          <span class="kicker">ACT 06 · 讲者学习心法 · 拒绝追逐中间产物</span>
-          <div class="head-right"><span class="slide-num">36 / 38</span></div>
-        </div>
-        <h1 class="title">给同道的学习建议：<span class="accent-pine">啃透一篇论文</span>，三层动手进阶</h1>
-        <div class="body grid-2">
-          <!-- Left: One Anchor Paper + Hands-on Practice -->
-          <div class="card border-pine" style="justify-content:space-between;gap:12px;">
-            <span class="tag">第一法则：不追过客名词，只啃底层基石</span>
-
-            <div class="paper-hero-card">
-              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-                <span style="font-family:Georgia,serif;font-size:25px;font-weight:900;color:#ebc06d;">Attention Is All You Need</span>
-                <span style="font-family:var(--font-mono);font-size:22px;color:#6ed4c1;font-weight:800;white-space:nowrap;">15页 · Google</span>
-              </div>
-              <!-- Mini Transformer Pipeline SVG -->
-              <svg viewBox="0 0 620 76" style="width:100%;height:70px;">
-                <rect x="2" y="10" width="96" height="54" rx="10" fill="#26221e" stroke="#6ed4c1" stroke-width="2"/>
-                <text x="50" y="45" text-anchor="middle" font-size="21" font-weight="900" fill="#faf6ee">Token</text>
-                <path d="M102 37 L122 37" stroke="#ebc06d" stroke-width="3.5"/><polygon points="118,30 128,37 118,44" fill="#ebc06d"/>
-
-                <rect x="130" y="10" width="144" height="54" rx="10" fill="#26221e" stroke="#ebc06d" stroke-width="2"/>
-                <text x="202" y="45" text-anchor="middle" font-size="21" font-weight="900" fill="#ebc06d">Embedding</text>
-                <path d="M278 37 L298 37" stroke="#ebc06d" stroke-width="3.5"/><polygon points="294,30 304,37 294,44" fill="#ebc06d"/>
-
-                <rect x="306" y="6" width="194" height="62" rx="10" fill="#1b5e55" stroke="#6ed4c1" stroke-width="2.5"/>
-                <text x="403" y="45" text-anchor="middle" font-size="21" font-weight="900" fill="#ffffff">Self-Attention</text>
-                <path d="M504 37 L524 37" stroke="#ebc06d" stroke-width="3.5"/><polygon points="520,30 530,37 520,44" fill="#ebc06d"/>
-
-                <rect x="532" y="10" width="84" height="54" rx="10" fill="#c2412d"/>
-                <text x="574" y="45" text-anchor="middle" font-size="21" font-weight="900" fill="#ffffff">FFN</text>
-              </svg>
-              <div style="font-size:22px;color:#d4cbc0;font-weight:700;line-height:1.35;">
-                外行花 <strong style="color:#6ed4c1;">1 年</strong>彻底看懂每一层 → 其余热词皆是“修修剪剪”！
+      <section class="slide" data-section="ACT 06 · 如何学习大模型 ① · 我学 AI 的经验" data-notes="前面我们讲透了「如何用好大模型」和医学数据分析可视化实战；最后三页切入今天第二个核心主题——临床医生到底应该「如何学习大模型」？先分享我自己从零学 AI 沉淀下来的五条反直觉心法：第一，不要追逐半衰期只有几个月的中间型新名词，要死磕奠基经典论文，比如 15 页的 Attention Is All You Need 啃透管十年；第二，不要只看视频收藏吃灰，要亲手真机跑通本地开源小模型，6 行 PyTorch 把真实张量拉出来看，黑盒立刻变白盒；第三，不要被千亿参数规模吓退，要锚定基础概念定义和高中数学（函数、向量、点积、链式求导），紧盯输入输出张量形状；第四，不要焦虑追风指望速成，要坚信“慢就是快”，先见森林再看树木，底座扎牢之后举一反三极快；第五，不要孤军奋战闷头死啃，要学会“用 AI 学习 AI”，把大模型当成 24 小时费曼助教。就像费曼父亲说的：背熟五国语言的鸟名，不等于懂这只鸟！右下角也放了我自己写的 15 期科普连载《掀开大模型的黑盒子》和 2→2→1 互动实验室链接，欢迎各位同道课后直接点开体验！">
+        <span class="slide-num">38 / 42</span>
+        <h1 class="title">我学 AI 的经验</h1>
+        <div class="body" style="gap:12px;">
+          <div class="mindset-list">
+            <!-- Row 1 -->
+            <div class="mindset-row">
+              <div class="mindset-idx">01</div>
+              <div class="mindset-dont">✕ 不要追逐短命“新名词”</div>
+              <div class="mindset-arrow">➔</div>
+              <div class="mindset-do">
+                <div class="mindset-do-main">✓ 要啃透奠基经典论文</div>
+                <div class="mindset-do-sub">过滤半衰期几个月的包装词，吃透 <em>Attention Is All You Need</em> 等核心原著</div>
               </div>
             </div>
 
-            <div class="specimen-box" style="padding:14px 16px;gap:12px;background:var(--pine-soft);border-color:#8bc4ba;">
-              <div style="font-size:23px;font-weight:900;color:var(--pine);">🛠️ 必须亲手跑代码，才能体会“涌现”</div>
-              <div style="font-size:22px;font-weight:700;color:#10423b;line-height:1.38;">
-                在 <strong>Hugging Face / GitHub</strong> 拉取开源小模型，亲手测试：
-              </div>
-              <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;">
-                <div style="padding:8px 6px;border-radius:10px;background:#ffffff;border:1.5px solid #8bc4ba;text-align:center;font-size:22px;font-weight:900;color:var(--pine);">Token 分词</div>
-                <div style="padding:8px 6px;border-radius:10px;background:#ffffff;border:1.5px solid #8bc4ba;text-align:center;font-size:22px;font-weight:900;color:var(--ochre);">Word2Vec 向量</div>
-                <div style="padding:8px 6px;border-radius:10px;background:#ffffff;border:1.5px solid #8bc4ba;text-align:center;font-size:22px;font-weight:900;color:var(--terracotta);">GPT-2 语义计算</div>
+            <!-- Row 2 -->
+            <div class="mindset-row">
+              <div class="mindset-idx">02</div>
+              <div class="mindset-dont">✕ 不要只看不动手、收藏吃灰</div>
+              <div class="mindset-arrow">➔</div>
+              <div class="mindset-do">
+                <div class="mindset-do-main">✓ 要亲手真机跑通本地小模型</div>
+                <div class="mindset-do-sub">6 行 PyTorch 加载 DeepSeek-1.3B 打印真实张量，把黑盒变成白盒标本</div>
               </div>
             </div>
 
-            <div class="action-bar" style="padding-top:0;">
-              <a class="btn primary" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">↗ 论文原文 (arXiv)</a>
-              <a class="btn ochre" href="https://huggingface.co/openai-community/gpt2" target="_blank" rel="noopener">↗ Hugging Face GPT-2</a>
+            <!-- Row 3 -->
+            <div class="mindset-row">
+              <div class="mindset-idx">03</div>
+              <div class="mindset-dont">✕ 不要被千亿参数规模吓退</div>
+              <div class="mindset-arrow">➔</div>
+              <div class="mindset-do">
+                <div class="mindset-do-main">✓ 要锚定基础定义与高中数学</div>
+                <div class="mindset-do-sub">规模大 ≠ 原理深：函数 · 向量点积 · 导数斜率，每遇黑话紧盯输入/输出形状</div>
+              </div>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="mindset-row">
+              <div class="mindset-idx">04</div>
+              <div class="mindset-dont">✕ 不要焦虑追风、指望速成</div>
+              <div class="mindset-arrow">➔</div>
+              <div class="mindset-do">
+                <div class="mindset-do-main">✓ 要坚信「慢就是快」</div>
+                <div class="mindset-do-sub">先见森林、再看树木；底座扎牢后，新工具与新框架一看即通、迁移极快</div>
+              </div>
+            </div>
+
+            <!-- Row 5 -->
+            <div class="mindset-row">
+              <div class="mindset-idx">05</div>
+              <div class="mindset-dont">✕ 不要孤军奋战、闷头死啃</div>
+              <div class="mindset-arrow">➔</div>
+              <div class="mindset-do">
+                <div class="mindset-do-main">✓ 要学会「用 AI 学习 AI」</div>
+                <div class="mindset-do-sub">24 小时费曼助教三步法：降维高中解释 → 写实例张量形状 → 生成代码实测</div>
+              </div>
             </div>
           </div>
 
-          <!-- Right: 3-Layer Depth Pyramid + Signature Quote -->
-          <div class="card border-ochre" style="justify-content:space-between;gap:12px;">
-            <span class="tag ochre">第二法则：由浅入深 · 扎实进阶三层塔</span>
-
-            <div class="specimen-box" style="padding:10px 12px;background:#ffffff;">
-              <svg viewBox="0 0 580 300" style="width:100%;height:100%;">
-                <!-- Layer 3 (Top - Deepest) -->
-                <rect x="52" y="10" width="476" height="80" rx="14" fill="#fbebe8" stroke="#c2412d" stroke-width="2.8"/>
-                <text x="290" y="45" text-anchor="middle" font-size="25" font-weight="900" fill="#c2412d">③ 数学原理（彻底扎根）</text>
-                <text x="290" y="76" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">向量空间 · 矩阵变换 · 概率与注意力直觉</text>
-
-                <!-- Up arrow -->
-                <path d="M290 110 L290 94" stroke="#c2412d" stroke-width="4"/><polygon points="282,98 290,88 298,98" fill="#c2412d"/>
-
-                <!-- Layer 2 (Middle) -->
-                <rect x="28" y="112" width="524" height="80" rx="14" fill="#faf1df" stroke="#b07219" stroke-width="2.8"/>
-                <text x="290" y="147" text-anchor="middle" font-size="25" font-weight="900" fill="#b07219">② 代码实现（亲手拆解模块）</text>
-                <text x="290" y="178" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">实测分词 · 向量化 · 语义相似度 · 小模型前向</text>
-
-                <!-- Up arrow -->
-                <path d="M290 212 L290 196" stroke="#b07219" stroke-width="4"/><polygon points="282,200 290,190 298,200" fill="#b07219"/>
-
-                <!-- Layer 1 (Base) -->
-                <rect x="6" y="214" width="568" height="80" rx="14" fill="#e6f2f0" stroke="#1b5e55" stroke-width="2.8"/>
-                <text x="290" y="249" text-anchor="middle" font-size="25" font-weight="900" fill="#1b5e55">① 表层应用（先用起来解决痛点）</text>
-                <text x="290" y="280" text-anchor="middle" font-size="22" font-weight="700" fill="#46413b">临床数据分析 · 顶刊可视化 · 专病 RAG 落地</text>
-              </svg>
+          <div class="mindset-footer">
+            <div style="font-size:21px;font-weight:800;color:#faf6ee;line-height:1.32;white-space:nowrap;">
+              <span style="color:#ebc06d;">费曼隐喻：</span>背熟五国语言的鸟名，不等于懂这只鸟 —— 掀开黑盒看本质
             </div>
-
-            <div class="addict-quote-box">
-              <div style="font-size:22px;font-weight:800;color:#f28b78;">💬 如何找工具、搞账号、保持持续驱动力？</div>
-              <div style="font-family:var(--font-serif);font-size:26px;font-weight:900;color:#ebc06d;line-height:1.36;">
-                “瘾君子总能找到大麻，<br>你找不到说明你还没有上瘾。”
-              </div>
+            <div style="display:flex;gap:10px;flex-shrink:0;">
+              <a class="mindset-footer-btn primary" href="https://wangnianfei.github.io/wechat-llm-blackbox-series/#ep01" target="_blank" rel="noopener">↗ 《掀开大模型的黑盒子》全 15 期</a>
+              <a class="mindset-footer-btn gold" href="https://wangnianfei.github.io/wechat-llm-blackbox-series/demos/activation-221.html" target="_blank" rel="noopener">⚡ 2→2→1 互动实验室</a>
             </div>
           </div>
         </div>
       </section>
 
       <!-- ===================================================================
-           P37 · ACT 06 · 致谢与透明声明（工具 · MCP · 文献 · 知识来源全清单）
+           P39 · ACT 06 · 如何学习大模型 ② · AI 你会到哪一层？（L1–L4 全景地图）
            =================================================================== -->
-      <section class="slide" data-notes="最后，身体力行践行我们前面讲的“科研坦诚与透明声明”原则！这一页把制作整套幻灯片和科研工作流中用到的全部 AI 模型与 Agent、本机调用的 MCP 与代码仓库、引用的核心学术文献与规范、以及启发我们的色彩美学与开源教育者，全部堂堂正正地列在致谢页上。所有工作透明可查、全部工具归于致谢，人类讲者对内容负全责！">
-        <div class="s-head">
-          <span class="kicker">ACT 06 · 致谢与透明声明 · 践行 ICMJE 诚实原则</span>
-          <div class="head-right"><span class="slide-num">37 / 38</span></div>
+      <section class="slide" data-section="ACT 06 · 如何学习大模型 ② · AI 你会到哪一层？" data-notes="有了这五条心法打底，再建立一张全景学习坐标系：大家都在学 AI、用 AI，其实处在完全不同的四个层次！L1 应用层是医生临床分析、顶刊绘图与科研写作的主战场，核心是提示词、上下文治理、Agent、RAG、Skill 和 MCP，推荐看 B 站【闪客】和吴恩达 DeepLearning.AI 短课；往下进入 L2 基本原理层，要看清 Transformer 架构以及矩阵、点积、激活函数、梯度下降、链式求导等基础数学，推荐读原著论文 Attention Is All You Need、上 HuggingFace 实操、看 3Blue1Brown 以及我写的科普连载《掀开大模型的黑盒子》；再往下 L3 是代码与数学层（PyTorch、Karpathy Zero-to-Hero、吴恩达课程、MIT 18.06、姜伟生《线性代数不难》GitHub 仓库和花书/动手学深度学习）；最底层 L4 是前沿架构开发与底层算法研发。右侧所有资料都可以直接点击打开！对临床医生来说，把 L1 用深、吃透 L2，就已经领跑绝大多数同行！">
+        <span class="slide-num">39 / 42</span>
+        <h1 class="title">AI 你会到<span class="accent-pine">哪一层</span>？</h1>
+        <div class="body" style="gap:12px;">
+          <div class="ai-stack-canvas">
+            <div class="stack-col-head">
+              <span>AI 能力分层（浅 → 深）</span>
+              <span>每一层核心掌握什么？</span>
+              <span>对应精选资料（均可点击直达 ↗）</span>
+            </div>
+
+            <div class="stack-rows">
+              <!-- L1: Application Layer -->
+              <div class="stack-row">
+                <div class="tier-funnel l1">
+                  <div class="tier-funnel-name">L1 · 应用层</div>
+                  <div class="tier-funnel-sub">垂直实战 · 医生主战场</div>
+                </div>
+                <div class="tier-cell l1">
+                  <div class="tier-line"><span class="tier-tag-l1">垂直应用：</span>临床分析 · 顶刊绘图 · 科研写作 · 提示词</div>
+                  <div class="tier-line"><span class="tier-tag-l1">核心体系：</span><strong>上下文治理 · Agent · RAG · Skill · MCP</strong></div>
+                </div>
+                <div class="tier-cell l1">
+                  <div class="tier-line"><span class="tier-tag-l1">视频/课：</span><a class="res-link" href="https://www.bilibili.com/video/BV1ojfDBSEPv" target="_blank" rel="noopener">【闪客】Agent/MCP</a> · <a class="res-link" href="https://www.deeplearning.ai/short-courses/" target="_blank" rel="noopener">吴恩达短课</a></div>
+                  <div class="tier-line"><span class="tier-tag-l1">绘图站：</span><a class="res-link" href="https://www.data-to-viz.com/" target="_blank" rel="noopener">Data to Viz</a> · <a class="res-link" href="https://ying-ge.github.io/FigureYa/" target="_blank" rel="noopener">FigureYa</a> · PlotCase</div>
+                </div>
+              </div>
+
+              <!-- L2: Core Principles Layer -->
+              <div class="stack-row">
+                <div class="tier-funnel l2">
+                  <div class="tier-funnel-name">L2 · 基本原理层</div>
+                  <div class="tier-funnel-sub">看穿黑盒 · 关键分水岭</div>
+                </div>
+                <div class="tier-cell l2">
+                  <div class="tier-line"><span class="tier-tag-l2">架构原理：</span><strong>Transformer</strong>（Token · 注意力 · 激活函数）</div>
+                  <div class="tier-line"><span class="tier-tag-l2">基础数学：</span>矩阵 · 向量点积 · <strong>梯度下降 · 链式求导</strong></div>
+                </div>
+                <div class="tier-cell l2">
+                  <div class="tier-line"><span class="tier-tag-l2">论文/站：</span><a class="res-link" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener"><em>Attention Is All You Need</em></a> · <a class="res-link" href="https://huggingface.co/" target="_blank" rel="noopener">HuggingFace</a></div>
+                  <div class="tier-line"><span class="tier-tag-l2">视频/读：</span><a class="res-link" href="https://www.3blue1brown.com/topics/neural-networks" target="_blank" rel="noopener">3Blue1Brown</a> · <a class="res-link" href="https://www.bilibili.com/video/BV15z4C6SEHT" target="_blank" rel="noopener">【闪客】</a> · <a class="res-link" href="https://wangnianfei.github.io/wechat-llm-blackbox-series/#ep01" target="_blank" rel="noopener">《掀开黑盒子》</a></div>
+                </div>
+              </div>
+
+              <!-- L3: Code & Mathematics Layer -->
+              <div class="stack-row">
+                <div class="tier-funnel l3">
+                  <div class="tier-funnel-name">L3 · 代码与数学</div>
+                  <div class="tier-funnel-sub">动手复现 · 扎牢根基</div>
+                </div>
+                <div class="tier-cell l3">
+                  <div class="tier-line"><span class="tier-tag-l3">代码实战：</span><strong>PyTorch</strong> · 6行跑小模型 · 手写反向传播</div>
+                  <div class="tier-line"><span class="tier-tag-l3">数理算法：</span>线性代数 · 微积分 · 概率统计 · 经典算法</div>
+                </div>
+                <div class="tier-cell l3">
+                  <div class="tier-line"><span class="tier-tag-l3">教程/课：</span><a class="res-link" href="https://pytorch.org/tutorials/" target="_blank" rel="noopener">PyTorch</a> · <a class="res-link" href="https://github.com/karpathy/nn-zero-to-hero" target="_blank" rel="noopener">Karpathy</a> · <a class="res-link" href="https://www.deeplearning.ai/courses/machine-learning-specialization/" target="_blank" rel="noopener">吴恩达 ML</a></div>
+                  <div class="tier-line"><span class="tier-tag-l3">经典书：</span><a class="res-link" href="https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/" target="_blank" rel="noopener">MIT 18.06</a> · <a class="res-link" href="https://github.com/Visualize-ML/Linear-Algebra-Made-Easy---Learn-with-Python-and-Visualization" target="_blank" rel="noopener">《线代不难》</a> · <a class="res-link" href="https://github.com/d2l-ai/d2l-zh" target="_blank" rel="noopener">d2l</a> / <a class="res-link" href="https://www.deeplearningbook.org/" target="_blank" rel="noopener">花书</a></div>
+                </div>
+              </div>
+
+              <!-- L4: Architecture & Core Algorithm Layer -->
+              <div class="stack-row">
+                <div class="tier-funnel l4">
+                  <div class="tier-funnel-name">L4 · 架构与算法</div>
+                  <div class="tier-funnel-sub">底层创新 · 前沿研发</div>
+                </div>
+                <div class="tier-cell l4">
+                  <div class="tier-line"><span class="tier-tag-l4">架构开发：</span>MoE 稀疏路由 · 新型注意力 · 推理缩放</div>
+                  <div class="tier-line"><span class="tier-tag-l4">底层算法：</span>新优化器 · 大规模分布式训练 · GPU 算子</div>
+                </div>
+                <div class="tier-cell l4">
+                  <div class="tier-line"><span class="tier-tag-l4">顶会前沿：</span><a class="res-link" href="https://neurips.cc/" target="_blank" rel="noopener">NeurIPS</a> · <a class="res-link" href="https://icml.cc/" target="_blank" rel="noopener">ICML</a> · <a class="res-link" href="https://iclr.cc/" target="_blank" rel="noopener">ICLR</a> 原创论文</div>
+                  <div class="tier-line"><span class="tier-tag-l4">开源报告：</span><a class="res-link" href="https://github.com/deepseek-ai/DeepSeek-V3" target="_blank" rel="noopener">DeepSeek-V3</a> · <a class="res-link" href="https://github.com/meta-llama/llama-models" target="_blank" rel="noopener">Llama</a> 技术报告与源码</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack-takeaway">
+            <span style="font-size:21px;font-weight:900;color:#ebc06d;">
+              ✦ 医生进阶坐标：把 <span style="color:#6ed4c1;">L1 应用</span>用到极致 + 吃透 <span style="color:#ebc06d;">L2 原理</span> → 已领跑绝大多数同行
+            </span>
+            <span style="font-size:20px;font-weight:700;color:#d4cbc0;white-space:nowrap;">
+              右侧带下划线资料均可点击直达 ↗
+            </span>
+          </div>
         </div>
+      </section>
+
+      <!-- ===================================================================
+           P40 · ACT 06 · 如何学习大模型 ③：啃透一篇奠基论文 × 动手拆解三大核心过程
+           =================================================================== -->
+      <section class="slide" data-section="ACT 06 · 如何学习大模型 ③ · 啃透基石论文 × 动手拆解原理" data-notes="具体怎么跨过 L2 原理层的分水岭？最实在的落地方法只有两条：第一，认准谷歌那篇短短 15 页的奠基论文《Attention Is All You Need》，哪怕作为外行花整整一年把每一层彻底啃懂，以后冒出的所有新词都只是修修剪剪！第二，一定要亲自动手实操！右侧是一个可点击的三大核心过程拆解实验室：点击切换 ① Token 分词、② Word2Vec 高维语义向量、③ GPT-2 注意力与语义计算（或点击「▶ 连播」），左侧也配齐了全套直达链接——arXiv 论文原文、Tiktokenizer 分词、Word2Vec 3D 词向量空间（TensorFlow Projector）与经典图解、Hugging Face GPT-2 与 Transformer Explainer，亲手跑一遍才能真正体会什么叫“涌现”！">
+        <span class="slide-num">40 / 42</span>
+        <div class="title-row">
+          <h1 class="title">动手拆解大模型：啃透<span class="accent-pine">一篇论文</span>与三大核心过程</h1>
+          <span class="demo-cue">▶ 点击拆解三大过程</span>
+        </div>
+        <div class="body grid-2-wide-right">
+          <!-- Left: Foundational Paper + Gemini Editorial Plate + Verified Brand Links -->
+          <div class="card border-pine" style="justify-content:space-between;gap:10px;">
+            <div class="paper-hero-card" style="padding:12px 16px;gap:8px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                <div style="display:flex;align-items:center;gap:8px;min-width:0;">
+                  <!-- Crisp Google-inspired 4-color geometric G emblem -->
+                  <svg viewBox="0 0 24 24" style="width:24px;height:24px;flex-shrink:0;" aria-label="Google">
+                    <path d="M21.8 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.5a4.7 4.7 0 0 1-2 3.1v2.6h3.3c1.9-1.8 3-4.4 3-7.6z" fill="#6ed4c1"/>
+                    <path d="M12 22c2.7 0 5-.9 6.8-2.4l-3.3-2.6c-.9.6-2.1 1-3.5 1-2.7 0-5-1.8-5.8-4.3H2.8v2.7A10 10 0 0 0 12 22z" fill="#ebc06d"/>
+                    <path d="M6.2 13.7a6 6 0 0 1 0-3.4V7.6H2.8a10 10 0 0 0 0 8.8l3.4-2.7z" fill="#f28b78"/>
+                    <path d="M12 6c1.5 0 2.8.5 3.9 1.5l2.9-2.9A10 10 0 0 0 2.8 7.6l3.4 2.7C7 7.8 9.3 6 12 6z" fill="#c2412d"/>
+                  </svg>
+                  <span style="font-family:Georgia,serif;font-size:23px;font-weight:900;color:#ebc06d;white-space:nowrap;">Attention Is All You Need</span>
+                </div>
+                <span style="font-family:var(--font-mono);font-size:22px;color:#6ed4c1;font-weight:800;white-space:nowrap;">15页</span>
+              </div>
+              <div style="font-size:22px;color:#d4cbc0;font-weight:700;line-height:1.3;white-space:nowrap;">
+                花 <strong style="color:#6ed4c1;">1 年</strong>啃透这一篇，其余热词皆“修修剪剪”
+              </div>
+            </div>
+
+            <!-- Gemini Editorial Scientific Plate -->
+            <div class="fig-frame" style="flex:1;padding:6px;background:#f7f4ee;border-color:var(--line);">
+              <img src="../assets/generated/15_transformer_pipeline_editorial.jpg" alt="Transformer 核心原理：Token 切块 → 语义向量空间 → 多头注意力涌现" />
+              <div class="fig-caption" style="margin-top:4px;">Token 切块 → 向量空间 → 注意力涌现</div>
+            </div>
+
+            <!-- 6 Verified Direct Links with Inline Brand SVG Logos (Paper + Token + Word2Vec + GPT-2) -->
+            <div class="brand-link-grid">
+              <a class="brand-btn" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="2" width="18" height="20" rx="3" stroke="#c2412d" stroke-width="2.2"/><path d="M7 8h10M7 12h10M7 16h6" stroke="#c2412d" stroke-width="2.2" stroke-linecap="round"/></svg>
+                <span>arXiv 论文原文</span>
+              </a>
+              <a class="brand-btn" href="https://poloclub.github.io/transformer-explainer/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none"><polygon points="12,2 22,19 2,19" stroke="#1b5e55" stroke-width="2.2" fill="#e6f2f0"/><circle cx="12" cy="14" r="2.5" fill="#1b5e55"/></svg>
+                <span>逐层交互动画</span>
+              </a>
+              <a class="brand-btn" href="https://tiktokenizer.vercel.app/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="6" height="14" rx="2" fill="#1b5e55"/><rect x="9" y="5" width="6" height="14" rx="2" fill="#b07219"/><rect x="16" y="5" width="6" height="14" rx="2" fill="#c2412d"/></svg>
+                <span>Tiktokenizer</span>
+              </a>
+              <a class="brand-btn" href="https://projector.tensorflow.org/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none"><polygon points="12,2.5 21,7.5 12,12.5 3,7.5" fill="#faf1df" stroke="#b07219" stroke-width="2" stroke-linejoin="round"/><path d="M3 7.5v9l9 5 9-5v-9M12 12.5v9" stroke="#b07219" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="7.5" r="1.6" fill="#c2412d"/></svg>
+                <span>Word2Vec 3D</span>
+              </a>
+              <a class="brand-btn" href="https://jalammar.github.io/illustrated-word2vec/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 20h16M4 20V4" stroke="#1b5e55" stroke-width="2.2" stroke-linecap="round"/><path d="M7 15l5-5M12 10h-3.5M12 10v3.5" stroke="#c2412d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 16l6-6M18 10h-3.5M18 10v3.5" stroke="#b07219" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Word2Vec 图解</span>
+              </a>
+              <a class="brand-btn" href="https://huggingface.co/openai-community/gpt2" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" fill="#faf1df" stroke="#b07219" stroke-width="2"/><circle cx="9" cy="10" r="1.4" fill="#1d1b18"/><circle cx="15" cy="10" r="1.4" fill="#1d1b18"/><path d="M8.5 14.5c1 1.5 6 1.5 7 0" stroke="#b07219" stroke-width="2" stroke-linecap="round"/></svg>
+                <span>Hugging Face</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Animated 3-Step LLM Core Mechanics Lab -->
+          <div class="llm-lab-panel">
+            <!-- Connected 3-Step Pipeline Tabs + Auto-Play -->
+            <div class="llm-step-tabs">
+              <button class="llm-tab-btn active" data-llm-step="token">① Token 分词</button>
+              <span class="llm-step-arrow">➔</span>
+              <button class="llm-tab-btn" data-llm-step="w2v">② Word2Vec</button>
+              <span class="llm-step-arrow">➔</span>
+              <button class="llm-tab-btn" data-llm-step="gpt2">③ GPT-2 语义</button>
+              <button class="btn-run-mini" id="btn-llm-play" style="padding:8px 14px;">▶ 连播</button>
+            </div>
+
+            <!-- Interactive Animated Stage -->
+            <div class="llm-stage-box">
+              <!-- PANE 1: Token 分词 (Visible at t=0!) -->
+              <div class="llm-pane active" data-llm-pane="token">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                  <span class="tag dark">① BPE 子词切分 · 把文字变成数字 ID</span>
+                  <span style="font-family:var(--font-mono);font-size:22px;color:#6ed4c1;font-weight:900;">12 字 → 6 Tokens</span>
+                </div>
+
+                <div style="background:#26221e;border:1.5px solid #453d36;border-radius:12px;padding:14px 18px;font-size:25px;font-weight:800;color:#faf6ee;">
+                  原始临床句：<span style="color:#ebc06d;">EGFR突变患者奥希替尼治疗</span>
+                </div>
+
+                <div style="display:flex;align-items:center;justify-content:center;gap:14px;color:#6ed4c1;font-size:22px;font-weight:900;">
+                  <span>⬇ Tokenizer 查词表切片（Byte-Pair Encoding）⬇</span>
+                </div>
+
+                <div class="tok-chip-row">
+                  <div class="tok-chip tok-c1"><span class="tok-txt">EGFR</span><span class="tok-id">#41928</span></div>
+                  <div class="tok-chip tok-c2"><span class="tok-txt">突变</span><span class="tok-id">#83214</span></div>
+                  <div class="tok-chip tok-c3"><span class="tok-txt">患者</span><span class="tok-id">#51092</span></div>
+                  <div class="tok-chip tok-c4"><span class="tok-txt">奥希</span><span class="tok-id">#96215</span></div>
+                  <div class="tok-chip tok-c1"><span class="tok-txt">替尼</span><span class="tok-id">#98103</span></div>
+                  <div class="tok-chip tok-c2"><span class="tok-txt">治疗</span><span class="tok-id">#37841</span></div>
+                </div>
+
+                <div class="llm-code-strip">
+                  &gt;&gt;&gt; enc.encode("EGFR突变患者奥希替尼治疗")  # [41928, ..., 37841]
+                </div>
+
+                <div style="font-size:22px;font-weight:800;color:#ebc06d;line-height:1.4;">
+                  💡 亲手测试分词即可理解：大模型不认字形，只按 ID 序列计算——也是计费与上下文窗口的起点
+                </div>
+              </div>
+
+              <!-- PANE 2: Word2Vec 向量 -->
+              <div class="llm-pane" data-llm-pane="w2v">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                  <span class="tag dark">② 词向量几何 · 语义相近＝空间距离更近</span>
+                  <span style="font-family:var(--font-mono);font-size:22px;color:#6ed4c1;font-weight:900;">cos = 0.91</span>
+                </div>
+
+                <!-- Animated Semantic Vector Space SVG -->
+                <svg viewBox="0 0 700 250" style="width:100%;flex:1;min-height:0;background:#1b1815;border-radius:12px;border:1px solid #352f29;">
+                  <defs>
+                    <marker id="w2v-arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ebc06d"/>
+                    </marker>
+                  </defs>
+                  <!-- Subtle axes -->
+                  <line x1="40" y1="220" x2="665" y2="220" stroke="#453d36" stroke-width="2"/>
+                  <line x1="40" y1="220" x2="40" y2="20" stroke="#453d36" stroke-width="2"/>
+                  <!-- Parallel Analogy Vectors: EGFR -> Osimertinib & KRAS -> Sotorasib -->
+                  <line class="ai-loop-dash" x1="120" y1="74" x2="338" y2="110" stroke="#ebc06d" stroke-width="4" marker-end="url(#w2v-arr)"/>
+                  <line class="ai-loop-dash" x1="110" y1="158" x2="328" y2="194" stroke="#ebc06d" stroke-width="4" marker-end="url(#w2v-arr)"/>
+                  <circle cx="120" cy="74" r="9" fill="#f28b78"/><text x="120" y="52" text-anchor="middle" font-size="22" font-weight="900" fill="#f28b78">EGFR</text>
+                  <circle cx="348" cy="112" r="9" fill="#ebc06d"/><text x="356" y="92" text-anchor="middle" font-size="22" font-weight="900" fill="#ebc06d">奥希替尼</text>
+                  <circle cx="110" cy="158" r="9" fill="#f28b78"/><text x="122" y="140" text-anchor="middle" font-size="22" font-weight="900" fill="#f28b78">KRAS</text>
+                  <circle cx="338" cy="196" r="9" fill="#ebc06d"/><text x="354" y="182" text-anchor="middle" font-size="22" font-weight="900" fill="#ebc06d">索托拉西布</text>
+                  <!-- Endpoint semantic cluster -->
+                  <ellipse cx="566" cy="118" rx="98" ry="74" fill="rgba(110,212,193,0.12)" stroke="#6ed4c1" stroke-width="2" stroke-dasharray="6 5"/>
+                  <circle cx="536" cy="92" r="8" fill="#6ed4c1"/><text x="536" y="76" text-anchor="middle" font-size="22" font-weight="900" fill="#6ed4c1">OS</text>
+                  <circle cx="604" cy="112" r="8" fill="#6ed4c1"/><text x="612" y="96" text-anchor="middle" font-size="22" font-weight="900" fill="#6ed4c1">PFS</text>
+                  <circle cx="558" cy="156" r="8" fill="#6ed4c1"/><text x="562" y="184" text-anchor="middle" font-size="22" font-weight="900" fill="#6ed4c1">ORR</text>
+                </svg>
+
+                <div class="embed-heat-row">
+                  <div class="embed-cell" style="background:#1b5e55;">+0.82</div>
+                  <div class="embed-cell" style="background:#7a2e22;">-0.31</div>
+                  <div class="embed-cell" style="background:#26786d;">+0.64</div>
+                  <div class="embed-cell" style="background:#5c2a22;">-0.19</div>
+                  <div class="embed-cell" style="background:#b07219;">+0.91</div>
+                  <div class="embed-cell" style="background:#3a342e;">…768d</div>
+                </div>
+
+                <div class="llm-code-strip">
+                  v("奥希替尼") - v("EGFR") ≈ v("索托拉西布") - v("KRAS")  # 平行语义关系！
+                </div>
+
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+                  <span style="font-size:22px;font-weight:800;color:#ebc06d;white-space:nowrap;">💡 旋转 3D 词向量空间，直观理解语义距离</span>
+                  <div style="display:flex;gap:8px;flex-shrink:0;">
+                    <a class="btn-lab-link" href="https://projector.tensorflow.org/" target="_blank" rel="noopener">↗ 3D 词向量</a>
+                    <a class="btn-lab-link" href="https://jalammar.github.io/illustrated-word2vec/" target="_blank" rel="noopener">↗ 图解教程</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PANE 3: GPT-2 语义计算 -->
+              <div class="llm-pane" data-llm-pane="gpt2">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                  <span class="tag dark">③ Self-Attention 权重聚合 → 涌现下一词</span>
+                  <span style="font-family:var(--font-mono);font-size:22px;color:#6ed4c1;font-weight:900;">12 Layers · GPT-2</span>
+                </div>
+
+                <!-- Animated Self-Attention Arc SVG -->
+                <svg viewBox="0 0 700 175" style="width:100%;height:170px;background:#1b1815;border-radius:12px;border:1px solid #352f29;flex-shrink:0;">
+                  <!-- Curved glowing attention arcs -->
+                  <path class="ai-loop-dash" d="M 556 106 C 500 12, 165 12, 108 106" fill="none" stroke="#6ed4c1" stroke-width="5.5"/>
+                  <path class="ai-loop-dash" d="M 556 106 C 510 38, 315 38, 266 106" fill="none" stroke="#ebc06d" stroke-width="4"/>
+                  <path class="ai-loop-dash" d="M 556 106 C 530 62, 456 62, 422 106" fill="none" stroke="#f28b78" stroke-width="3.2"/>
+                  <text x="330" y="34" text-anchor="middle" font-size="22" font-weight="900" fill="#6ed4c1">Attention = 0.84</text>
+                  <text x="415" y="68" text-anchor="middle" font-size="22" font-weight="800" fill="#ebc06d">0.71</text>
+
+                  <rect x="34" y="108" width="144" height="52" rx="11" fill="#1b5e55" stroke="#6ed4c1" stroke-width="2"/>
+                  <text x="106" y="142" text-anchor="middle" font-size="23" font-weight="900" fill="#ffffff">EGFR</text>
+
+                  <rect x="194" y="108" width="144" height="52" rx="11" fill="#26221e" stroke="#ebc06d" stroke-width="2"/>
+                  <text x="266" y="142" text-anchor="middle" font-size="23" font-weight="900" fill="#ebc06d">奥希替尼</text>
+
+                  <rect x="354" y="108" width="136" height="52" rx="11" fill="#26221e" stroke="#f28b78" stroke-width="2"/>
+                  <text x="422" y="142" text-anchor="middle" font-size="23" font-weight="900" fill="#f28b78">耐药后</text>
+
+                  <rect x="506" y="108" width="160" height="52" rx="11" fill="#c2412d"/>
+                  <text x="586" y="142" text-anchor="middle" font-size="23" font-weight="900" fill="#ffffff">常见机制 →</text>
+                </svg>
+
+                <!-- Softmax Next-Token Probabilities -->
+                <div style="display:flex;flex-direction:column;gap:8px;">
+                  <div class="gpt-prob-row">
+                    <span style="color:#6ed4c1;">C797S 突变</span>
+                    <div class="gpt-prob-track"><div class="gpt-prob-fill" style="width:82%;background:linear-gradient(90deg,#1b5e55,#6ed4c1);"></div></div>
+                    <span style="font-family:var(--font-mono);color:#6ed4c1;text-align:right;">58%</span>
+                  </div>
+                  <div class="gpt-prob-row">
+                    <span style="color:#ebc06d;">MET 基因扩增</span>
+                    <div class="gpt-prob-track"><div class="gpt-prob-fill" style="width:46%;background:linear-gradient(90deg,#b07219,#ebc06d);"></div></div>
+                    <span style="font-family:var(--font-mono);color:#ebc06d;text-align:right;">29%</span>
+                  </div>
+                  <div class="gpt-prob-row">
+                    <span style="color:#f28b78;">小细胞转化</span>
+                    <div class="gpt-prob-track"><div class="gpt-prob-fill" style="width:24%;background:linear-gradient(90deg,#c2412d,#f28b78);"></div></div>
+                    <span style="font-family:var(--font-mono);color:#f28b78;text-align:right;">13%</span>
+                  </div>
+                </div>
+
+                <div class="llm-code-strip">
+                  model = AutoModelForCausalLM.from_pretrained("gpt2")  # 亲手跑出涌现！
+                </div>
+              </div>
+            </div>
+
+            <!-- Lab Footer: GitHub + 3D LLM Viz Link -->
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-shrink:0;">
+              <span style="font-size:22px;font-weight:800;color:#d4cbc0;">亲手跑开源小模型，才能真正体会<strong style="color:#6ed4c1;">“涌现”</strong></span>
+              <a class="btn primary" style="padding:7px 14px;" href="https://bbycroft.net/llm" target="_blank" rel="noopener">↗ 3D 逐层张量动画</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           P41 · ACT 06 · 致谢与透明声明（工具 · MCP · 文献 · 知识来源全清单）
+           =================================================================== -->
+      <section class="slide" data-section="ACT 06 · 致谢与透明声明 · 践行 ICMJE 诚实原则" data-notes="最后，身体力行践行我们前面讲的“科研坦诚与透明声明”原则！这一页把制作整套幻灯片和科研工作流中用到的全部 AI 模型与 Agent、本机调用的 MCP 与代码仓库、引用的核心学术文献与规范、以及启发我们的色彩美学与开源教育者，全部堂堂正正地列在致谢页上。所有工作透明可查、全部工具归于致谢，人类讲者对内容负全责！">
+        <span class="slide-num">41 / 42</span>
         <h1 class="title">致谢：本次分享使用的<span class="accent-pine">工具</span>、调用、<span class="accent-ochre">文献</span>与知识来源</h1>
         <div class="body">
           <div class="ack-grid">
@@ -2378,13 +2712,10 @@
       </section>
 
       <!-- ===================================================================
-           P38 · ACT 06 · 首尾闭环封底（WARM OBSIDIAN FINALE + 学术诚信警钟）
+           P42 · ACT 06 · 首尾闭环封底（WARM OBSIDIAN FINALE + 学术诚信警钟）
            =================================================================== -->
-      <section class="slide dark" data-notes="最后用一句话完成全场首尾闭环：面对奔腾的 AI 算力野马，我们在外部给它套上 Model Harness（上下文、RAG、MCP、代码闭环），更要在内在给自己装上 Human Harness（专业深度、价值判断、审美品味与学术良知）。请大家看一眼右下角这幅警示图——就在前几天全网震动的医学论文造假丑闻（2026年11月官方通报）：一篇 IF 9.7 期刊的论文里，疑似 AI 生成的小鼠实验图竟画出了“1 厘米 12 个刻度”的荒诞尺子，以及排成一排光滑得像火锅“虾滑”一样的假肿瘤！以此为鉴，送给大家我最想留下的话：美的前提是真，在知识的海洋里，我们至少可以不往里面扔垃圾。谢谢各位同道聆听！">
-        <div class="s-head">
-          <span class="kicker">CLOSING · 首尾闭环</span>
-          <div class="head-right"><span class="slide-num">38 / 38</span></div>
-        </div>
+      <section class="slide dark" data-section="CLOSING · 首尾闭环" data-notes="最后用一句话完成全场首尾闭环：面对奔腾的 AI 算力野马，我们在外部给它套上 Model Harness（上下文、RAG、MCP、代码闭环），更要在内在给自己装上 Human Harness（专业深度、价值判断、审美品味与学术良知）。请大家看一眼右下角这幅警示图——就在前几天全网震动的医学论文造假丑闻（2026年11月官方通报）：一篇 IF 9.7 期刊的论文里，疑似 AI 生成的小鼠实验图竟画出了“1 厘米 12 个刻度”的荒诞尺子，以及排成一排光滑得像火锅“虾滑”一样的假肿瘤！以此为鉴，送给大家我最想留下的话：美的前提是真，在知识的海洋里，我们至少可以不往里面扔垃圾。谢谢各位同道聆听！">
+        <span class="slide-num">42 / 42</span>
         <h1 class="title" style="text-align:center;font-size:40px;margin-bottom:14px;">
           给野马套上 <span class="accent-gold">Harness</span>，更要给大脑装上 <span class="accent-sage">Harness</span>
         </h1>
@@ -2394,7 +2725,7 @@
               <div style="font-size:22px;font-family:var(--font-mono);color:var(--ochre-bright);font-weight:800;">EXTERNAL · 对外驾驭工具</div>
               <h3 style="font-size:30px;margin:6px 0 10px;">Model Harness</h3>
               <ul class="phrase-list gold compact">
-                <li>治理 x · 压缩上下文 · 本地 RAG</li>
+                <li>上下文治理 · 压缩 · 本地 RAG</li>
                 <li>代码执行 + 顶刊榜样 + MCP</li>
               </ul>
             </div>
@@ -2444,9 +2775,9 @@
   <!-- Floating Minimal HUD -->
   <div id="hud">
     <button id="btn-prev" title="上一页 (←)">◀</button>
-    <span class="hud-counter" id="hud-counter">01 / 38</span>
+    <span class="hud-counter" id="hud-counter">01 / 42</span>
     <button id="btn-next" title="下一页 (→)">▶</button>
-    <button id="btn-grid" title="38 页总览 (G)">▦ 总览</button>
+    <button id="btn-grid" title="42 页总览 (G)">▦ 总览</button>
     <button id="btn-notes" title="演讲台词 (N)">📝 讲稿</button>
     <button id="btn-timer" title="开始/暂停计时">⏱ <span id="timer-display">00:00</span></button>
     <button id="btn-fs" title="全屏演示 (F)">⛶ 全屏</button>
@@ -2461,10 +2792,10 @@
     <div id="notes-content"></div>
   </div>
 
-  <!-- 38-Slide Grid Overview Modal -->
+  <!-- 42-Slide Grid Overview Modal -->
   <div id="overview-modal">
     <div class="overview-header">
-      <h2 style="font-size:26px;">全 38 页演进总览（点击任意卡片跳转）</h2>
+      <h2 style="font-size:26px;">全 42 页演进总览（点击任意卡片跳转）</h2>
       <button class="btn" id="btn-close-grid">✕ 关闭 (Esc)</button>
     </div>
     <div class="overview-grid" id="overview-grid"></div>

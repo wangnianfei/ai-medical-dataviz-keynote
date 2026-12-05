@@ -81,15 +81,19 @@
     goTo(0);
   }
 
-  // ---------- 3. Overview Grid (35 Slides) ----------
+  // ---------- 3. Overview Grid & Auto Slide Numbering ----------
   function buildOverview() {
     overviewGrid.innerHTML = "";
     slides.forEach((s, i) => {
+      const numEl = s.querySelector(".slide-num");
+      if (numEl) {
+        numEl.textContent = `${String(i + 1).padStart(2, "0")} / ${total}`;
+      }
       const card = document.createElement("div");
       card.className = "ov-card";
-      const kicker = s.querySelector(".kicker")?.textContent || "COVER";
-      const title = s.querySelector("h1.title")?.textContent || `Slide ${i + 1}`;
-      card.innerHTML = `<div class="ov-num">${String(i + 1).padStart(2, "0")} · ${kicker}</div><div class="ov-title">${title}</div>`;
+      const section = s.getAttribute("data-section") || s.querySelector(".kicker")?.textContent || "COVER";
+      const title = s.querySelector("h1.title")?.textContent.trim().replace(/\s+/g, " ") || `Slide ${i + 1}`;
+      card.innerHTML = `<div class="ov-num">${String(i + 1).padStart(2, "0")} · ${section}</div><div class="ov-title">${title}</div>`;
       card.addEventListener("click", () => {
         goTo(i);
         overviewModal.classList.remove("open");
@@ -633,7 +637,7 @@
         { token: "手动调成红色", cands: [["手动调成红色", 41], ["截图贴 Word", 36], ["加三维阴影", 23]] },
         { token: "（缺删失与风险表…）", cands: [["（缺删失与风险表…）", 52], ["（统计未指定）", 31], ["（反复返工）", 17]] }
       ],
-      verdict: "❌ 开头模糊 → 概率发散，每步跑偏接回输入 x，越改越累！"
+      verdict: "❌ 开头模糊 → 概率发散，每步跑偏拼回上下文，越改越累！"
     }
   };
 
@@ -753,7 +757,7 @@
       compactLog.innerHTML =
         `<span class="t-prompt">&gt;</span> <span class="t-cmd">/compact</span><br>` +
         `<span class="t-ok">✓ 剥离 38 轮试错报错（-142,800 tokens）</span><br>` +
-        `<span class="t-ok">✓ 仅留清洗规则与美学铁律（总占 20%）</span>`;
+        `<span class="t-ok">✓ 仅留清洗规则与美学规范（总占 20%）</span>`;
     });
 
     btnResetCompact.addEventListener("click", () => {
@@ -1288,4 +1292,70 @@
   });
   document.getElementById("btn-rag-run")?.addEventListener("click", () => runRagRoll(activeRagKey));
   populateRagResult("nsclc");
+
+  // ---------- 14. Widget 7 (P36): Interactive LLM Core Mechanics Lab (Token / Word2Vec / GPT-2) ----------
+  const llmTabs = Array.from(document.querySelectorAll("[data-llm-step]"));
+  const llmPanes = Array.from(document.querySelectorAll("[data-llm-pane]"));
+  const btnLlmPlay = document.getElementById("btn-llm-play");
+  const LLM_ORDER = ["token", "w2v", "gpt2"];
+  let llmAutoTimer = null;
+
+  function setLlmStep(stepKey) {
+    llmTabs.forEach((b) => b.classList.toggle("active", b.getAttribute("data-llm-step") === stepKey));
+    llmPanes.forEach((p) => p.classList.toggle("active", p.getAttribute("data-llm-pane") === stepKey));
+  }
+
+  function stopLlmAuto() {
+    if (llmAutoTimer) {
+      clearInterval(llmAutoTimer);
+      llmAutoTimer = null;
+    }
+    if (btnLlmPlay) btnLlmPlay.textContent = "▶ 连播";
+  }
+
+  if (llmTabs.length) {
+    llmTabs.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        stopLlmAuto();
+        setLlmStep(btn.getAttribute("data-llm-step"));
+      });
+    });
+
+    if (btnLlmPlay) {
+      btnLlmPlay.addEventListener("click", () => {
+        if (llmAutoTimer) {
+          stopLlmAuto();
+          return;
+        }
+        let idx = 0;
+        setLlmStep(LLM_ORDER[idx]);
+        btnLlmPlay.textContent = "⏸ 暂停";
+        llmAutoTimer = setInterval(() => {
+          idx = (idx + 1) % LLM_ORDER.length;
+          setLlmStep(LLM_ORDER[idx]);
+        }, 2600);
+      });
+    }
+    setLlmStep("token");
+  }
+
+  // ---------- 15. Widget 8 (P37): 3-Tier Mastery Tower Spotlight ----------
+  const towerTiers = Array.from(document.querySelectorAll("[data-tier]"));
+  const towerMilestone = document.getElementById("tower-milestone-bar");
+  const TIER_TIPS = {
+    "1": "① 起步：用本地 Agent 跑通首份临床清洗 + CNS 生存图",
+    "2": "② 进阶：亲手跑通分词、Word2Vec 相似度与 GPT-2 前向推理",
+    "3": "③ 扎根：抓牢向量空间、矩阵变换与 Self-Attention 几何直觉"
+  };
+
+  if (towerTiers.length && towerMilestone) {
+    towerTiers.forEach((tier) => {
+      tier.addEventListener("click", (e) => {
+        if (e.target.closest("a")) return;
+        const key = tier.getAttribute("data-tier");
+        towerTiers.forEach((t) => t.classList.toggle("spotlight", t === tier));
+        if (TIER_TIPS[key]) towerMilestone.textContent = TIER_TIPS[key];
+      });
+    });
+  }
 })();
