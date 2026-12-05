@@ -21,6 +21,12 @@
   const notesDrawer = document.getElementById("notes-drawer");
   const notesContent = document.getElementById("notes-content");
   const timerDisplay = document.getElementById("timer-display");
+  const btnTimer = document.getElementById("btn-timer");
+  const countdownPill = document.getElementById("countdown-pill");
+  const pillToggle = document.getElementById("pill-toggle");
+  const pillReset = document.getElementById("pill-reset");
+  const pillTimerDisplay = document.getElementById("pill-timer-display");
+  const cdBarFill = document.getElementById("cd-bar-fill");
   const overviewModal = document.getElementById("overview-modal");
   const overviewGrid = document.getElementById("overview-grid");
   const lightbox = document.getElementById("lightbox");
@@ -35,8 +41,10 @@
   const runnerImg = document.getElementById("runner-img");
   const runnerBadge = document.getElementById("runner-result-badge");
 
+  const COUNTDOWN_TOTAL = 30 * 60; // 30 minutes countdown
+  const COUNTDOWN_WARN = 5 * 60;   // Amber warning when <= 5 minutes left
   let current = 0;
-  let timerSeconds = 0;
+  let timerSeconds = COUNTDOWN_TOTAL;
   let timerRunning = false;
   let timerInterval = null;
   let runnerTimer = null;
@@ -109,25 +117,61 @@
   }
   buildOverview();
 
-  // ---------- 4. Elapsed Lecture Timer ----------
-  function formatTime(sec) {
-    const m = Math.floor(sec / 60);
-    const s = sec % 60;
-    return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  // ---------- 4. 30-Minute Countdown Lecture Timer ----------
+  function formatCountdown(sec) {
+    const neg = sec < 0;
+    const abs = Math.abs(sec);
+    const m = Math.floor(abs / 60);
+    const s = abs % 60;
+    return `${neg ? "-" : ""}${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  }
+
+  function renderTimer() {
+    const label = formatCountdown(timerSeconds);
+    if (timerDisplay) timerDisplay.textContent = label;
+    if (pillTimerDisplay) pillTimerDisplay.textContent = label;
+
+    const isOver = timerSeconds <= 0;
+    const isWarn = !isOver && timerSeconds <= COUNTDOWN_WARN;
+    [btnTimer, countdownPill].forEach((el) => {
+      if (!el) return;
+      el.classList.toggle("timer-running", timerRunning && !isWarn && !isOver);
+      el.classList.toggle("timer-warn", isWarn);
+      el.classList.toggle("timer-over", isOver);
+    });
+
+    if (cdBarFill) {
+      const pct = Math.max(0, Math.min(100, (timerSeconds / COUNTDOWN_TOTAL) * 100));
+      cdBarFill.style.width = `${pct}%`;
+    }
   }
 
   function toggleTimer() {
     if (timerRunning) {
       clearInterval(timerInterval);
+      timerInterval = null;
       timerRunning = false;
     } else {
       timerRunning = true;
       timerInterval = setInterval(() => {
-        timerSeconds += 1;
-        timerDisplay.textContent = formatTime(timerSeconds);
+        timerSeconds -= 1;
+        renderTimer();
       }, 1000);
     }
+    renderTimer();
   }
+
+  function resetTimer() {
+    if (timerInterval) {
+      clearInterval(timerInterval);
+      timerInterval = null;
+    }
+    timerRunning = false;
+    timerSeconds = COUNTDOWN_TOTAL;
+    renderTimer();
+  }
+
+  renderTimer();
 
   // ---------- 5. Controls & Keyboard Shortcuts ----------
   document.getElementById("btn-prev").addEventListener("click", prevSlide);
@@ -135,7 +179,26 @@
   document.getElementById("btn-grid").addEventListener("click", () => overviewModal.classList.toggle("open"));
   document.getElementById("btn-close-grid").addEventListener("click", () => overviewModal.classList.remove("open"));
   document.getElementById("btn-notes").addEventListener("click", () => notesDrawer.classList.toggle("open"));
-  document.getElementById("btn-timer").addEventListener("click", toggleTimer);
+  if (btnTimer) {
+    btnTimer.addEventListener("click", toggleTimer);
+    btnTimer.addEventListener("dblclick", (e) => {
+      e.preventDefault();
+      resetTimer();
+    });
+  }
+  if (pillToggle) {
+    pillToggle.addEventListener("click", toggleTimer);
+    pillToggle.addEventListener("dblclick", (e) => {
+      e.preventDefault();
+      resetTimer();
+    });
+  }
+  if (pillReset) {
+    pillReset.addEventListener("click", (e) => {
+      e.stopPropagation();
+      resetTimer();
+    });
+  }
   document.getElementById("btn-fs").addEventListener("click", () => {
     if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
     else document.exitFullscreen?.();
@@ -171,6 +234,11 @@
       overviewModal.classList.toggle("open");
     } else if (e.key.toLowerCase() === "n") {
       notesDrawer.classList.toggle("open");
+    } else if (!e.metaKey && !e.ctrlKey && !e.altKey && e.key.toLowerCase() === "t") {
+      if (e.shiftKey) resetTimer();
+      else toggleTimer();
+    } else if (!e.metaKey && !e.ctrlKey && !e.altKey && e.key.toLowerCase() === "h") {
+      countdownPill?.classList.toggle("cd-hidden");
     } else if (e.key.toLowerCase() === "f") {
       if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
       else document.exitFullscreen?.();

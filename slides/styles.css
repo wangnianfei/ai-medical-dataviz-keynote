@@ -1515,6 +1515,157 @@ h1.title.cover-title {
   font-weight: 800;
 }
 
+#btn-timer {
+  font-family: var(--font-mono) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+#btn-timer.timer-running {
+  color: #6EE7B7;
+}
+
+#btn-timer.timer-warn {
+  color: #FBBF24;
+}
+
+#btn-timer.timer-over {
+  color: #F87171;
+  animation: cdPulse 1.1s ease-in-out infinite;
+}
+
+/* ---------- Floating 30-Minute Countdown Pill ---------- */
+#countdown-pill {
+  position: fixed;
+  top: 12px;
+  right: 16px;
+  z-index: 55;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px 7px 11px;
+  border-radius: 999px;
+  background: rgba(27, 24, 21, 0.82);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(250, 246, 238, 0.22);
+  color: var(--ink-light);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  overflow: hidden;
+  transition: opacity 0.22s ease, transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+  user-select: none;
+}
+
+#countdown-pill.cd-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-8px);
+}
+
+#countdown-pill #pill-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: transparent;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+#countdown-pill .cd-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(250, 246, 238, 0.42);
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+#countdown-pill.timer-running .cd-dot {
+  background: #34D399;
+  box-shadow: 0 0 8px rgba(52, 211, 153, 0.8);
+}
+
+#countdown-pill.timer-warn {
+  border-color: rgba(251, 191, 36, 0.65);
+  color: #FDE68A;
+}
+
+#countdown-pill.timer-warn .cd-dot {
+  background: #FBBF24;
+  box-shadow: 0 0 8px rgba(251, 191, 36, 0.85);
+}
+
+#countdown-pill.timer-over {
+  background: rgba(153, 27, 27, 0.92);
+  border-color: rgba(248, 113, 113, 0.85);
+  color: #FEE2E2;
+  animation: cdPulse 1.1s ease-in-out infinite;
+}
+
+#countdown-pill.timer-over .cd-dot {
+  background: #FCA5A5;
+  box-shadow: 0 0 8px rgba(252, 165, 165, 0.95);
+}
+
+#countdown-pill #pill-reset {
+  background: transparent;
+  border: none;
+  color: rgba(250, 246, 238, 0.6);
+  cursor: pointer;
+  padding: 0 2px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0;
+  width: 0;
+  overflow: hidden;
+  transition: opacity 0.18s ease, width 0.18s ease, color 0.18s ease;
+}
+
+#countdown-pill:hover #pill-reset,
+#countdown-pill.timer-over #pill-reset {
+  opacity: 1;
+  width: 18px;
+}
+
+#countdown-pill #pill-reset:hover {
+  color: #FFFFFF;
+}
+
+#countdown-pill .cd-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+#countdown-pill .cd-bar-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #34D399, #10B981);
+  transition: width 0.6s linear, background 0.25s ease;
+}
+
+#countdown-pill.timer-warn .cd-bar-fill {
+  background: linear-gradient(90deg, #F59E0B, #FBBF24);
+}
+
+#countdown-pill.timer-over .cd-bar-fill {
+  background: #EF4444;
+}
+
+@keyframes cdPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.72; }
+}
+
 /* ---------- Speaker Notes Drawer ---------- */
 #notes-drawer {
   position: fixed;
@@ -3372,7 +3523,7 @@ h1.title.cover-title {
     overflow: visible !important;
     background: #ffffff !important;
   }
-  #hud, #notes-drawer, #overview-modal, #lightbox, #code-modal, #runner-modal, #progress-track {
+  #hud, #countdown-pill, #notes-drawer, #overview-modal, #lightbox, #code-modal, #runner-modal, #progress-track {
     display: none !important;
   }
   #stage { position: static; width: auto; height: auto; overflow: visible; background: #fff; }

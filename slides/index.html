@@ -2772,6 +2772,16 @@
     </div>
   </div>
 
+  <!-- Floating 30-Minute Countdown Pill (Click or press T to Start/Pause · Shift+T to Reset · H to Hide) -->
+  <div id="countdown-pill" title="点击或按 T 开始/暂停 30 分钟倒计时 · 双击或按 Shift+T 重置 · 按 H 隐藏/显示">
+    <button id="pill-toggle" type="button" aria-label="开始或暂停 30 分钟倒计时">
+      <span class="cd-dot" id="cd-dot"></span>
+      <span class="cd-time" id="pill-timer-display">30:00</span>
+    </button>
+    <button id="pill-reset" type="button" title="重置为 30:00 (Shift+T)" aria-label="重置倒计时">↺</button>
+    <div class="cd-bar"><div class="cd-bar-fill" id="cd-bar-fill"></div></div>
+  </div>
+
   <!-- Floating Minimal HUD -->
   <div id="hud">
     <button id="btn-prev" title="上一页 (←)">◀</button>
@@ -2779,7 +2789,7 @@
     <button id="btn-next" title="下一页 (→)">▶</button>
     <button id="btn-grid" title="42 页总览 (G)">▦ 总览</button>
     <button id="btn-notes" title="演讲台词 (N)">📝 讲稿</button>
-    <button id="btn-timer" title="开始/暂停计时">⏱ <span id="timer-display">00:00</span></button>
+    <button id="btn-timer" title="30 分钟倒计时：点击或按 T 开始/暂停，双击或按 Shift+T 重置">⏱ <span id="timer-display">30:00</span></button>
     <button id="btn-fs" title="全屏演示 (F)">⛶ 全屏</button>
   </div>
 
