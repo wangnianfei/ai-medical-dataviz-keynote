@@ -1,4 +1,4 @@
-# AI 在医学数据分析与可视化中的应用及体会
+# 我是如何学习和使用 AI 进行数据分析和可视化
 
 > **讲者**：王年飞 · 医生  
 > **在线互动演示（GitHub Pages）**：https://wangnianfei.github.io/ai-medical-dataviz-keynote/  
